@@ -676,7 +676,7 @@ export const es: Translation = {
     },
     pymesContent: {
       title: 'Soluciones Web de Alto Rendimiento para Tu Negocio',
-      subtitle: 'Transformamos tu presencia web (clínicas, talleres, carpinterías, servicios locales) en un canal constante de captación de clientes y reservas.',
+      subtitle: 'Transformamos la presencia digital de tu empresa (clínicas privadas, despachos legales y consultoras, marcas e-commerce y empresas B2B) en un canal predecible de captación de clientes y reservas.',
       cards: [
         {
           title: 'Rediseño y Modernización Web',
@@ -702,7 +702,7 @@ export const es: Translation = {
         {
           title: 'SEO Local y Búsqueda con IA',
           subtitle: 'Top en Google Maps y Motores de IA (ChatGPT/Gemini)',
-          body: 'Incorporamos microdatos estructurados JSON-LD para posicionar tu negocio en los primeros lugares de Google Maps y respuestas de IA cuando busquen servicios en tu ciudad (ej. "carpintero en Sevilla", "dentista en Valencia").',
+          body: 'Incorporamos microdatos estructurados JSON-LD para posicionar tu negocio en los primeros lugares de Google Maps y respuestas de IA cuando busquen servicios especializados en tu ciudad (ej. "clínica dental en Sevilla", "consultora B2B en Madrid").',
           benefitLabel: 'Beneficio Clave para Tu Negocio',
           benefit: 'Máxima visibilidad local cuando los clientes buscan tus servicios en tu zona.',
         },
@@ -763,6 +763,25 @@ export const es: Translation = {
         },
       ],
     },
+    pricingTransparency: {
+      badge: 'Marco de Alcance y Estimación',
+      title: 'Cómo Definimos el Alcance y el Presupuesto',
+      subtitle: 'Cada proyecto técnico se dimensiona de forma transparente según entregables medibles, complejidad arquitectónica y plazos reales - sin cuotas ocultas ni recargos opacos.',
+      modelsTitle: '3 Formatos de Colaboración',
+      models: [
+        'Hitos a Alcance Cerrado - especificación técnica por escrito, entregas validadas por fases y presupuesto acordado antes de iniciar.',
+        'Sprints Técnicos Dedicados - ciclos semanales o quincenales en React 19, Next.js 16 o WordPress a medida para productos en evolución.',
+        'Partner Marca Blanca para Agencias (NDA) - capacidad senior confidencial para estudios y consultoras con tarifas predecibles.',
+      ],
+      factorsTitle: 'Qué Determina la Estimación',
+      factors: [
+        'Arquitectura e Integraciones - sitio Next.js 16 estático/SSR frente a checkout WooCommerce/Shopify, CRM, ERP o pasarelas de pago.',
+        'Idiomas, SEO/GEO y Normativa - número de idiomas, datos estructurados JSON-LD, accesibilidad WCAG 2.2 AA / EAA 2026 y RGPD / EU AI Act.',
+        'Migración de Datos e IA a Medida - volumen de contenido histórico, indexación de conocimiento Hybrid RAG y pruebas automatizadas.',
+      ],
+      promise: 'Envíe su URL o resumen por WhatsApp, Email o el Estimador IA - recibirá un desglose técnico por escrito con entregables y plazos en 24-48 horas.',
+      ctaEstimator: 'Abrir Estimador Interactivo de Alcance IA',
+    },
   },
   contact: {
     badge: 'Contacto',
@@ -771,14 +790,14 @@ export const es: Translation = {
       highlight: 'extraordinario',
     },
     description:
-      '¿Listo para dar vida a su proyecto? Elija un canal de comunicación a continuación o pruebe mi asistente Hybrid RAG IA entrenado con los 71 proyectos del portfolio.',
+      '¿Listo para dar vida a su proyecto? Elija un canal directo en un clic a continuación o consulte a mi asistente Hybrid RAG IA entrenado con los 71 proyectos y 48 artículos técnicos del portfolio.',
     directChannels: 'Canales directos',
     followCredentials: 'Redes sociales y perfiles',
     reveal: {
-      email: 'Haga clic para mostrar el email',
-      phone: 'Haga clic para mostrar WhatsApp',
-      telegram: 'Haga clic para mostrar Telegram',
-      revealLabel: 'Mostrar contacto',
+      email: 'Enviar email (1 clic)',
+      phone: 'Escribir por WhatsApp (1 clic)',
+      telegram: 'Escribir por Telegram (1 clic)',
+      revealLabel: 'Abrir canal directo',
       noscript: 'Se requiere JavaScript para mostrar enlaces de contacto directo. Puede contactar a traves de LinkedIn: linkedin.com/in/artur-iusupov/',
     },
     contactTags: {
@@ -797,7 +816,10 @@ export const es: Translation = {
       placeholder: 'Escriba su pregunta...',
       clearButton: 'Limpiar',
       sendButton: 'Enviar',
-      welcomeMessage: '¡Hola! Soy el asistente de IA de Artur impulsado por un motor Hybrid RAG propio. He indexado los 71 casos de estudio del portfolio, arquitecturas y stacks tecnológicos. ¡Pregúnteme sobre cualquier proyecto, habilidad o experiencia!',
+      welcomeMessage: 'Aviso de IA (Art. 50 Reglamento Europeo de IA): ¡Hola! Soy el asistente automatizado Hybrid RAG de Artur - está interactuando con un sistema de inteligencia artificial, no con una persona. He indexado los 71 casos de estudio y 48 artículos de ingeniería. ¡Pregúnteme sobre arquitecturas, stacks o estimación de alcance!',
+      aiDisclosureShort: 'Aviso Art. 50 EU AI Act: Está interactuando con un asistente automatizado de IA (Hybrid RAG), no con una persona.',
+      aiDisclosure: 'Nota de transparencia (Art. 50 EU AI Act): Las respuestas de esta consola son generadas automáticamente por un sistema de inteligencia artificial basado en la documentación del portfolio y no constituyen una oferta contractual vinculante.',
+      aiPrivacyLink: 'Privacidad e IA',
       assistantName: 'Asistente RAG IA de Artur',
       liveConsole: 'Hybrid RAG · 71 proyectos indexados',
       faqHeader: 'Preguntas frecuentes',
@@ -830,11 +852,12 @@ export const es: Translation = {
   },
   footer: {
     tagline: 'Ingeniería de productos web de alto rendimiento con velocidad potenciada por IA.',
-    legalNotice: 'Facturación adaptada a profesionales y empresas en la Unión Europea. Cumplimiento normativo adaptado al RGPD y LOPDGDD.',
+    legalNotice: 'Desarrollado conforme a los estándares europeos RGPD, LOPDGDD española, accesibilidad EAA 2026 y transparencia del Reglamento Europeo de IA.',
     copyright: 'Todos los derechos reservados.',
     madeWith: 'Desarrollado con',
     techUsing: 'Next.js 16, React 19, TypeScript, Tailwind CSS y Asistente de IA RAG Híbrido',
     cookieSettings: 'Configuración de cookies',
+    legalNoticeLink: 'Aviso Legal',
     privacyPolicy: 'Política de Privacidad',
     cookiePolicy: 'Política de Cookies',
   },

@@ -84,9 +84,10 @@ Production (`https://www.yusupovartur.com`) enforces all 7 mandatory HTTP securi
 To protect email addresses, phone numbers, and messaging handles from automated scraping bots and spam crawlers:
 
 - **Encoding:** Contact URLs and identifiers are stored as Base64-encoded strings (e.g., `YWJjQGV4YW1wbGUuY29t`).
-- **Dynamic Runtime Decryption:** React components decode contact details dynamically at runtime:
-  - Decoding triggers strictly upon user interaction (mouse hover or click).
-  - Obfuscated values are injected into the DOM tree only at the moment of interaction, preventing static web crawlers from extracting raw text from the initial HTML payload.
+- **Dynamic Runtime Decryption (1-Click Direct Action):** React components decode contact details dynamically at runtime via lazy-loaded `src/lib/contacts.ts`:
+  - Decoding triggers strictly upon user interaction (1-click card tap), revealing the contact label in the UI and immediately opening `mailto:`, `wa.me`, or `t.me` without a second tap.
+  - Obfuscated values are injected into the DOM tree only at the moment of interaction, preventing static web crawlers from extracting raw text from the initial HTML payload, while `contacts-*.js` is never preloaded in `dist/index.html`.
+- **Vulnerability Disclosure (`RFC 9116`):** `public/.well-known/security.txt` provides canonical HTTPS security reporting endpoints (website contact section and GitHub Security Advisories) with a valid `Expires` timestamp and zero raw email addresses in Git.
 - **Crawler Fallback:** A `<noscript>` wrapper inside `#seo-fallback` presents indexable text descriptions for SEO crawlers while strictly avoiding raw, scrapable `mailto:` or `tel:` links.
 
 ---
@@ -101,7 +102,7 @@ To protect email addresses, phone numbers, and messaging handles from automated 
    - **SCA Vulnerability Gate:** `pnpm audit --prod --audit-level=high`.
    - **Built-Output Contact Leak Gate:** `pnpm build` + `node scripts/check-contact-leak.mjs`.
    - **E2E, A11y & CWV Gates:** Playwright E2E + axe-core WCAG 2.2 AA (`pnpm test:e2e`) and Lighthouse CI (`pnpm audit:lhci`).
-2. **Cloudflare Workers Builds (`www.yusupovartur.com`):** Every push to `master` runs `pnpm run build:cf` (`scripts/build-cf-workers.mjs`, including RAG index generation and 13-file static output verification) followed by `npx wrangler deploy`.
+2. **Cloudflare Workers Builds (`www.yusupovartur.com`):** Every push to `master` runs `pnpm run build:cf` (`scripts/build-cf-workers.mjs`, including RAG index generation and 15-file static output verification including `.well-known/security.txt` and `en/legal-notice.html`) followed by `npx wrangler deploy`.
 
 ---
 
@@ -125,8 +126,9 @@ The production serverless **Hybrid RAG** endpoint (`POST /api/chat` in [`worker/
   - `sanitizeLlmInput()` strips `<system>` blocks, HTML/XML breakout tags, control characters, and multilingual prompt-override phrases.
   - `buildSystemPrompt()` wraps retrieved chunks in `<context>` tags with strict factual grounding boundaries and zero-em-dash rules.
 
-### Tier 5: EU RGPD / LOPDGDD Privacy Compliance
+### Tier 5: EU RGPD / LOPDGDD Privacy & EU AI Act Art. 50(1) Transparency
 - **Enforcement:**
+  - **EU AI Act Art. 50(1) Disclosure:** Both `ChatModal.tsx` and the embedded console in `Contact.tsx` render a persistent, non-dismissible `AiDisclosureNotice` (`role="note"`), explicit AI identification in all 4-locale welcome messages (default and project-context modes), and machine-readable `X-AI-Interaction: true` + `aiDisclosure: true` metadata on `POST /api/chat`.
   - **Zero-Log Architecture:** Chat queries are processed ephemerally in-memory without persisting raw visitor IPs or chat transcripts to any database.
   - Contact data remains Base64-obfuscated across all retrieval and UI pipelines.
 
@@ -135,9 +137,9 @@ The production serverless **Hybrid RAG** endpoint (`POST /api/chat` in [`worker/
 
 ---
 
-## 8. European Regulatory & Privacy Compliance (RGPD / LOPDGDD)
+## 8. European Regulatory, AI Act & Legal Transparency (RGPD / LOPDGDD / EU AI Act)
 
 - **Privacy & Consent Architecture:** The site operates without non-essential tracking cookies until explicit opt-in consent is provided. Google Analytics (GA4) runs strictly under Consent Mode v2 Basic mode.
 - **Anonymized Analytics:** Google Analytics (GA4) is configured with IP anonymization and respects user privacy preferences.
-- **EU Invoicing & Legal Footprint:** The footer explicitly declares business and tax invoicing compatibility for professionals and companies in Spain and the European Union.
+- **Honest Legal Notice (`/[locale]/legal-notice`):** Provides 1-click access from the footer across all 4 locales (`Legal Notice`, `Aviso Legal`, `Impressum`, `Юридична інформація`) accurately reflecting the platform's engineering portfolio & pre-contractual inquiry status (`LEGAL_CONFIG.enableFiscalAvisoLegal`), ready for immediate switch to full fiscal `autónomo` identification (`NIF/NIE` + registered address under Spanish Ley 34/2002 LSSI-CE Art. 10) on formal registration (`alta`) day.
 

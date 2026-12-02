@@ -53,7 +53,8 @@ Portfolio/
 ## 3. Protected Zones and Conventions
 
 - **Case Studies (`src/components/projects/`):** All 71 projects follow the unified schema defined in `project-types.ts`. Preserve all 4-language copy (`en`, `ua`, `es`, `de`), technical highlights, and image references.
-- **Obfuscated Data:** Never replace Base64 strings in `Contact.tsx` or `Footer.tsx` with raw email or phone numbers.
+- **Obfuscated Data:** Never replace Base64 strings in `Contact.tsx` or `Footer.tsx` with raw email or phone numbers, and never statically import `src/lib/contacts.ts` from eager SPA entry components so `contacts-*.js` is never preloaded in `dist/index.html`.
+- **EU AI Act Art. 50(1) & Legal Posture:** Preserve the persistent non-dismissible `AiDisclosureNotice` banner across all AI chat surfaces (`ChatModal.tsx`, `Contact.tsx`), `X-AI-Interaction: true` on `/api/chat`, and keep `LEGAL_CONFIG.enableFiscalAvisoLegal` (`src/data/legal/legalConfig.ts`) aligned with the site owner's formal Spanish `autónomo` (`alta`) status without fabricating fiscal identifiers.
 - **New Blog Article Release Checklist (GEO & Local Content Sync):** Whenever a new article is added to `src/data/blog/posts/` and registered in `src/data/blog/index.ts`:
   1. Run `pnpm generate:blog-og` to render its 1200x630 PNG Open Graph image into `public/images/blog/og/`.
   2. Run `pnpm generate:llms` so `public/llms.txt` and `public/llms-full.txt` stay 100% synchronized with `allBlogPosts` and `/feed.xml`.

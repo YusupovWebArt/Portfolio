@@ -125,6 +125,25 @@ const Footer = () => {
               <span>© {currentYear} Artur Yusupov. {t.footer.copyright}</span>
               <span className="hidden sm:inline text-slate-600 dark:text-slate-600" aria-hidden="true">•</span>
               <a
+                href={`/${lang}/legal-notice`}
+                onClick={(e) => {
+                  const isSpa =
+                    typeof window !== 'undefined' &&
+                    (Boolean((window as unknown as { __IS_PORTFOLIO_SPA__?: boolean }).__IS_PORTFOLIO_SPA__) ||
+                      window.location.pathname.startsWith('/Portfolio') ||
+                      window.location.port === '5173' ||
+                      window.location.port === '4173')
+                  if (isSpa) {
+                    e.preventDefault()
+                    window.open(`https://www.yusupovartur.com/${lang}/legal-notice`, '_blank', 'noopener,noreferrer')
+                  }
+                }}
+                className="hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-400 dark:focus-visible:outline-lime-400 rounded-md px-1.5 py-0.5 cursor-pointer"
+              >
+                {t.footer.legalNoticeLink}
+              </a>
+              <span className="hidden sm:inline text-slate-600 dark:text-slate-600" aria-hidden="true">•</span>
+              <a
                 href={`/${lang}/privacy-policy`}
                 onClick={(e) => {
                   const isSpa =

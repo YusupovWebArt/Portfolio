@@ -28,6 +28,7 @@ import ServiceRecommendationCard from './chat/ServiceRecommendationCard'
 import StackComparisonCard from './chat/StackComparisonCard'
 import ProjectEstimateCalculatorCard from './chat/ProjectEstimateCalculatorCard'
 import ContactActionCard from './chat/ContactActionCard'
+import AiDisclosureNotice from './chat/AiDisclosureNotice'
 
 let contactMessageIdCounter = 0
 
@@ -37,11 +38,26 @@ const Contact = () => {
 
   const [revealed, setRevealed] = useState<Partial<Record<ContactKind, RevealedContact>>>({})
 
-  const reveal = useCallback(async (kind: ContactKind): Promise<void> => {
-    const { revealContact } = await import('../lib/contacts')
+  const openDirectChannel = useCallback(async (kind: ContactKind): Promise<void> => {
+    const { revealContact, openWhatsAppDirect } = await import('../lib/contacts')
     const contact = revealContact(kind)
     setRevealed((prev) => ({ ...prev, [kind]: contact }))
-  }, [])
+    if (kind === 'phone') {
+      openWhatsAppDirect(lang)
+      return
+    }
+    if (typeof window !== 'undefined') {
+      if (kind === 'email') {
+        try {
+          window.location.assign(contact.href)
+        } catch {
+          // Ignore navigation stub errors in headless test environments
+        }
+      } else {
+        window.open(contact.href, '_blank', 'noopener,noreferrer')
+      }
+    }
+  }, [lang])
 
   const cardValue = (kind: ContactKind, neutral: string): string => revealed[kind]?.label ?? neutral
   const cardLink = (kind: ContactKind): string => revealed[kind]?.href ?? '#'
@@ -369,7 +385,13 @@ const Contact = () => {
                 <a
                   key={index}
                   href={item.link}
-                  target={item.link === '#' || item.link.startsWith('#') ? undefined : '_blank'}
+                  target={
+                    item.link === '#' ||
+                    item.link.startsWith('#') ||
+                    item.link.startsWith('mailto:')
+                      ? undefined
+                      : '_blank'
+                  }
                   rel="noopener noreferrer"
                   onClick={(e) => {
                     if (item.kind) {
@@ -377,15 +399,12 @@ const Contact = () => {
                     }
                     if (item.kind === 'phone') {
                       e.preventDefault()
-                      void reveal('phone')
-                      void import('../lib/contacts').then(({ openWhatsAppDirect }) => {
-                        openWhatsAppDirect(lang)
-                      })
+                      void openDirectChannel('phone')
                       return
                     }
                     if (item.kind && !revealed[item.kind]) {
                       e.preventDefault()
-                      void reveal(item.kind)
+                      void openDirectChannel(item.kind)
                     }
                   }}
                   className="group flex items-center gap-4 p-4 bg-white dark:bg-slate-900 lg:bg-white/40 lg:dark:bg-slate-900/40 lg:backdrop-blur-md border border-slate-200/60 dark:border-white/5 rounded-2xl hover:bg-white/70 dark:hover:bg-slate-900/80 hover:border-slate-300 dark:hover:border-white/10 hover:scale-[1.01] hover:-translate-y-0.5 transition-all duration-300 shadow-sm relative overflow-hidden"
@@ -423,10 +442,7 @@ const Contact = () => {
                             e.stopPropagation()
                             e.preventDefault()
                             trackContactClick('whatsapp_direct')
-                            void reveal('phone')
-                            void import('../lib/contacts').then(({ openWhatsAppDirect }) => {
-                              openWhatsAppDirect(lang)
-                            })
+                            void openDirectChannel('phone')
                           }}
                           className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-semibold rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white shadow-sm transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500"
                         >
@@ -541,6 +557,14 @@ const Contact = () => {
                   </button>
                 </div>
               </div>
+
+              {/* EU AI Act Art. 50(1) Persistent Non-Dismissible Disclosure */}
+              <AiDisclosureNotice
+                text={ct.chatbot.aiDisclosureShort}
+                privacyHref={`/${lang}/privacy-policy`}
+                privacyLabel={ct.chatbot.aiPrivacyLink}
+                compact
+              />
 
               {/* Chat History List */}
               <div

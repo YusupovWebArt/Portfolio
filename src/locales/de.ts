@@ -676,7 +676,7 @@ export const de: Translation = {
     },
     pymesContent: {
       title: 'Hochperformante Weblösungen für Ihr Unternehmen',
-      subtitle: 'Verwandeln Sie Ihre Webpräsenz (Praxen, Handwerk, Dienstleister) in eine verlässliche Quelle für Neukundenanfragen und Terminbuchungen.',
+      subtitle: 'Verwandeln Sie Ihre digitale Präsenz (Privatkliniken, B2B-SaaS, E-Commerce-Marken, Kanzleien & Beratungen) in einen planbaren Kanal für qualifizierte Kundenanfragen und Buchungen.',
       cards: [
         {
           title: 'Web-Redesign & Modernisierung',
@@ -763,6 +763,25 @@ export const de: Translation = {
         },
       ],
     },
+    pricingTransparency: {
+      badge: 'Projektumfang & Kalkulation',
+      title: 'Wie Projektumfang & Kalkulation funktionieren',
+      subtitle: 'Jedes Engineering-Projekt wird transparent anhand messbarer Ergebnisse, technischer Komplexität und realistischer Zeitpläne strukturiert - ohne versteckte Gebühren oder unklare Aufschläge.',
+      modelsTitle: '3 Zusammenarbeitsmodelle',
+      models: [
+        'Festpreis-Meilensteine - klare schriftliche Spezifikation, gestaffelte Abnahmen und ein vor Projektstart verbindlich abgestimmter Rahmen.',
+        'Dedizierte Engineering-Sprints - wöchentliche oder zweiwöchentliche Zyklen in React 19, Next.js 16 oder Custom WordPress für wachsende Produkte.',
+        'White-Label-Agenturpartner (NDA) - vertrauliche Senior-Kapazität für Digitalagenturen und Beratungen zu planbaren Partnerkonditionen.',
+      ],
+      factorsTitle: 'Was den Aufwand bestimmt',
+      factors: [
+        'Architektur & Integrationen - statisches/SSR Next.js 16 gegenüber individuellem WooCommerce/Shopify-Checkout, CRM-, ERP- oder Zahlungsanbindungen.',
+        'Mehrsprachigkeit, SEO/GEO & Compliance - Anzahl der Sprachen, strukturierte JSON-LD-Daten, WCAG 2.2 AA / EAA 2026 Barrierefreiheit und DSGVO / EU AI Act.',
+        'Datenmigration & Custom KI - Umfang bestehender Inhalte, Indexierung eigener Hybrid-RAG-Wissensdatenbanken und automatisierte Tests.',
+      ],
+      promise: 'Senden Sie Ihre URL oder Ihr Kurzbriefing per WhatsApp, E-Mail oder über den KI-Projektkalkulator - Sie erhalten innerhalb von 24-48 Stunden eine schriftliche Aufschlüsselung von Leistungen und Zeitplan.',
+      ctaEstimator: 'Interaktiven KI-Projektkalkulator starten',
+    },
   },
   contact: {
     badge: 'Kontakt aufnehmen',
@@ -771,14 +790,14 @@ export const de: Translation = {
       highlight: 'Außergewöhnliches',
     },
     description:
-      'Bereit für Ihr nächstes Projekt? Wählen Sie unten einen Kontaktkanal oder testen Sie meinen hybriden RAG-AI-Assistenten, der auf allen 71 Portfolio-Projekten trainiert ist.',
+      'Bereit für Ihr nächstes Projekt? Wählen Sie unten einen direkten 1-Klick-Kanal oder fragen Sie meinen hybriden RAG-KI-Assistenten, trainiert auf allen 71 Projekten und 48 Fachartikeln.',
     directChannels: 'Direkte Kanäle',
     followCredentials: 'Profile & Nachweise',
     reveal: {
-      email: 'Klicken, um E-Mail anzuzeigen',
-      phone: 'Klicken, um WhatsApp anzuzeigen',
-      telegram: 'Klicken, um Telegram anzuzeigen',
-      revealLabel: 'Klicken zum Anzeigen',
+      email: 'E-Mail senden (1 Klick)',
+      phone: 'Auf WhatsApp schreiben (1 Klick)',
+      telegram: 'Auf Telegram schreiben (1 Klick)',
+      revealLabel: 'Direktkanal öffnen',
       noscript: 'JavaScript wird benötigt, um Kontaktdaten anzuzeigen. Sie können mich direkt über LinkedIn erreichen: linkedin.com/in/artur-iusupov/',
     },
     contactTags: {
@@ -797,7 +816,10 @@ export const de: Translation = {
       placeholder: 'Frage eingeben...',
       clearButton: 'Löschen',
       sendButton: 'Senden',
-      welcomeMessage: 'Hallo! Ich bin Arturs KI-Assistent, angetrieben von einer maßgeschneiderten hybriden RAG-Engine. Ich kenne alle 71 Portfolio-Fallstudien, Architekturen und Technologie-Stacks. Fragen Sie mich gerne nach Projekten, Fähigkeiten oder Erfahrungen!',
+      welcomeMessage: 'KI-Hinweis (Art. 50 EU AI Act): Hallo! Ich bin Arturs automatisierter Hybrid-RAG-KI-Assistent - Sie interagieren mit einem System künstlicher Intelligenz, nicht mit einem Menschen. Ich habe alle 71 Fallstudien und 48 Fachartikel indexiert. Fragen Sie mich gerne zu Architektur, Tech-Stack oder Projektumfang!',
+      aiDisclosureShort: 'Hinweis gem. Art. 50 EU AI Act: Sie interagieren mit einem automatisierten KI-Assistenten (Hybrid RAG), nicht mit einem Menschen.',
+      aiDisclosure: 'Transparenzhinweis (Art. 50 EU AI Act): Antworten in dieser Konsole werden automatisch durch ein KI-System auf Basis der Portfolio-Dokumentation erzeugt und stellen kein verbindliches Vertragsangebot dar.',
+      aiPrivacyLink: 'Datenschutz & KI',
       assistantName: 'Arturs RAG AI-Assistent',
       liveConsole: 'Hybrid RAG · 71 Fallstudien indexiert',
       faqHeader: 'Häufig gestellte Fragen',
@@ -830,11 +852,12 @@ export const de: Translation = {
   },
   footer: {
     tagline: 'Entwicklung hochperformanter Webprodukte mit AI-gestützter Geschwindigkeit.',
-    legalNotice: 'Rechnungsstellung konform mit EU-Vorgaben für Unternehmen und Freiberufler. Einhaltung von DSGVO-Standards.',
+    legalNotice: 'Entwickelt unter Einhaltung der EU-DSGVO, des spanischen LOPDGDD, der Barrierefreiheit nach EAA 2026 sowie der Transparenzvorgaben des EU AI Act.',
     copyright: 'Alle Rechte vorbehalten.',
     madeWith: 'Erstellt mit',
     techUsing: 'Next.js 16, React 19, TypeScript, Tailwind CSS & Hybrid RAG AI Assistant',
     cookieSettings: 'Cookie-Einstellungen',
+    legalNoticeLink: 'Impressum',
     privacyPolicy: 'Datenschutzerklärung',
     cookiePolicy: 'Cookie-Richtlinie',
   },

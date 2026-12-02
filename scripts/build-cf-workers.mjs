@@ -38,6 +38,7 @@ function verifyExportOutputs() {
     'ua.html',
     'es.html',
     'de.html',
+    'en/legal-notice.html',
     '404.html',
     'sitemap.xml',
     'robots.txt',
@@ -45,6 +46,7 @@ function verifyExportOutputs() {
     'llms.txt',
     'llms-full.txt',
     'yusupovartur-indexnow-2026-v1.txt',
+    '.well-known/security.txt',
     '_headers',
     '_redirects',
   ]

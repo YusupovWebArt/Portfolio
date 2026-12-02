@@ -339,6 +339,17 @@ export interface Translation {
         benefit: string
       }>
     }
+    pricingTransparency: {
+      badge: string
+      title: string
+      subtitle: string
+      modelsTitle: string
+      models: string[]
+      factorsTitle: string
+      factors: string[]
+      promise: string
+      ctaEstimator: string
+    }
   }
   contact: {
     badge: string
@@ -373,6 +384,9 @@ export interface Translation {
       clearButton: string
       sendButton: string
       welcomeMessage: string
+      aiDisclosureShort: string
+      aiDisclosure: string
+      aiPrivacyLink: string
       assistantName: string
       liveConsole: string
       faqHeader: string
@@ -410,6 +424,7 @@ export interface Translation {
     madeWith: string
     techUsing: string
     cookieSettings: string
+    legalNoticeLink: string
     privacyPolicy: string
     cookiePolicy: string
   }

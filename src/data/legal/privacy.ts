@@ -37,7 +37,8 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Crucial privacy and security standards governing the AI Assistant console:',
         ],
         bulletPoints: [
-          'Ephemeral Processing: User questions and synthesized AI answers are processed ephemerally in volatile memory to stream answers in real time. No permanent database logging, conversational profiling, or training on user submissions is performed.',
+          'EU AI Act Art. 50(1) Transparency: Users are explicitly notified prior to and during conversation that they are interacting with an automated AI system (not a human), and that generated answers are informational and non-binding.',
+          'Ephemeral Processing & Pseudonymized Rate Limiting: User questions and synthesized AI answers are processed ephemerally in volatile memory (deterministic local synthesis by default; external LLM only if explicitly enabled) with HMAC-SHA256 pseudonymized IP rate limiting. No permanent database logging, conversational profiling, or model training on user submissions is performed.',
           'Local-First Context: Session message history is retained strictly within the visitor\'s browser sessionStorage and is immediately wiped when clicking Clear Chat or closing the browsing session.',
           'Strict Prohibition of Sensitive Data: Visitors are expressly prohibited from submitting proprietary business trade secrets, third-party confidential credentials, health or medical data, or special categories of personal data (GDPR Art. 9) into the chat console.',
         ],
@@ -47,7 +48,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
         title: '4. Data Recipients & International Transfers',
         paragraphs: [
           'Personal data is never sold, rented, or transferred to third parties for commercial or advertising purposes.',
-          'Technical telemetry data collected through Google Analytics 4 is processed under the EU-US Data Privacy Framework with IP anonymization enabled. Hosting and static asset distribution are delivered via Vercel Edge Network and Cloudflare infrastructure with strict Content Security Policies (CSP).',
+          'Technical telemetry data collected through Google Analytics 4 is processed under the EU-US Data Privacy Framework with IP anonymization enabled. Hosting, serverless API execution, and static asset distribution are delivered via Cloudflare Workers and the Cloudflare Edge Network with strict Content Security Policies (CSP).',
         ],
       },
       {
@@ -103,7 +104,8 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Garantías estrictas de privacidad y seguridad aplicadas a la consola de IA:',
         ],
         bulletPoints: [
-          'Tratamiento Efímero: Las preguntas del usuario y las respuestas sintetizadas por la IA se procesan de forma estrictamente efímera en memoria para generar la respuesta en streaming. No se realiza almacenamiento en bases de datos persistentes ni entrenamiento de modelos con las entradas del usuario.',
+          'Transparencia Art. 50.1 Reglamento Europeo de IA: Se informa de forma visible desde el primer mensaje de que el usuario interactúa con un sistema automatizado de IA (no una persona) y que las respuestas tienen carácter meramente informativo y no vinculante.',
+          'Tratamiento Efímero y Limitación de Tasa Seudonimizada: Las consultas y respuestas se procesan de forma estrictamente efímera en memoria (síntesis local determinista por defecto; LLM externo solo si se habilita) con limitación de tasa mediante hash HMAC-SHA256 de IP. No existe registro en bases de datos persistentes ni entrenamiento con entradas del usuario.',
           'Almacenamiento Local de Sesión: El historial temporal de mensajes se mantiene únicamente en el almacenamiento local del navegador del visitante (sessionStorage) y se elimina de inmediato al pulsar "Limpiar chat" o cerrar la ventana de navegación.',
           'Prohibición de Datos Confidenciales o Médicos: Queda expresamente prohibido introducir secretos comerciales, claves de acceso confidenciales de terceros, datos de salud o categorías especiales de datos personales (art. 9 RGPD) en la consola de chat.',
         ],
@@ -113,7 +115,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
         title: '4. Destinatarios y Transferencias Internacionales',
         paragraphs: [
           'Los datos personales de los usuarios no se venden, alquilan ni ceden a terceros para fines comerciales o publicitarios.',
-          'Los datos de telemetría analítica de Google Analytics 4 se gestionan bajo el marco de privacidad UE-EE.UU. (Data Privacy Framework) con anonimización de direcciones IP. El alojamiento y distribución de recursos estáticos se realiza mediante la red perimetral de Vercel y Cloudflare con estrictas cabeceras de seguridad (CSP).',
+          'Los datos de telemetría analítica de Google Analytics 4 se gestionan bajo el marco de privacidad UE-EE.UU. (Data Privacy Framework) con anonimización de direcciones IP. El alojamiento, la ejecución de API en el borde y la distribución de recursos estáticos se realizan mediante Cloudflare Workers y la red perimetral de Cloudflare con estrictas cabeceras de seguridad (CSP).',
         ],
       },
       {
@@ -169,7 +171,8 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Ключові стандарти приватності консолі:',
         ],
         bulletPoints: [
-          'Ефемерна обробка: Запити користувача та згенеровані відповіді обробляються виключно в оперативній пам\'яті в режимі реального часу. Жодні діалоги не записуються до постійних баз даних.',
+          'Прозорість за ст. 50(1) EU AI Act: Відвідувач прямо повідомляється з першого повідомлення, що спілкується з автоматизованою ШІ-системою (а не з людиною), а відповіді мають інформаційний і необов\'язковий характер.',
+          'Ефемерна обробка та псевдонімізований Rate Limiting: Запити користувача та відповіді обробляються виключно в оперативній пам\'яті (детермінований локальний синтез за замовчуванням; зовнішній LLM лише за окремого увімкнення) із захистом від зловживань через HMAC-SHA256 хеш IP. Жодні діалоги не записуються до баз даних.',
           'Локальна історія: Тимчасова історія повідомлень зберігається виключно у браузері відвідувача (sessionStorage) і повністю очищається при натисканні "Очистити чат" або закритті вкладки.',
           'Заборона конфіденційних даних: Відвідувачам суворо заборонено вводити комерційні таємниці, конфіденційні паролі третіх осіб або медичні дані спеціальних категорій (ст. 9 GDPR).',
         ],
@@ -179,7 +182,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
         title: '4. Одержувачі даних та міжнародні передачі',
         paragraphs: [
           'Персональні дані за жодних обставин не продаються і не передаються третім особам у маркетингових цілях.',
-          'Збір аналітики Google Analytics 4 регулюється рамкою конфіденційності EU-US Data Privacy Framework з увімкненою анонімізацією IP-адрес.',
+          'Збір аналітики Google Analytics 4 регулюється рамкою конфіденційності EU-US Data Privacy Framework з увімкненою анонімізацією IP-адрес. Хостинг, серверлес-обробка API та роздача статичних ресурсів здійснюються через інфраструктуру Cloudflare Workers та мережу Cloudflare Edge із суворою політикою Content Security Policy (CSP).',
         ],
       },
       {
@@ -235,7 +238,8 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Strenge Datenschutz- und Sicherheitsstandards für die KI-Konsole:',
         ],
         bulletPoints: [
-          'Flüchtige Echtzeitverarbeitung: Nutzereingaben und synthetisierte KI-Antworten werden ausschließlich flüchtig im Arbeitsspeicher verarbeitet. Es erfolgt keine dauerhafte Datenbankprotokollierung, kein Profiling und kein Modelltraining mit Ihren Eingaben.',
+          'KI-Transparenz gemäß Art. 50 Abs. 1 EU AI Act: Nutzer werden von Beginn an klar darüber informiert, dass sie mit einem automatisierten KI-System (keinem Menschen) interagieren und die Antworten rein informativ sowie unverbindlich sind.',
+          'Flüchtige Echtzeitverarbeitung & Pseudonymisiertes Rate-Limiting: Nutzereingaben und KI-Antworten werden ausschließlich flüchtig im Arbeitsspeicher verarbeitet (standardmäßig deterministische lokale Synthese; externes LLM nur falls explizit aktiviert), geschützt durch HMAC-SHA256-IP-Hashing ohne dauerhafte Datenbankprotokollierung oder Modelltraining.',
           'Lokaler Sitzungsverlauf: Der temporäre Chatverlauf wird ausschließlich im sessionStorage Ihres Browsers vorgehalten und beim Klicken auf "Chat leeren" oder beim Schließen des Tabs sofort gelöscht.',
           'Verbot sensibler Daten: Besuchern ist es ausdrücklich untersagt, Geschäftsgeheimnisse, vertrauliche Zugangsdaten Dritter, Gesundheitsdaten oder besondere Kategorien personenbezogener Daten (Art. 9 DSGVO) in die Chat-Konsole einzugeben.',
         ],
@@ -245,7 +249,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
         title: '4. Empfänger & internationale Datentransfers',
         paragraphs: [
           'Personenbezogene Daten werden niemals zu kommerziellen oder Werbezwecken verkauft, vermietet oder an unbefugte Dritte weitergegeben.',
-          'Statistische Telemetriedaten über Google Analytics 4 werden unter dem EU-US Data Privacy Framework mit aktivierter IP-Anonymisierung verarbeitet. Hosting und Auslieferung statischer Assets erfolgen über Vercel Edge Network und Cloudflare mit strengen Content Security Policies (CSP).',
+          'Statistische Telemetriedaten über Google Analytics 4 werden unter dem EU-US Data Privacy Framework mit aktivierter IP-Anonymisierung verarbeitet. Hosting, Serverless-API-Ausführung und Auslieferung statischer Assets erfolgen über Cloudflare Workers und das Cloudflare Edge Network mit strengen Content Security Policies (CSP).',
         ],
       },
       {

@@ -31,6 +31,7 @@ import ContactActionCard from './chat/ContactActionCard'
 import StackComparisonCard from './chat/StackComparisonCard'
 import ProjectEstimateCalculatorCard from './chat/ProjectEstimateCalculatorCard'
 import ServiceRecommendationCard from './chat/ServiceRecommendationCard'
+import AiDisclosureNotice from './chat/AiDisclosureNotice'
 
 export interface ProjectChatContextDetail {
   projectSlug: string
@@ -96,8 +97,8 @@ const ChatModal = ({
       {
         id: 'welcome',
         from: 'bot',
-        text: "Hi! I am Artur's AI assistant powered by a custom Hybrid RAG engine. I have indexed all 71 portfolio case studies, architectures, and tech stacks. Ask me about any project, skill, or experience!",
-        source: 'Hybrid RAG · 71-Project Knowledge Base',
+        text: ct.welcomeMessage,
+        source: ct.defaultSource,
         timestamp: new Date(),
       },
     ]
@@ -115,9 +116,34 @@ const ChatModal = ({
 
     const handleOpenChat = (event: Event) => {
       event.stopImmediatePropagation()
-      const customEvent = event as CustomEvent<{ messages?: Message[] }>
+      const customEvent = event as CustomEvent<{ messages?: Message[]; mode?: string }>
       if (customEvent.detail?.messages && customEvent.detail.messages.length > 1) {
         setMessages(customEvent.detail.messages)
+      }
+      if (customEvent.detail?.mode === 'estimator') {
+        const estimatorIntro =
+          lang === 'ua'
+            ? 'Скористайтеся інтерактивним калькулятором нижче, щоб розрахувати орієнтовні терміни та обсяг робіт для вашого проєкту:'
+            : lang === 'es'
+              ? 'Utiliza la calculadora interactiva a continuación para estimar el alcance y cronograma de entrega de tu proyecto:'
+              : lang === 'de'
+                ? 'Nutzen Sie den interaktiven Kalkulator unten, um den geschätzten Umfang und Zeitplan für Ihr Projekt zu berechnen:'
+                : 'Use the interactive estimator below to calculate estimated delivery turnaround and scope for your project:'
+        setMessages((prev) =>
+          prev.some((m) => m.showEstimateCalculator)
+            ? prev
+            : [
+                ...prev,
+                {
+                  id: `bot-event-estimator-${Date.now()}`,
+                  from: 'bot',
+                  text: estimatorIntro,
+                  source: ct.defaultSource,
+                  showEstimateCalculator: true,
+                  timestamp: new Date(),
+                },
+              ],
+        )
       }
       setInternalOpen(true)
     }
@@ -728,12 +754,12 @@ const ChatModal = ({
       if (projectContext && messages.length === 1) {
         const contextWelcome =
           lang === 'ua'
-            ? `Активний контекст: **${projectContext.projectTitle}**. Я завантажив його архітектуру, технічний стек, ключові функції та інженерні рішення. Оберіть швидкий запит нижче або поставте своє запитання щодо цього проєкту!`
+            ? `Повідомлення про ШІ (ст. 50 EU AI Act): Ви спілкуєтеся з автоматизованим ШІ-асистентом. Активний контекст: **${projectContext.projectTitle}**. Я завантажив його архітектуру, технічний стек, ключові функції та інженерні рішення. Оберіть швидкий запит нижче або поставте своє запитання щодо цього проєкту!`
             : lang === 'es'
-              ? `Contexto activo: **${projectContext.projectTitle}**. He cargado su arquitectura, stack técnico, funcionalidades clave y soluciones de ingeniería. Elige una consulta rápida abajo o haz cualquier pregunta sobre este proyecto.`
+              ? `Aviso de IA (Art. 50 EU AI Act): Está interactuando con un asistente automatizado de IA. Contexto activo: **${projectContext.projectTitle}**. He cargado su arquitectura, stack técnico, funcionalidades clave y soluciones de ingeniería. Elige una consulta rápida abajo o haz cualquier pregunta sobre este proyecto.`
               : lang === 'de'
-                ? `Aktiver Kontext: **${projectContext.projectTitle}**. Ich habe Architektur, Tech-Stack, Schlüsselfunktionen und Engineering-Details geladen. Wählen Sie unten eine Schnellabfrage oder stellen Sie Ihre konkrete Frage zu diesem Projekt!`
-                : `Active context: **${projectContext.projectTitle}**. I have loaded its architecture, tech stack, key features, and engineering case study. Pick a quick query below or ask any specific question about this project!`
+                ? `KI-Hinweis (Art. 50 EU AI Act): Sie interagieren mit einem automatisierten KI-Assistenten. Aktiver Kontext: **${projectContext.projectTitle}**. Ich habe Architektur, Tech-Stack, Schlüsselfunktionen und Engineering-Details geladen. Wählen Sie unten eine Schnellabfrage oder stellen Sie Ihre konkrete Frage zu diesem Projekt!`
+                : `Automated AI Assistant (EU AI Act Art. 50): You are interacting with an automated AI system. Active context: **${projectContext.projectTitle}**. I have loaded its architecture, tech stack, key features, and engineering case study. Pick a quick query below or ask any specific question about this project!`
         const activeSource =
           lang === 'ua'
             ? `Активний кейс · ${projectContext.projectTitle}`
@@ -988,6 +1014,13 @@ const ChatModal = ({
             </button>
           </div>
         </div>
+
+        {/* EU AI Act Art. 50(1) Persistent Non-Dismissible Disclosure */}
+        <AiDisclosureNotice
+          text={ct.aiDisclosureShort}
+          privacyHref={`/${lang}/privacy-policy`}
+          privacyLabel={ct.aiPrivacyLink}
+        />
 
         {/* Pinned Active Project Context Bar */}
         {projectContext && (

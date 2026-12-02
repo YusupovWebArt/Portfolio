@@ -269,6 +269,7 @@ export async function POST(req: Request) {
 
     const encodedMetadata = encodeURIComponent(
       JSON.stringify({
+        aiDisclosure: true,
         sourceLabel,
         showContactCard: showContact,
         showStackComparison: showStack,
@@ -288,6 +289,7 @@ export async function POST(req: Request) {
         status: 200,
         headers: {
           'Content-Type': 'text/plain; charset=utf-8',
+          'X-AI-Interaction': 'true',
           'X-Chat-Metadata': encodedMetadata,
         },
       })
@@ -332,6 +334,7 @@ export async function POST(req: Request) {
 
     return result.toTextStreamResponse({
       headers: {
+        'X-AI-Interaction': 'true',
         'X-Chat-Metadata': encodedMetadata,
       },
     })

@@ -99,7 +99,7 @@ describe('Generative UI StackComparisonCard & ProjectEstimateCalculatorCard Spec
     expect(screen.getByText('Umfang und Zeitplan für Ihr Projekt schätzen')).toBeInTheDocument()
   })
 
-  it('should render ServiceRecommendationCard with metrics and trigger WhatsApp action', () => {
+  it('should render ServiceRecommendationCard with metrics and trigger WhatsApp action', async () => {
     const service = getServiceBySlug('white-label-agency-partner')!
     expect(service).toBeDefined()
 
@@ -115,7 +115,9 @@ describe('Generative UI StackComparisonCard & ProjectEstimateCalculatorCard Spec
     // WhatsApp action
     const whatsappBtn = screen.getByRole('button', { name: /Consultar por WhatsApp/i })
     fireEvent.click(whatsappBtn)
-    expect(openSpy).toHaveBeenCalledWith('es', service.content.es.whatsappMessage)
+    await vi.waitFor(() => {
+      expect(openSpy).toHaveBeenCalledWith('es', service.content.es.whatsappMessage)
+    })
 
     openSpy.mockRestore()
   })

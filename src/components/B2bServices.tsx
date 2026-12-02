@@ -196,6 +196,81 @@ const B2bServices = () => {
           })}
         </div>
 
+        {/* Transparent Scope & Estimation Framework (Zero Hardcoded Prices) */}
+        <div
+          data-testid="pricing-transparency-block"
+          className="mt-14 max-w-5xl mx-auto rounded-3xl p-6 sm:p-8 lg:p-10 bg-white/90 dark:bg-slate-900/85 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-xl text-left"
+        >
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 pb-6 border-b border-slate-200/70 dark:border-slate-800">
+            <div className="max-w-3xl">
+              <span className="inline-block px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-purple-100 dark:bg-lime-500/15 text-purple-700 dark:text-lime-400 mb-3">
+                {b2b.pricingTransparency.badge}
+              </span>
+              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-2">
+                {b2b.pricingTransparency.title}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                {b2b.pricingTransparency.subtitle}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                if (typeof window !== 'undefined') {
+                  window.dispatchEvent(
+                    new CustomEvent('open-ai-chat', {
+                      detail: { mode: 'estimator' },
+                    }),
+                  )
+                }
+              }}
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold text-white bg-purple-600 hover:bg-purple-700 dark:bg-lime-500 dark:hover:bg-lime-400 dark:text-slate-950 shadow-md transition-all duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-700 dark:focus-visible:outline-lime-400"
+            >
+              <Sparkles className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{b2b.pricingTransparency.ctaEstimator}</span>
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 py-6">
+            <div>
+              <h4 className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-lime-400 mb-3.5">
+                {b2b.pricingTransparency.modelsTitle}
+              </h4>
+              <ul className="space-y-3">
+                {b2b.pricingTransparency.models.map((item, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <span className="mt-0.5 w-4 h-4 rounded-full bg-purple-100 dark:bg-lime-500/15 text-purple-700 dark:text-lime-400 flex items-center justify-center shrink-0">
+                      <Check className="w-2.5 h-2.5" aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-lime-400 mb-3.5">
+                {b2b.pricingTransparency.factorsTitle}
+              </h4>
+              <ul className="space-y-3">
+                {b2b.pricingTransparency.factors.map((item, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <span className="mt-0.5 w-4 h-4 rounded-full bg-blue-100 dark:bg-sky-500/15 text-blue-700 dark:text-sky-400 flex items-center justify-center shrink-0">
+                      <Check className="w-2.5 h-2.5" aria-hidden="true" />
+                    </span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="pt-4 border-t border-slate-200/70 dark:border-slate-800 flex items-start gap-2.5 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-200">
+            <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
+            <p>{b2b.pricingTransparency.promise}</p>
+          </div>
+        </div>
+
         {/* Global Catalog Link CTA */}
         <div className="mt-14 text-center">
           <a

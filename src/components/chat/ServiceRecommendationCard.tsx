@@ -12,7 +12,6 @@ import {
 } from 'react-icons/lu'
 import { FaWhatsapp as WhatsappIcon } from 'react-icons/fa'
 import type { ServiceItem } from '../../data/services/types'
-import { openWhatsAppDirect } from '../../lib/contacts'
 
 interface ServiceRecommendationCardProps {
   service: ServiceItem
@@ -37,7 +36,9 @@ export default function ServiceRecommendationCard({
   const Icon = iconMap[service.iconName] || Layout
 
   const handleWhatsApp = () => {
-    openWhatsAppDirect(locale, content.whatsappMessage)
+    void import('../../lib/contacts').then(({ openWhatsAppDirect }) => {
+      openWhatsAppDirect(locale, content.whatsappMessage)
+    })
   }
 
   const handleServiceClick = (e: React.MouseEvent) => {

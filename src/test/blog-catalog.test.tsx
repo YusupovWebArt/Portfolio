@@ -30,7 +30,8 @@ describe('BlogCatalogView Specification (TDD)', () => {
     // Clear search
     const clearBtn = screen.getByLabelText(/Clear search/i)
     fireEvent.click(clearBtn)
-    expect(screen.getByText(/Autonomous Hybrid RAG/i)).toBeDefined()
+    expect(screen.getByText(allBlogPosts[0].title.en)).toBeDefined()
+    expect(screen.getAllByText(/Autonomous Hybrid RAG/i).length).toBeGreaterThan(0)
   })
 
   it('filters articles by clicking category pills in the sidebar', () => {

@@ -677,7 +677,7 @@ export const en: Translation = {
     },
     pymesContent: {
       title: 'High-Performance Web Solutions for Your Business',
-      subtitle: 'Transforming your web presence (clinics, workshops, woodworking, local services) into a reliable source of inquiries and booked appointments.',
+      subtitle: 'Transforming your web presence (private clinics, B2B SaaS, e-commerce brands, legal & consulting firms) into a predictable source of qualified inquiries and booked appointments.',
       cards: [
         {
           title: 'Web Redesign & Modernization',
@@ -764,6 +764,25 @@ export const en: Translation = {
         },
       ],
     },
+    pricingTransparency: {
+      badge: 'Scope & Estimation Framework',
+      title: 'How Project Scope & Pricing Work',
+      subtitle: 'Every engineering engagement is scoped transparently around measurable deliverables, technical complexity, and timeline - with zero hidden retainers or vague agency markups.',
+      modelsTitle: '3 Collaboration Formats',
+      models: [
+        'Fixed-Scope Milestones - clear written specification, staged delivery milestones, and a locked budget agreed before kickoff.',
+        'Dedicated Engineering Sprints - weekly or bi-weekly React 19 / Next.js 16 / WordPress execution cycles for evolving product roadmaps.',
+        'White-Label Agency Partner (NDA) - confidential senior capacity for digital studios and consultancies with predictable partner rates.',
+      ],
+      factorsTitle: 'What Determines the Estimate',
+      factors: [
+        'Architecture & Integrations - static/SSR Next.js 16 vs custom WooCommerce/Shopify checkout, CRM, ERP, or payment workflows.',
+        'Multilingual, SEO & Compliance Scope - number of locales, programmatic SEO/GEO schemas, WCAG 2.2 AA accessibility, and GDPR/AI Act guardrails.',
+        'Data Migration & Custom AI - legacy content migration volume, custom Hybrid RAG knowledge indexing, and automated testing requirements.',
+      ],
+      promise: 'Share your URL or brief via WhatsApp, Email, or the AI Project Estimator - you receive a structured written breakdown of deliverables and timeline within 24-48 hours.',
+      ctaEstimator: 'Launch Interactive AI Scope Estimator',
+    },
   },
   contact: {
     badge: 'Get In Touch',
@@ -772,14 +791,14 @@ export const en: Translation = {
       highlight: 'extraordinary',
     },
     description:
-      'Ready to bring your project to life? Choose a messaging channel below or test my Hybrid RAG AI assistant trained on all 71 portfolio projects.',
+      'Ready to bring your project to life? Choose a direct 1-click channel below or ask my Hybrid RAG AI assistant trained on all 71 portfolio projects and 48 engineering articles.',
     directChannels: 'Direct Channels',
     followCredentials: 'Follow Credentials',
     reveal: {
-      email: 'Click to reveal email',
-      phone: 'Click to reveal WhatsApp',
-      telegram: 'Click to reveal Telegram',
-      revealLabel: 'Click to reveal',
+      email: 'Send email (1-click)',
+      phone: 'Chat on WhatsApp (1-click)',
+      telegram: 'Message on Telegram (1-click)',
+      revealLabel: 'Open direct channel',
       noscript: 'JavaScript is required to display direct contact links. You can reach out directly via LinkedIn: linkedin.com/in/artur-iusupov/',
     },
     contactTags: {
@@ -798,7 +817,10 @@ export const en: Translation = {
       placeholder: 'Type a question...',
       clearButton: 'Clear',
       sendButton: 'Send',
-      welcomeMessage: "Hi! I am Artur's AI assistant powered by a custom Hybrid RAG engine. I have indexed all 71 portfolio case studies, architectures, and tech stacks. Ask me about any project, skill, or experience!",
+      welcomeMessage: "Automated AI Assistant (EU AI Act Art. 50): Hi! I am Artur's automated Hybrid RAG AI assistant - you are interacting with an artificial intelligence system, not a human. I have indexed all 71 portfolio case studies and 48 engineering articles. Ask me about architectures, tech stacks, or project scoping!",
+      aiDisclosureShort: 'EU AI Act Art. 50 Notice: You are interacting with an automated Hybrid RAG AI assistant, not a human.',
+      aiDisclosure: 'Transparency Notice (EU AI Act Art. 50): Responses in this console are generated automatically by an artificial intelligence system grounded in portfolio documentation and do not constitute binding legal or commercial offers.',
+      aiPrivacyLink: 'AI & Privacy Policy',
       assistantName: "Artur's RAG AI Assistant",
       liveConsole: 'Hybrid RAG · 71 Case Studies Indexed',
       faqHeader: 'Frequently Asked Questions',
@@ -831,11 +853,12 @@ export const en: Translation = {
   },
   footer: {
     tagline: 'Engineering high-performance web products with AI-augmented velocity.',
-    legalNotice: 'Invoicing compliant with EU regulations for professionals and businesses. Adherence to GDPR & LOPDGDD standards.',
+    legalNotice: 'Engineered in compliance with EU GDPR, Spanish LOPDGDD, EAA 2026 accessibility, and EU AI Act transparency standards.',
     copyright: 'All rights reserved.',
     madeWith: 'Built with',
     techUsing: 'Next.js 16, React 19, TypeScript, Tailwind CSS & Hybrid RAG AI Assistant',
     cookieSettings: 'Cookie Settings',
+    legalNoticeLink: 'Legal Notice',
     privacyPolicy: 'Privacy Policy',
     cookiePolicy: 'Cookie Policy',
   },

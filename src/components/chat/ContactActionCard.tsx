@@ -8,7 +8,6 @@ import {
   LuPhone as Phone,
 } from 'react-icons/lu'
 import { trackCvDownload, trackContactClick } from '../../lib/analytics'
-import { openWhatsAppDirect } from '../../lib/contacts'
 
 interface ContactActionCardProps {
   locale?: 'en' | 'ua' | 'es' | 'de'
@@ -19,7 +18,7 @@ const LABELS = {
   en: {
     badge: 'Available for Remote Roles & Contracts',
     title: 'Connect Directly with Artur',
-    subtitle: 'Reveal protected Email, WhatsApp, or Telegram in the Contact section or download the full CV.',
+    subtitle: 'Message in 1 click via Email, WhatsApp, or Telegram in the Contact section or download the full CV.',
     contactBtn: 'Open Direct Contacts',
     whatsAppBtn: 'Chat on WhatsApp',
     cvBtn: 'Download CV (PDF)',
@@ -27,7 +26,7 @@ const LABELS = {
   ua: {
     badge: 'Відкритий до проєктів та співпраці',
     title: 'Прямий зв\'язок з Артуром',
-    subtitle: 'Відкрийте захищені Email, WhatsApp або Telegram у секції контактів або завантажте резюме.',
+    subtitle: 'Напишіть в 1 клік через Email, WhatsApp або Telegram у секції контактів або завантажте резюме.',
     contactBtn: 'Перейти до контактів',
     whatsAppBtn: 'Чат у WhatsApp',
     cvBtn: 'Завантажити резюме (PDF)',
@@ -35,7 +34,7 @@ const LABELS = {
   es: {
     badge: 'Disponible para Proyectos y Contratos',
     title: 'Contacto Directo con Artur',
-    subtitle: 'Descubre Email, WhatsApp o Telegram protegidos en la sección de Contacto o descarga el CV.',
+    subtitle: 'Escriba en 1 clic por Email, WhatsApp o Telegram en la sección de Contacto o descargue el CV.',
     contactBtn: 'Ir a Contactos Directos',
     whatsAppBtn: 'Escribir por WhatsApp',
     cvBtn: 'Descargar CV (PDF)',
@@ -43,7 +42,7 @@ const LABELS = {
   de: {
     badge: 'Verfügbar für Remote-Rollen & Projekte',
     title: 'Direkter Kontakt mit Artur',
-    subtitle: 'Geschützte E-Mail, WhatsApp oder Telegram im Kontaktbereich anzeigen oder Lebenslauf herunterladen.',
+    subtitle: 'Starten Sie mit 1 Klick E-Mail, WhatsApp oder Telegram im Kontaktbereich oder laden Sie den Lebenslauf herunter.',
     contactBtn: 'Zu den Direktkontakten',
     whatsAppBtn: 'Auf WhatsApp schreiben',
     cvBtn: 'Lebenslauf (PDF)',
@@ -75,7 +74,9 @@ export default function ContactActionCard({
 
   const handleWhatsAppClick = () => {
     trackContactClick('whatsapp_direct')
-    openWhatsAppDirect(locale)
+    void import('../../lib/contacts').then(({ openWhatsAppDirect }) => {
+      openWhatsAppDirect(locale)
+    })
   }
 
   return (

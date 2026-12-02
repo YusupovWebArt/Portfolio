@@ -1,0 +1,6 @@
+Contact: https://www.yusupovartur.com/en#contact
+Contact: https://github.com/YusupovWebArt/Portfolio/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, es, de, uk
+Canonical: https://www.yusupovartur.com/.well-known/security.txt
+Policy: https://github.com/YusupovWebArt/Portfolio/blob/master/SECURITY.md
