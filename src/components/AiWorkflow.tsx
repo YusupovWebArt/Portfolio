@@ -398,7 +398,7 @@ const AiWorkflow = () => {
               />
               <span>{vis.pipelineLabel}</span>
             </span>
-            <span className="lg:hidden text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+            <span className="lg:hidden text-[11px] text-slate-600 dark:text-slate-400 font-medium">
               {aw.tabs.swipe} →
             </span>
           </div>
@@ -469,7 +469,7 @@ const AiWorkflow = () => {
                         >
                           {category.icon}
                         </span>
-                        <span className="font-mono text-xs font-bold text-slate-500 dark:text-slate-400">
+                        <span className="font-mono text-xs font-bold text-slate-700 dark:text-slate-300">
                           {category.phaseCode}
                         </span>
                       </div>
