@@ -102,7 +102,7 @@ export default function ServiceCatalogView({
         <nav aria-label="Breadcrumb" className="mb-8">
           <Link
             href={`/${locale}`}
-            className="inline-flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition-colors focus-visible:outline-2 focus-visible:outline-purple-500 rounded-md py-1 px-1.5 -ml-1.5"
+            className="inline-flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition-colors focus-visible:outline-2 focus-visible:outline-purple-500 rounded-md py-1 px-1.5 -ml-1.5 cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>{backLabel}</span>
@@ -193,7 +193,7 @@ export default function ServiceCatalogView({
 
                   {/* Title */}
                   <h2 className="text-xl font-bold text-slate-900 dark:text-white tracking-tight mb-3 group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors">
-                    <Link href={`/${locale}/services/${service.slug}`} className="focus:outline-none">
+                    <Link href={`/${locale}/services/${service.slug}`} className="focus:outline-none cursor-pointer">
                       {content.title}
                     </Link>
                   </h2>
@@ -225,7 +225,7 @@ export default function ServiceCatalogView({
                 <div className="pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center gap-3">
                   <Link
                     href={`/${locale}/services/${service.slug}`}
-                    className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-slate-900 hover:bg-purple-600 dark:bg-slate-800 dark:hover:bg-slate-700 shadow-sm transition-colors"
+                    className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-slate-900 hover:bg-purple-600 dark:bg-slate-800 dark:hover:bg-slate-700 shadow-sm transition-colors cursor-pointer"
                   >
                     <span>
                       {locale === 'es'

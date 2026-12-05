@@ -87,7 +87,7 @@ const B2bServices = () => {
                 isPymes
                   ? 'bg-white dark:bg-slate-900 text-purple-600 dark:text-lime-400 shadow-md scale-[1.01] sm:scale-[1.02]'
                   : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-              }`}
+              } cursor-pointer`}
             >
               <Briefcase className="w-4 h-4 shrink-0" />
               <span className="leading-snug">{b2b.tabs.pymes}</span>
@@ -100,7 +100,7 @@ const B2bServices = () => {
                 !isPymes
                   ? 'bg-white dark:bg-slate-900 text-purple-600 dark:text-lime-400 shadow-md scale-[1.01] sm:scale-[1.02]'
                   : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-              }`}
+              } cursor-pointer`}
             >
               <Building2 className="w-4 h-4 shrink-0" />
               <span className="leading-snug">{b2b.tabs.agencies}</span>
@@ -287,7 +287,7 @@ const B2bServices = () => {
                 window.open(`https://www.yusupovartur.com/${lang}/services`, '_blank', 'noopener,noreferrer')
               }
             }}
-            className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm font-bold text-white bg-slate-900 hover:bg-purple-600 dark:bg-slate-800 dark:hover:bg-slate-700 shadow-md transition-all duration-200"
+            className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl text-sm font-bold text-white bg-slate-900 hover:bg-purple-600 dark:bg-slate-800 dark:hover:bg-slate-700 shadow-md transition-all duration-200 cursor-pointer"
           >
             <span>
               {lang === 'es'

@@ -284,7 +284,7 @@ const Skills = () => {
                   <button
                     key={index}
                     onClick={() => setActiveTab(index)}
-                    className={`snap-start flex-shrink-0 flex items-center space-x-2 px-4 py-2.5 rounded-full border transition-all duration-300 text-xs font-semibold
+                    className={`snap-start flex-shrink-0 flex items-center space-x-2 px-4 py-2.5 rounded-full border transition-all duration-300 text-xs font-semibold cursor-pointer
                       ${isActive
                         ? `bg-gradient-to-r ${category.color} text-white border-transparent shadow-md shadow-slate-900/10`
                         : 'border-slate-200/60 dark:border-white/5 bg-white/40 dark:bg-slate-900/40 text-slate-700 dark:text-slate-300 hover:bg-white/60 dark:hover:bg-slate-900/60'
@@ -312,7 +312,7 @@ const Skills = () => {
                   onClick={() => setActiveTab(index)}
                   className={`group w-full flex items-center space-x-4 p-4 rounded-2xl border transition-all duration-300 text-left
                     ${getTabActiveClasses(category, isActive)}
-                  `}
+                   cursor-pointer`}
                   type="button"
                 >
                   <div

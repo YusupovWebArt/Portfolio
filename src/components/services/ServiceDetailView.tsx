@@ -67,7 +67,7 @@ export default function ServiceDetailView({
         <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
           <Link
             href={`/${locale}`}
-            className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors"
+            className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors cursor-pointer"
           >
             {locale === 'es'
               ? 'Inicio'
@@ -80,7 +80,7 @@ export default function ServiceDetailView({
           <span>/</span>
           <Link
             href={`/${locale}/services`}
-            className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors"
+            className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors cursor-pointer"
           >
             {backToServicesLabel}
           </Link>
@@ -145,7 +145,7 @@ export default function ServiceDetailView({
 
             <Link
               href={`/${locale}/services`}
-              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>{backToServicesLabel}</span>
@@ -332,7 +332,7 @@ export default function ServiceDetailView({
                 </button>
                 <Link
                   href={`/${locale}/blog/autonomous-hybrid-rag-architecture-browser`}
-                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 hover:text-white bg-slate-800/80 hover:bg-slate-800 border border-slate-700/80 transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 hover:text-white bg-slate-800/80 hover:bg-slate-800 border border-slate-700/80 transition-colors cursor-pointer"
                 >
                   <span>
                     {locale === 'es'
@@ -377,7 +377,7 @@ export default function ServiceDetailView({
 
               <Link
                 href={`/${locale}#projects`}
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-purple-600 dark:text-lime-400 hover:underline"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-purple-600 dark:text-lime-400 hover:underline cursor-pointer"
               >
                 <span>
                   {locale === 'es'
@@ -407,7 +407,7 @@ export default function ServiceDetailView({
                   <Link
                     key={slug}
                     href={`/${locale}/projects/${slug}`}
-                    className="group flex flex-col justify-between p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-lg hover:border-purple-300 dark:hover:border-lime-500/40 transition-all duration-300"
+                    className="group flex flex-col justify-between p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-lg hover:border-purple-300 dark:hover:border-lime-500/40 transition-all duration-300 cursor-pointer"
                   >
                     <div>
                       <div className="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 mb-2 font-medium">
@@ -527,7 +527,7 @@ export default function ServiceDetailView({
 
               <Link
                 href={`/${locale}#contact`}
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 hover:text-white bg-slate-800 hover:bg-slate-700 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-semibold text-slate-300 hover:text-white bg-slate-800 hover:bg-slate-700 transition-colors cursor-pointer"
               >
                 <span>
                   {locale === 'es'

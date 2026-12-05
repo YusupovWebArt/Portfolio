@@ -335,7 +335,7 @@ const Header = () => {
     <>
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-purple-600 focus:text-white focus:rounded-lg focus:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white font-medium text-sm transition-transform"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-purple-600 focus:text-white focus:rounded-lg focus:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white font-medium text-sm transition-transform cursor-pointer"
       >
         {t.app.skipToContent}
       </a>
@@ -409,7 +409,7 @@ const Header = () => {
               <a
                 href="https://github.com/YusupovWebArt"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 aria-label={
                   lang === 'ua'
                     ? 'Профіль GitHub'
@@ -419,14 +419,14 @@ const Header = () => {
                         ? 'GitHub-Profil'
                         : 'GitHub Profile'
                 }
-                className="p-1.5 text-slate-600 dark:text-gray-300 hover:text-slate-900 dark:hover:text-white transition-colors"
+                className="p-1.5 text-slate-600 dark:text-gray-300 hover:text-slate-900 dark:hover:text-white transition-colors cursor-pointer"
               >
                 <Github size={20} aria-hidden="true" />
               </a>
               <a
                 href="https://www.linkedin.com/in/artur-iusupov/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 aria-label={
                   lang === 'ua'
                     ? 'Профіль LinkedIn'
@@ -436,14 +436,14 @@ const Header = () => {
                         ? 'LinkedIn-Profil'
                         : 'LinkedIn Profile'
                 }
-                className="p-1.5 text-slate-600 dark:text-gray-300 hover:text-slate-900 dark:hover:text-white transition-colors"
+                className="p-1.5 text-slate-600 dark:text-gray-300 hover:text-slate-900 dark:hover:text-white transition-colors cursor-pointer"
               >
                 <Linkedin size={20} aria-hidden="true" />
               </a>
               <a
                 href="https://x.com/yusupovwebart"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 aria-label={
                   lang === 'ua'
                     ? 'Профіль X'
@@ -453,7 +453,7 @@ const Header = () => {
                         ? 'X-Profil'
                         : 'X Profile'
                 }
-                className="p-1.5 text-slate-600 dark:text-gray-300 hover:text-slate-900 dark:hover:text-white transition-colors"
+                className="p-1.5 text-slate-600 dark:text-gray-300 hover:text-slate-900 dark:hover:text-white transition-colors cursor-pointer"
               >
                 <XIcon size={18} aria-hidden="true" />
               </a>
@@ -547,7 +547,7 @@ const Header = () => {
                   <a
                     href="https://github.com/YusupovWebArt"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     aria-label={
                       lang === 'ua'
                         ? 'Профіль GitHub'
@@ -557,14 +557,14 @@ const Header = () => {
                             ? 'GitHub-Profil'
                             : 'GitHub Profile'
                     }
-                    className="p-2.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-colors"
+                    className="p-2.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer"
                   >
                     <Github size={20} aria-hidden="true" />
                   </a>
                   <a
                     href="https://www.linkedin.com/in/artur-iusupov/"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     aria-label={
                       lang === 'ua'
                         ? 'Профіль LinkedIn'
@@ -574,14 +574,14 @@ const Header = () => {
                             ? 'LinkedIn-Profil'
                             : 'LinkedIn Profile'
                     }
-                    className="p-2.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-colors"
+                    className="p-2.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer"
                   >
                     <Linkedin size={20} aria-hidden="true" />
                   </a>
                   <a
                     href="https://x.com/yusupovwebart"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     aria-label={
                       lang === 'ua'
                         ? 'Профіль X'
@@ -591,7 +591,7 @@ const Header = () => {
                             ? 'X-Profil'
                             : 'X Profile'
                     }
-                    className="p-2.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-colors"
+                    className="p-2.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer"
                   >
                     <XIcon size={18} aria-hidden="true" />
                   </a>

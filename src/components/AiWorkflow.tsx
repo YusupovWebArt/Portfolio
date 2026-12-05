@@ -444,7 +444,7 @@ const AiWorkflow = () => {
 
               return (
                 <div key={category.phaseCode} className="relative flex items-center snap-start shrink-0 w-[260px] lg:w-auto">
-                  <button
+                  <button type="button"
                     ref={(el) => {
                       tabRefs.current[index] = el
                     }}
@@ -635,7 +635,7 @@ const AiWorkflow = () => {
                 <div className="flex items-center justify-between pt-4 border-t border-slate-200/80 dark:border-slate-800">
                   <div className="flex items-center space-x-2">
                     {currentCategory.steps.map((_, stepIdx) => (
-                      <button
+                      <button type="button"
                         key={stepIdx}
                         onClick={() => setActiveStep(stepIdx)}
                         className="min-w-[28px] min-h-[28px] flex items-center justify-center p-1 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-700 dark:focus-visible:outline-lime-400 cursor-pointer"

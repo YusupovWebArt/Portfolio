@@ -407,7 +407,7 @@ const Contact = () => {
                       void openDirectChannel(item.kind)
                     }
                   }}
-                  className="group flex items-center gap-4 p-4 bg-white dark:bg-slate-900 lg:bg-white/40 lg:dark:bg-slate-900/40 lg:backdrop-blur-md border border-slate-200/60 dark:border-white/5 rounded-2xl hover:bg-white/70 dark:hover:bg-slate-900/80 hover:border-slate-300 dark:hover:border-white/10 hover:scale-[1.01] hover:-translate-y-0.5 transition-all duration-300 shadow-sm relative overflow-hidden"
+                  className="group flex items-center gap-4 p-4 bg-white dark:bg-slate-900 lg:bg-white/40 lg:dark:bg-slate-900/40 lg:backdrop-blur-md border border-slate-200/60 dark:border-white/5 rounded-2xl hover:bg-white/70 dark:hover:bg-slate-900/80 hover:border-slate-300 dark:hover:border-white/10 hover:scale-[1.01] hover:-translate-y-0.5 transition-all duration-300 shadow-sm relative overflow-hidden cursor-pointer"
                 >
                   {/* Glass reflections and dynamic glow */}
                   <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-white/10 opacity-30 pointer-events-none" />
@@ -473,10 +473,10 @@ const Contact = () => {
                     key={index}
                     href={social.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     aria-label={social.label}
                     onClick={() => trackContactClick(social.label.toLowerCase())}
-                    className={`p-3 bg-white dark:bg-slate-900 lg:bg-white/40 lg:dark:bg-slate-900/40 lg:backdrop-blur-md border border-slate-200/60 dark:border-white/5 rounded-full text-slate-500 dark:text-slate-400 ${social.hoverColor} transition-all duration-300 hover:scale-110 hover:shadow-sm`}
+                    className={`p-3 bg-white dark:bg-slate-900 lg:bg-white/40 lg:dark:bg-slate-900/40 lg:backdrop-blur-md border border-slate-200/60 dark:border-white/5 rounded-full text-slate-500 dark:text-slate-400 ${social.hoverColor} transition-all duration-300 hover:scale-110 hover:shadow-sm cursor-pointer`}
                     title={social.label}
                   >
                     {social.icon}
@@ -679,7 +679,7 @@ const Contact = () => {
                                 ? faq.questionDe
                                 : faq.question
                         return (
-                          <button
+                          <button type="button"
                             key={idx}
                             onClick={() => {
                               trackAiChatInteraction('faq_click')
@@ -723,7 +723,7 @@ const Contact = () => {
                   <div className="flex flex-wrap gap-1.5">
                     {followUpChips.length > 0
                       ? followUpChips.slice(0, 3).map((chip, idx) => (
-                          <button
+                          <button type="button"
                             key={idx}
                             onClick={() => handleSend(chip)}
                             className="px-3 py-1 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer shadow-xs active:scale-95 bg-white hover:bg-purple-50 text-slate-700 hover:text-purple-700 border border-slate-200 hover:border-purple-300 dark:bg-slate-800 dark:hover:bg-slate-800 dark:text-slate-200 dark:hover:text-lime-300 dark:border-slate-700 dark:hover:border-lime-500/40"
@@ -742,7 +742,7 @@ const Contact = () => {
                                   ? faq.questionDe
                                   : faq.question
                           return (
-                            <button
+                            <button type="button"
                               key={idx}
                               onClick={() => handleSend(questionText)}
                               className="px-3 py-1 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer shadow-xs active:scale-95 bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900 border border-slate-200 hover:border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-800 dark:text-slate-300 dark:hover:text-white dark:border-slate-700 dark:hover:border-slate-600"
@@ -766,7 +766,7 @@ const Contact = () => {
                       aria-label={ct.chatbot.a11y?.inputLabel || ct.chatbot.placeholder || 'Type your question'}
                     />
                   </div>
-                  <button
+                  <button type="button"
                     onClick={() => handleSend(input)}
                     className="w-9 h-9 rounded-full bg-purple-600 hover:bg-purple-700 dark:bg-lime-500 dark:hover:bg-lime-400 text-white dark:text-slate-950 flex items-center justify-center transition-all shadow-md active:scale-95 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-600 dark:focus-visible:outline-lime-400 cursor-pointer"
                     title={ct.chatbot.sendButton}

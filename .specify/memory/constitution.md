@@ -18,6 +18,7 @@ All AI coding agents (Antigravity, Claude Code, Cursor) and human contributors M
 - **Anti-Scraping Obfuscation:** Personal contact information (email, phone, Telegram, WhatsApp) must remain Base64-obfuscated in source files and decrypted exclusively at runtime on client interaction.
 - **Compliance:** Full compliance with EU RGPD, LSSI-CE, and LOPDGDD. Zero non-essential cookies or third-party trackers execute prior to explicit user consent (opt-in). Analytics is limited to Google Analytics 4 operated strictly under Consent Mode v2 (Basic mode: network calls blocked until explicit grant).
 - **Content Security Policy:** Production builds enforce sandboxed headers (`camera=(), microphone=(), geolocation=()`).
+- **External Links SEO & Security Policy (No Link Equity Leakage):** Every external hyperlink pointing to third-party domains (excluding internal routes `/...`, `#...`, `mailto:`, `tel:`, and canonical own domain `yusupovartur.com`) MUST include `target="_blank"` and `rel="nofollow noopener noreferrer"` (including dynamically rendered links in Markdown and AI chat). All `window.open()` calls MUST pass `'noopener,noreferrer'`. Internal and own-domain links MUST NOT carry `nofollow`.
 
 ### Principle 3: Performance and Core Web Vitals Budget
 - **Initial Load:** Sub-second First Contentful Paint (FCP <= 0.8s) and Largest Contentful Paint (LCP <= 1.2s).
@@ -39,6 +40,7 @@ All AI coding agents (Antigravity, Claude Code, Cursor) and human contributors M
 - Semantic HTML landmarks (`header`, `main`, `nav`, `section`, `footer`) are required on all views.
 - Full keyboard operability: interactive elements must support `Tab`, `Enter`, `Space`, and `Escape` for modals.
 - Minimum contrast ratio of 4.5:1 for normal text and 3:1 for large text across both light and dark themes.
+- **Interactive Cursor Affordance (`cursor-pointer`):** Every `<button>`, `<a href>`, Next.js `<Link>`, and `[role="button"]` element MUST display `cursor: pointer` (enforced globally in `src/index.css` and `app/globals.css` base styles AND explicitly with `cursor-pointer` utility classes on components, never `cursor-default` on active controls; `disabled` controls may use `cursor-not-allowed`). All icon-only links and buttons MUST provide an explicit `aria-label` or `sr-only` text, and non-submit buttons MUST specify `type="button"`.
 
 ### Principle 7: Spec-Driven Lifecycle (SDD + SDLC + TDD)
 - Development follows a deterministic phase pipeline:

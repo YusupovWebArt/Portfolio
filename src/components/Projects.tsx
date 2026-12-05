@@ -314,14 +314,14 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
 
         <div className="flex flex-wrap gap-3 mb-8 justify-center">
           {filterIds.map((id) => (
-            <button
+            <button type="button"
               key={id}
               onClick={() => setActiveFilter(id)}
               className={`px-4 py-2 rounded-full font-medium transition ${
                 activeFilter === id
                   ? 'bg-purple-600 text-white dark:bg-lime-500 dark:text-slate-900'
                   : 'bg-slate-100 text-slate-700 dark:bg-slate-700 dark:text-slate-200 hover:bg-purple-100 dark:hover:bg-lime-700'
-              }`}
+              } cursor-pointer`}
               type="button"
             >
               {getFilterLabel(id, pr.filterAll, lang)}
@@ -451,7 +451,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
                   <Link
                     href={projectHref}
                     onClick={(e) => handleCardLinkClick(e, project.id)}
-                    className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors"
+                    className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors cursor-pointer"
                   >
                     {project.title}
                   </Link>
@@ -522,7 +522,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
                   <Link
                     href={projectHref}
                     onClick={(e) => handleCardLinkClick(e, project.id)}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-purple-600 dark:text-lime-400 hover:text-purple-700 dark:hover:text-lime-300 transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-purple-600 dark:text-lime-400 hover:text-purple-700 dark:hover:text-lime-300 transition-colors cursor-pointer"
                   >
                     <span>{pr.viewDetails}</span>
                     <ArrowRight className="w-4 h-4" />
@@ -532,11 +532,11 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
                     <a
                       href={project.liveUrl}
                       target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition"
+                      rel="nofollow noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition cursor-pointer"
                       title={pr.liveSite}
                     >
-                      <ExternalLink className="w-3.5 h-3.5" />
+                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>{pr.liveSite}</span>
                     </a>
                   )}
@@ -598,7 +598,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
               }
               const isCurrent = currentPage === page
               return (
-                <button
+                <button type="button"
                   key={page}
                   onClick={() => {
                     setCurrentPage(page)

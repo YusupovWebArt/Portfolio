@@ -117,7 +117,7 @@ export default function BlogDetailView({
                   {locale === 'ua' ? 'Головна' : locale === 'es' ? 'Inicio' : locale === 'de' ? 'Startseite' : 'Home'}
                 </button>
               ) : (
-                <Link href={`/${locale}`} className="hover:text-purple-600 dark:hover:text-lime-400 transition">
+                <Link href={`/${locale}`} className="hover:text-purple-600 dark:hover:text-lime-400 transition cursor-pointer">
                   {locale === 'ua' ? 'Головна' : locale === 'es' ? 'Inicio' : locale === 'de' ? 'Startseite' : 'Home'}
                 </Link>
               )}
@@ -133,7 +133,7 @@ export default function BlogDetailView({
                   {locale === 'ua' ? 'Блог' : locale === 'es' ? 'Blog' : locale === 'de' ? 'Blog' : 'Blog'}
                 </button>
               ) : (
-                <Link href={`/${locale}/blog`} className="hover:text-purple-600 dark:hover:text-lime-400 transition">
+                <Link href={`/${locale}/blog`} className="hover:text-purple-600 dark:hover:text-lime-400 transition cursor-pointer">
                   {locale === 'ua' ? 'Блог' : locale === 'es' ? 'Blog' : locale === 'de' ? 'Blog' : 'Blog'}
                 </Link>
               )}
@@ -167,7 +167,7 @@ export default function BlogDetailView({
           ) : (
             <Link
               href={`/${locale}/blog`}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-purple-600 dark:text-lime-400 hover:text-purple-700 dark:hover:text-lime-300 transition"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-purple-600 dark:text-lime-400 hover:text-purple-700 dark:hover:text-lime-300 transition cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>
@@ -336,7 +336,7 @@ export default function BlogDetailView({
                   )
                 }
                 return (
-                  <Link key={p.projectId} href={`/${locale}/projects/${p.slug}`}>
+                  <Link key={p.projectId} href={`/${locale}/projects/${p.slug}`} className="cursor-pointer">
                     {btnContent}
                   </Link>
                 )
@@ -471,7 +471,7 @@ export default function BlogDetailView({
                   )
                 }
                 return (
-                  <Link key={p.projectId} href={`/${locale}/projects/${p.slug}`} className="h-full block">
+                  <Link key={p.projectId} href={`/${locale}/projects/${p.slug}`} className="h-full block cursor-pointer">
                     {cardBody}
                   </Link>
                 )
@@ -570,7 +570,7 @@ export default function BlogDetailView({
             </button>
             <Link
               href={`/${locale}?chat=estimator`}
-              className="w-full sm:w-auto px-5 py-3 rounded-xl font-bold text-sm bg-purple-600 hover:bg-purple-500 text-white transition-all shadow-lg flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-5 py-3 rounded-xl font-bold text-sm bg-purple-600 hover:bg-purple-500 text-white transition-all shadow-lg flex items-center justify-center gap-2 cursor-pointer"
             >
               <Sparkles className="w-4 h-4" aria-hidden="true" />
               <span>
@@ -607,7 +607,7 @@ export default function BlogDetailView({
             ) : (
               <Link
                 href={`/${locale}#contact`}
-                className="w-full sm:w-auto px-5 py-3 rounded-xl font-bold text-sm bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-all flex items-center justify-center"
+                className="w-full sm:w-auto px-5 py-3 rounded-xl font-bold text-sm bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-all flex items-center justify-center cursor-pointer"
               >
                 <span>
                   {locale === 'ua'
@@ -678,7 +678,7 @@ export default function BlogDetailView({
                   <Link
                     key={rel.slug}
                     href={`/${locale}/blog/${rel.slug}`}
-                    className="p-6 bg-slate-50 dark:bg-slate-800/80 rounded-2xl border border-slate-200/80 dark:border-slate-700/60 hover:border-purple-400 dark:hover:border-lime-500/40 hover:shadow-md transition-all flex flex-col justify-between group"
+                    className="p-6 bg-slate-50 dark:bg-slate-800/80 rounded-2xl border border-slate-200/80 dark:border-slate-700/60 hover:border-purple-400 dark:hover:border-lime-500/40 hover:shadow-md transition-all flex flex-col justify-between group cursor-pointer"
                   >
                     {cardContent}
                   </Link>
@@ -729,7 +729,7 @@ export default function BlogDetailView({
             </button>
             <Link
               href={`/${locale}#contact`}
-              className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/20 transition flex items-center gap-1"
+              className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/20 transition flex items-center gap-1 cursor-pointer"
             >
               <span>{locale === 'ua' ? 'Контакт' : locale === 'es' ? 'Contacto' : locale === 'de' ? 'Kontakt' : 'Contact'}</span>
             </Link>

@@ -46,7 +46,7 @@ export default function AiDisclosureNotice({
       <a
         href={privacyHref}
         onClick={handlePrivacyClick}
-        className="shrink-0 font-semibold underline underline-offset-2 text-purple-700 dark:text-lime-400 hover:text-purple-900 dark:hover:text-lime-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-700 dark:focus-visible:outline-lime-400 rounded px-1"
+        className="shrink-0 font-semibold underline underline-offset-2 text-purple-700 dark:text-lime-400 hover:text-purple-900 dark:hover:text-lime-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-700 dark:focus-visible:outline-lime-400 rounded px-1 cursor-pointer"
       >
         {privacyLabel}
       </a>

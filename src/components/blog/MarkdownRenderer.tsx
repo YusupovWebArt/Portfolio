@@ -143,11 +143,16 @@ function renderInline(text: string): React.ReactNode[] {
     } else if (token.startsWith('[') && token.includes('](')) {
       const linkMatch = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(token)
       if (linkMatch) {
+        const href = linkMatch[2]
+        const isThirdPartyExternal =
+          /^https?:\/\//i.test(href) && !/^https?:\/\/(www\.)?yusupovartur\.com/i.test(href)
         tokens.push(
           <a
             key={`a-${match.index}`}
-            href={linkMatch[2]}
-            className="text-purple-600 dark:text-lime-400 font-semibold hover:underline"
+            href={href}
+            target={isThirdPartyExternal ? '_blank' : undefined}
+            rel={isThirdPartyExternal ? 'nofollow noopener noreferrer' : undefined}
+            className="text-purple-600 dark:text-lime-400 font-semibold hover:underline cursor-pointer"
           >
             {linkMatch[1]}
           </a>

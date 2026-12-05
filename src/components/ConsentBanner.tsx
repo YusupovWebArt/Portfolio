@@ -267,14 +267,14 @@ export const ConsentBanner: React.FC = () => {
               <button
                 type="button"
                 onClick={declineCookies}
-                className={choiceButton}
+                className={`${choiceButton} cursor-pointer`}
               >
                 {c.decline}
               </button>
               <button
                 type="button"
                 onClick={acceptCookies}
-                className={choiceButton}
+                className={`${choiceButton} cursor-pointer`}
               >
                 {c.acceptAll}
               </button>

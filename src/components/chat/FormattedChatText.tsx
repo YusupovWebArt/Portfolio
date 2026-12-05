@@ -15,6 +15,8 @@ function renderLink(
   isBot: boolean,
 ): React.ReactNode {
   const isExternal = url.startsWith('http://') || url.startsWith('https://')
+  const isOwnDomain = /^https?:\/\/(www\.)?yusupovartur\.com/i.test(url)
+  const isThirdPartyExternal = isExternal && !isOwnDomain
   const isSafeProtocol = isExternal || url.startsWith('/') || url.startsWith('#')
   if (!isSafeProtocol) {
     return <React.Fragment key={key}>{label}</React.Fragment>
@@ -60,11 +62,17 @@ function renderLink(
       href={url}
       onClick={handleClick}
       target={isExternal ? '_blank' : undefined}
-      rel={isExternal ? 'noopener noreferrer' : undefined}
+      rel={
+        isThirdPartyExternal
+          ? 'nofollow noopener noreferrer'
+          : isExternal
+            ? 'noopener noreferrer'
+            : undefined
+      }
       className={
         isBot
-          ? 'inline-flex items-center gap-0.5 text-purple-600 dark:text-lime-400 font-semibold underline underline-offset-2 hover:text-purple-700 dark:hover:text-lime-300 transition-colors'
-          : 'underline underline-offset-2 font-semibold text-white hover:text-white/80'
+          ? 'inline-flex items-center gap-0.5 text-purple-600 dark:text-lime-400 font-semibold underline underline-offset-2 hover:text-purple-700 dark:hover:text-lime-300 transition-colors cursor-pointer'
+          : 'underline underline-offset-2 font-semibold text-white hover:text-white/80 cursor-pointer'
       }
     >
       <span>{label}</span>

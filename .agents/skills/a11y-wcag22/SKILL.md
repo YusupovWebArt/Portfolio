@@ -38,4 +38,5 @@ Every page layout must structure content using native HTML5 landmark elements:
 ### D. Accessible Images & Icons
 - Informational images must provide concise, descriptive `alt` text.
 - Decorative icons (e.g., Lucide SVG icons alongside text labels) must have `aria-hidden="true"`.
-- Standalone icon buttons must have `aria-label="Description of action"`.
+- Standalone icon buttons and icon-only links must have `aria-label="Description of action"`.
+- **Pointer Cursor Affordance:** Every active `<button>`, `<a href>`, `<Link>`, and `[role="button"]` must render with `cursor: pointer` (`cursor-pointer` class + global CSS rule), while disabled buttons use `disabled:cursor-not-allowed`. Never apply `cursor-default` to interactive links or buttons.

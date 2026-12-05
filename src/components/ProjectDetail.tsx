@@ -329,7 +329,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
           ) : (
             <Link
               href={`/${lang}#projects`}
-              className="px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors inline-block"
+              className="px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors inline-block cursor-pointer"
             >
               {pr.backToProjects}
             </Link>
@@ -464,13 +464,13 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
       <nav aria-label={pr.breadcrumb} className="mb-4">
         <ol className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
           <li className="flex items-center gap-2">
-            <a href={`/${lang}`} className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors">
+            <a href={`/${lang}`} className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors cursor-pointer">
               {pr.home}
             </a>
             <span aria-hidden="true">/</span>
           </li>
           <li className="flex items-center gap-2">
-            <a href={`/${lang}#projects`} className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors">
+            <a href={`/${lang}#projects`} className="hover:text-purple-600 dark:hover:text-lime-400 transition-colors cursor-pointer">
               {pr.sectionTitle}
             </a>
             <span aria-hidden="true">/</span>
@@ -532,7 +532,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
 
               {project.images.length > 1 && (
                 <>
-                  <button
+                  <button type="button"
                     onClick={(e) => {
                       e.stopPropagation()
                       prevImage()
@@ -543,7 +543,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                   >
                     <ChevronLeft size={20} aria-hidden="true" />
                   </button>
-                  <button
+                  <button type="button"
                     onClick={(e) => {
                       e.stopPropagation()
                       nextImage()
@@ -573,7 +573,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
               )}
 
               {project.images.length > 0 && (
-                <button
+                <button type="button"
                   onClick={(e) => {
                     e.stopPropagation()
                     openScreenshotModal()
@@ -721,8 +721,8 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                   <a
                     href={project.liveUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-800 dark:hover:bg-slate-100 transition truncate"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-800 dark:hover:bg-slate-100 transition truncate cursor-pointer"
                   >
                     <span>{pr.liveSite}</span>
                     <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden />
@@ -730,8 +730,8 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                   <a
                     href={project.githubUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition truncate"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition truncate cursor-pointer"
                   >
                     <span>GitHub</span>
                     <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden />
@@ -743,8 +743,8 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                     <a
                       href={project.liveUrl}
                       target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 text-sm font-semibold hover:bg-slate-800 dark:hover:bg-slate-100 transition"
+                      rel="nofollow noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 text-sm font-semibold hover:bg-slate-800 dark:hover:bg-slate-100 transition cursor-pointer"
                     >
                       {pr.liveSite}
                       <ArrowUpRight className="w-4 h-4" aria-hidden />
@@ -754,8 +754,8 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                     <a
                       href={project.githubUrl}
                       target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-4 py-3 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition"
+                      rel="nofollow noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-4 py-3 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition cursor-pointer"
                     >
                       GitHub
                       <ArrowRight className="w-4 h-4" aria-hidden />
@@ -780,7 +780,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                     href={blogHref}
                     target={isSpa ? '_blank' : undefined}
                     rel={isSpa ? 'noopener noreferrer' : undefined}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-purple-100 hover:bg-purple-200 dark:bg-lime-500/10 dark:hover:bg-lime-500/20 text-purple-700 dark:text-lime-400 border border-purple-200/70 dark:border-lime-500/25 px-4 py-3 text-sm font-semibold transition"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-purple-100 hover:bg-purple-200 dark:bg-lime-500/10 dark:hover:bg-lime-500/20 text-purple-700 dark:text-lime-400 border border-purple-200/70 dark:border-lime-500/25 px-4 py-3 text-sm font-semibold transition cursor-pointer"
                   >
                     <BookOpen className="w-4 h-4 shrink-0" aria-hidden />
                     <span>
@@ -817,7 +817,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                     href={serviceHref}
                     target={isSpa ? '_blank' : undefined}
                     rel={isSpa ? 'noopener noreferrer' : undefined}
-                    className="inline-flex w-full items-center justify-between gap-2.5 rounded-xl bg-purple-50 hover:bg-purple-100 dark:bg-purple-950/40 dark:hover:bg-purple-900/40 text-purple-700 dark:text-purple-300 border border-purple-200/80 dark:border-purple-800/60 p-3 text-xs font-semibold transition group"
+                    className="inline-flex w-full items-center justify-between gap-2.5 rounded-xl bg-purple-50 hover:bg-purple-100 dark:bg-purple-950/40 dark:hover:bg-purple-900/40 text-purple-700 dark:text-purple-300 border border-purple-200/80 dark:border-purple-800/60 p-3 text-xs font-semibold transition group cursor-pointer"
                   >
                     <div className="flex items-center gap-2 truncate">
                       <Sparkles className="w-3.5 h-3.5 shrink-0 text-purple-600 dark:text-lime-400" aria-hidden />
@@ -1579,7 +1579,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                       ) : targetUrl ? (
                         <Link
                           href={targetUrl}
-                          className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-700 dark:text-lime-400 hover:text-purple-900 dark:hover:text-lime-300 transition"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-700 dark:text-lime-400 hover:text-purple-900 dark:hover:text-lime-300 transition cursor-pointer"
                         >
                           <span>{pr.viewProject || 'View Case Study'}</span>
                           <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
@@ -1591,9 +1591,10 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                         <a
                           href={relProj.liveUrl}
                           target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition p-1"
-                          title="Live Demo"
+                          rel="nofollow noopener noreferrer"
+                          aria-label={`${pr.liveSite}: ${relProj.title}`}
+                          className="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition p-1 cursor-pointer"
+                          title={pr.liveSite}
                         >
                           <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                         </a>

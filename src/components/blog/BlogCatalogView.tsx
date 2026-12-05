@@ -327,7 +327,7 @@ export default function BlogCatalogView({
             </span>
             <Link
               href={`/${locale}/blog/unitrition-headless-healthtech-architecture`}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200/90 dark:border-emerald-800/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition shadow-2xs"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200/90 dark:border-emerald-800/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition shadow-2xs cursor-pointer"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
               <span>Unitrition: HealthTech API</span>
@@ -335,7 +335,7 @@ export default function BlogCatalogView({
             </Link>
             <Link
               href={`/${locale}/blog/nextjs-vs-headless-wordpress-custom-php-2026`}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-purple-50 dark:bg-purple-950/40 text-purple-800 dark:text-purple-300 border border-purple-200/90 dark:border-purple-800/60 hover:bg-purple-100 dark:hover:bg-purple-900/40 transition shadow-2xs"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-purple-50 dark:bg-purple-950/40 text-purple-800 dark:text-purple-300 border border-purple-200/90 dark:border-purple-800/60 hover:bg-purple-100 dark:hover:bg-purple-900/40 transition shadow-2xs cursor-pointer"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-purple-500" />
               <span>Next.js 16 vs Headless WP</span>
@@ -343,7 +343,7 @@ export default function BlogCatalogView({
             </Link>
             <Link
               href={`/${locale}/blog/fullstack-ai-lab-interactive-edtech-architecture`}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/40 text-blue-800 dark:text-blue-300 border border-blue-200/90 dark:border-blue-800/60 hover:bg-blue-100 dark:hover:bg-blue-900/40 transition shadow-2xs"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/40 text-blue-800 dark:text-blue-300 border border-blue-200/90 dark:border-blue-800/60 hover:bg-blue-100 dark:hover:bg-blue-900/40 transition shadow-2xs cursor-pointer"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
               <span>Fullstack AI Lab: EdTech</span>
@@ -523,7 +523,7 @@ export default function BlogCatalogView({
                       }, 100)
                     }
                   }}
-                  className="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition"
+                  className="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 transition cursor-pointer"
                 >
                   <Mail className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>
@@ -634,7 +634,7 @@ export default function BlogCatalogView({
                         </button>
                       ) : (
                         <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white line-clamp-3 mb-3 group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors">
-                          <Link href={`/${locale}/blog/${featuredPost.slug}`}>
+                          <Link href={`/${locale}/blog/${featuredPost.slug}`} className="cursor-pointer">
                             {getBlogTitle(featuredPost, locale)}
                           </Link>
                         </h2>
@@ -684,7 +684,7 @@ export default function BlogCatalogView({
                                   key={proj.slug}
                                   href={`/${locale}/projects/${proj.slug}`}
                                   onClick={(e) => e.stopPropagation()}
-                                  className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-lime-500/10 text-purple-700 dark:text-lime-400 border border-purple-200/80 dark:border-lime-500/20 hover:underline"
+                                  className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-lime-500/10 text-purple-700 dark:text-lime-400 border border-purple-200/80 dark:border-lime-500/20 hover:underline cursor-pointer"
                                 >
                                   {badge}
                                 </Link>
@@ -721,7 +721,7 @@ export default function BlogCatalogView({
                       ) : (
                         <Link
                           href={`/${locale}/blog/${featuredPost.slug}`}
-                          className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-600 dark:text-lime-400 hover:text-purple-800 dark:hover:text-lime-300 transition-colors whitespace-nowrap ml-auto shrink-0"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-600 dark:text-lime-400 hover:text-purple-800 dark:hover:text-lime-300 transition-colors whitespace-nowrap ml-auto shrink-0 cursor-pointer"
                         >
                           <span>
                             {isUa ? 'Читати розбір' : isEs ? 'Leer análisis' : isDe ? 'Analyse lesen' : 'Read Deep Dive'}
@@ -793,7 +793,7 @@ export default function BlogCatalogView({
                             </button>
                           ) : (
                             <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white line-clamp-3 mb-3 group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors">
-                              <Link href={articleUrl}>{title}</Link>
+                              <Link href={articleUrl} className="cursor-pointer">{title}</Link>
                             </h3>
                           )}
 
@@ -841,7 +841,7 @@ export default function BlogCatalogView({
                                       key={proj.slug}
                                       href={`/${locale}/projects/${proj.slug}`}
                                       onClick={(e) => e.stopPropagation()}
-                                      className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-md bg-purple-50 dark:bg-lime-500/10 text-purple-700 dark:text-lime-400 border border-purple-200/60 dark:border-lime-500/20 hover:underline"
+                                      className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-md bg-purple-50 dark:bg-lime-500/10 text-purple-700 dark:text-lime-400 border border-purple-200/60 dark:border-lime-500/20 hover:underline cursor-pointer"
                                     >
                                       {badge}
                                     </Link>
@@ -880,7 +880,7 @@ export default function BlogCatalogView({
                         ) : (
                           <Link
                             href={articleUrl}
-                            className="inline-flex items-center gap-1 text-xs font-bold text-purple-600 dark:text-lime-400 hover:text-purple-800 dark:hover:text-lime-300 transition-colors whitespace-nowrap ml-auto shrink-0"
+                            className="inline-flex items-center gap-1 text-xs font-bold text-purple-600 dark:text-lime-400 hover:text-purple-800 dark:hover:text-lime-300 transition-colors whitespace-nowrap ml-auto shrink-0 cursor-pointer"
                           >
                             <span>
                               {isUa ? 'Читати' : isEs ? 'Leer' : isDe ? 'Lesen' : 'Read'}
@@ -944,7 +944,7 @@ export default function BlogCatalogView({
                     }
                     const isCurrent = currentPage === page
                     return (
-                      <button
+                      <button type="button"
                         key={page}
                         onClick={() => {
                           setCurrentPage(page)

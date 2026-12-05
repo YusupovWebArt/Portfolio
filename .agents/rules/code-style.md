@@ -30,6 +30,8 @@ Every command must exit with code 0.
 - **Incremental Refactoring:** When updating components or case studies, never rewrite from scratch unless explicitly requested. Preserve code history and documentation comments.
 - **No Em Dashes:** Never use em dashes in texts, descriptions, UI labels, or code comments; always use standard hyphens `-`.
 - **No Emojis in Project Data:** Never use emojis in technical project titles, feature names, or technology descriptions.
+- **External Links Policy (SEO/GEO/Security):** Every third-party external `<a href="https://...">` (outside `yusupovartur.com`) MUST include `target="_blank"` and `rel="nofollow noopener noreferrer"` so link equity is not leaked and `window.opener` is blocked.
+- **Interactive Cursor Policy:** Every `<button>`, `<a href>`, `<Link>`, and `[role="button"]` MUST have `cursor-pointer` (or `cursor-not-allowed` when `disabled`) and never `cursor-default`. Icon-only links/buttons MUST have `aria-label`, and `<button>` elements MUST declare `type="button"` or `type="submit"`.
 - **Imports Order:**
   1. React core (`react`, `react-dom`)
   2. Third-party packages (`lucide-react`, `react-icons`)

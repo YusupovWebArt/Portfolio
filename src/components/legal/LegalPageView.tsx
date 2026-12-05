@@ -31,7 +31,7 @@ export default function LegalPageView({ data, locale }: LegalPageViewProps) {
         <nav aria-label="Breadcrumb" className="mb-8">
           <Link
             href={`/${locale}`}
-            className="inline-flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition-colors focus-visible:outline-2 focus-visible:outline-purple-500 rounded-md py-1 px-1.5 -ml-1.5"
+            className="inline-flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition-colors focus-visible:outline-2 focus-visible:outline-purple-500 rounded-md py-1 px-1.5 -ml-1.5 cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>{backLabel}</span>

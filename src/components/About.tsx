@@ -455,7 +455,7 @@ const About = () => {
                           href={item.companyUrl}
                           target="_blank"
                           rel="noopener noreferrer nofollow"
-                          className="text-teal-700 dark:text-lime-400 font-medium text-sm mb-2 hover:text-teal-800 dark:hover:text-lime-300 transition-colors underline decoration-dotted underline-offset-2 inline-block"
+                          className="text-teal-700 dark:text-lime-400 font-medium text-sm mb-2 hover:text-teal-800 dark:hover:text-lime-300 transition-colors underline decoration-dotted underline-offset-2 inline-block cursor-pointer"
                         >
                           {item.company}
                         </a>
