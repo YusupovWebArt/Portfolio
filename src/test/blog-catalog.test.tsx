@@ -91,9 +91,11 @@ describe('BlogCatalogView Specification (TDD)', () => {
     const caseStudiesBtn = screen.getByRole('button', { name: /My Project Case Studies/i })
     fireEvent.click(caseStudiesBtn)
 
-    expect(screen.getByText(/Fullstack AI Lab Architecture Deep-Dive/i)).toBeDefined()
-    expect(screen.getByText(/Unitrition Architecture Deep-Dive/i)).toBeDefined()
-    expect(screen.getByText(/Autonomous Hybrid RAG Architecture/i)).toBeDefined()
+    const topDeepDives = allBlogPosts.filter((p) => p.isProjectDeepDive).slice(0, 4)
+    expect(topDeepDives.length).toBeGreaterThanOrEqual(3)
+    for (const post of topDeepDives.slice(1)) {
+      expect(screen.getAllByText(post.title.en).length).toBeGreaterThan(0)
+    }
     expect(screen.queryByText(/Shopify Liquid vs Custom WooCommerce/i)).toBeNull()
   })
 

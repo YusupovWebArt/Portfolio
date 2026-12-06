@@ -1,4 +1,5 @@
 import type { BlogPost, BlogLocale } from './types'
+import { fullstackAiLabAiInterviewEngineNotebooklmPost } from './posts/fullstack-ai-lab-ai-interview-engine-notebooklm-api'
 import { migratingNextjs16VercelToCloudflareWorkersPost } from './posts/migrating-nextjs-16-vercel-to-cloudflare-workers-zero-cost-rag'
 import { nextjsVsHeadlessWordPressPost } from './posts/nextjs-vs-headless-wordpress'
 import { fullstackAiLabInteractiveEdtechArchitecturePost } from './posts/fullstack-ai-lab-interactive-edtech-architecture'
@@ -51,6 +52,7 @@ import { inBrowserLlmWebGpuPost } from './posts/in-browser-llm-webgpu-zero-serve
 export * from './types'
 
 export const allBlogPosts: BlogPost[] = [
+  fullstackAiLabAiInterviewEngineNotebooklmPost,
   migratingNextjs16VercelToCloudflareWorkersPost,
   nextjsVsHeadlessWordPressPost,
   fullstackAiLabInteractiveEdtechArchitecturePost,
