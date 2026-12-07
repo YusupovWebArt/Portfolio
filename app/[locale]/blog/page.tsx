@@ -38,14 +38,13 @@ export async function generateMetadata({
         ? 'Webarchitektur & Next.js 16 Engineering | Artur Yusupov'
         : 'Web Architecture & Next.js 16 Engineering | Artur Yusupov'
 
-  const totalPosts = allBlogPosts.length
   const description = isUa
-    ? `${totalPosts} практичних досліджень: міграція на Next.js 16, кешування HPOS, автономні AI-агенти та оптимізація швидкості до < 0.8s.`
+    ? 'Практичні дослідження: міграція на Next.js 16, кешування HPOS, автономні AI-агенти та оптимізація швидкості до < 0.8s.'
     : isEs
-      ? `${totalPosts} artículos técnicos avanzados: Next.js 16, WordPress headless con HPOS, agentes IA autónomos y cumplimiento WCAG 2.2 AA.`
+      ? 'Artículos técnicos avanzados: Next.js 16, WordPress headless con HPOS, agentes IA autónomos y cumplimiento WCAG 2.2 AA.'
       : isDe
-        ? `${totalPosts} praxisnahe Architektur-Fallstudien: Next.js 16, Headless WordPress mit HPOS, autonome KI-Agenten und Sub-Sekunden-Performance.`
-        : `Explore ${totalPosts} production-grade engineering guides on Next.js 16, Hybrid RAG, high-concurrency WordPress, and sub-second Core Web Vitals.`
+        ? 'Praxisnahe Architektur-Fallstudien: Next.js 16, Headless WordPress mit HPOS, autonome KI-Agenten und Sub-Sekunden-Performance.'
+        : 'Explore production-grade engineering guides on Next.js 16, Hybrid RAG, high-concurrency WordPress, and sub-second Core Web Vitals.'
 
   const ogImageUrl = 'https://www.yusupovartur.com/images/blog/cover-nextjs-vs-headless-wp.png'
 

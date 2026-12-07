@@ -164,17 +164,6 @@ export default function BlogCatalogView({
     [],
   )
 
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = {
-      all: allBlogPosts.length,
-      'project-case-studies': allBlogPosts.filter((p) => p.isProjectDeepDive).length,
-    }
-    for (const post of allBlogPosts) {
-      counts[post.category] = (counts[post.category] || 0) + 1
-    }
-    return counts
-  }, [])
-
   const filteredPosts = useMemo(() => {
     return allBlogPosts.filter((post) => {
       // 1. Category filter
@@ -407,7 +396,6 @@ export default function BlogCatalogView({
               <nav className="space-y-1.5" aria-label={isUa ? 'Рубрики блогу' : isEs ? 'Categorías del blog' : isDe ? 'Blog-Kategorien' : 'Blog Categories'}>
                 {categories.map((cat) => {
                   const isActive = selectedCategory === cat.id
-                  const count = categoryCounts[cat.id] || 0
                   return (
                     <button
                       key={cat.id}
@@ -419,16 +407,7 @@ export default function BlogCatalogView({
                           : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/60'
                       }`}
                     >
-                      <span className="truncate pr-2">{cat.label}</span>
-                      <span
-                        className={`text-[11px] font-bold px-2 py-0.5 rounded-full shrink-0 ${
-                          isActive
-                            ? 'bg-white/20 text-white dark:bg-slate-950/20 dark:text-slate-950'
-                            : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-400'
-                        }`}
-                      >
-                        {count}
-                      </span>
+                      <span className="truncate">{cat.label}</span>
                     </button>
                   )
                 })}
@@ -564,10 +543,6 @@ export default function BlogCatalogView({
                       "{searchQuery}"
                     </span>
                   )}
-                  <span className="text-slate-500 dark:text-slate-400">
-                    ({filteredPosts.length}{' '}
-                    {isUa ? 'знайдено' : isEs ? 'encontrados' : isDe ? 'gefunden' : 'found'})
-                  </span>
                 </div>
                 <button
                   type="button"
@@ -600,6 +575,7 @@ export default function BlogCatalogView({
                     <img
                       src={featuredPost.coverImage}
                       alt={getBlogTitle(featuredPost, locale)}
+                      title={getBlogTitle(featuredPost, locale)}
                       loading="eager"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -766,6 +742,7 @@ export default function BlogCatalogView({
                           <img
                             src={post.coverImage}
                             alt={title}
+                            title={title}
                             loading="lazy"
                             onError={(e) => {
                               (e.currentTarget as HTMLElement).style.display = 'none'

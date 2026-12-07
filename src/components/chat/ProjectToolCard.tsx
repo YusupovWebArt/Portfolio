@@ -70,6 +70,7 @@ export default function ProjectToolCard({
           <img
             src={project.image}
             alt={project.title}
+            title={project.title}
             className="w-full h-full object-cover object-center"
             loading="lazy"
           />

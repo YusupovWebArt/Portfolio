@@ -318,6 +318,7 @@ const About = () => {
                 <img
                   src="/Portfolio/images/hero-pic.webp"
                   alt="Artur Yusupov - Web developer"
+                  title="Artur Yusupov - Web developer"
                   className="w-full h-full object-cover"
                 />
 

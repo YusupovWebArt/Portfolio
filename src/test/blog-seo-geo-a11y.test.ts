@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import path from 'node:path'
 import React from 'react'
 import { describe, expect, it } from 'vitest'
@@ -67,10 +67,52 @@ describe('Blog SEO, GEO, Accessibility & 4-Locale Translation Specification (TDD
     }
   })
 
-  it('ensures app/[locale]/blog/page.tsx computes total article count dynamically instead of hardcoding', () => {
+  it('does NOT expose article count numbers in app/[locale]/blog/page.tsx metadata or BlogCatalogView category sidebar', () => {
     const pageSource = readFileSync('app/[locale]/blog/page.tsx', 'utf8')
-    expect(pageSource).toContain('allBlogPosts.length')
+    expect(pageSource).not.toContain('${totalPosts}')
     expect(pageSource).not.toMatch(/['"]47\s|Explore 47/)
+
+    const { container: catalogEl, unmount } = render(
+      React.createElement(BlogCatalogView, { locale: 'en' }),
+    )
+    const categoryNav = catalogEl.querySelector('nav[aria-label="Blog Categories"]')
+    expect(categoryNav).not.toBeNull()
+    const navButtons = Array.from(categoryNav?.querySelectorAll('button') ?? [])
+    expect(navButtons.length).toBeGreaterThan(0)
+    for (const btn of navButtons) {
+      expect(btn.textContent?.trim()).not.toMatch(/\d+$/)
+    }
+    unmount()
+  })
+
+  it('requires every <img> element across src/ and app/ to have both alt and title attributes', () => {
+    const tsxFiles: string[] = []
+    const collectTsx = (dir: string) => {
+      if (!existsSync(dir)) return
+      for (const entry of readdirSync(dir)) {
+        const full = path.join(dir, entry)
+        const st = statSync(full)
+        if (st.isDirectory()) {
+          collectTsx(full)
+        } else if (entry.endsWith('.tsx')) {
+          tsxFiles.push(full)
+        }
+      }
+    }
+    collectTsx('src')
+    collectTsx('app')
+
+    const imgTagsChecked: number[] = []
+    for (const file of tsxFiles) {
+      const content = readFileSync(file, 'utf8')
+      const matches = content.match(/<img\b[\s\S]*?>/g) ?? []
+      for (const tag of matches) {
+        imgTagsChecked.push(1)
+        expect(tag, `${file} <img> missing alt=`).toMatch(/\balt\s*=/)
+        expect(tag, `${file} <img> missing title=`).toMatch(/\btitle\s*=/)
+      }
+    }
+    expect(imgTagsChecked.length).toBeGreaterThan(0)
   })
 
   it('maintains valid WCAG 2.2 AA heading hierarchy (single h1, h2 before h3) in BlogCatalogView, BlogDetailView, and MarkdownRenderer', () => {

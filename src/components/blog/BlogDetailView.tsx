@@ -351,6 +351,7 @@ export default function BlogDetailView({
             <img
               src={currentPost.coverImage}
               alt={title}
+              title={title}
               onError={(e) => {
                 const parent = (e.currentTarget as HTMLElement).parentElement
                 if (parent) parent.style.display = 'none'

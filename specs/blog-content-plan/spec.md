@@ -27,7 +27,8 @@ Every automated run MUST enforce the following invariants before committing or p
 3. **SEO, GEO, Accessibility & Translation Compliance:**
    - Include a Markdown Decision Matrix comparison table (`| ... |`) in every locale (`en`, `ua`, `es`, `de`), ideally within the first 150-200 words.
    - Use `## ` for top-level Markdown sections and `### ` for subsections (never `# ` inside article body, and never skip `<h2>`).
-   - Keep blog catalog metadata counts dynamic (`allBlogPosts.length`, never hardcode article totals).
+   - Never display numeric article counts or count badges on `/[locale]/blog` (metadata descriptions or category sidebar).
+   - Every `<img>` element in blog views or components must include both `alt` and `title` attributes.
    - Provide complete, genuine translations across all 4 locales (`en`, `ua`, `es`, `de`): never leave `ua`/`es`/`de` identical to `en`, and never use Russian characters (`ы`, `э`, `ъ`, `ё`) inside `ua`.
    - Ensure `coverImage` exists under `public/` and SVG covers have a rendered 1200x630 PNG in `public/images/blog/og/`.
    - Populate `tldr` (>= 2 bullets per locale) and `appliedProjects` with the target Personal Project (`projectId`, `slug`, `name`, 4-locale `note`).

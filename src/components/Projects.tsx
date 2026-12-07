@@ -421,6 +421,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
                   <img
                     src={project.images[0].src}
                     alt={project.images[0].caption || project.title}
+                    title={project.images[0].caption || project.title}
                     loading="lazy"
                     style={{
                       viewTransitionName: `project-thumb-${project.id}`,
@@ -673,6 +674,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
                 <img
                   src={screenshotModal.image}
                   alt={screenshotModal.title}
+                  title={screenshotModal.title}
                   className="max-w-full max-h-[70vh] object-contain rounded-xl shadow-2xl mx-auto"
                 />
               </div>

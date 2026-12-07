@@ -515,6 +515,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
               <img
                 src={(project.images[currentImageIndex] ?? project.images[0])?.src || project.image}
                 alt={`${project.title} screenshot ${currentImageIndex + 1}`}
+                title={`${project.title} screenshot ${currentImageIndex + 1}`}
                 loading="lazy"
                 style={{
                   viewTransitionName: `project-thumb-${project.id}`,
@@ -626,6 +627,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                       <img
                         src={img.src}
                         alt={img.caption || project.title}
+                        title={img.caption || project.title}
                         loading="lazy"
                         className="w-18 h-12 sm:w-22 sm:h-14 aspect-[16/10] object-cover"
                         onLoad={updateThumbScrollState}
@@ -1546,6 +1548,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                         <img
                           src={relProj.images[0]?.src || relProj.image}
                           alt={relProj.title}
+                          title={relProj.title}
                           loading="lazy"
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
@@ -1675,6 +1678,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                       <img
                         src={screenshotModal.image}
                         alt={screenshotModal.title}
+                        title={screenshotModal.title}
                         className="w-full h-auto shadow-2xl mx-auto"
                       />
                     </div>
@@ -1683,6 +1687,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                       <img
                         src={screenshotModal.image}
                         alt={screenshotModal.caption || screenshotModal.title}
+                        title={screenshotModal.caption || screenshotModal.title}
                         className="max-w-full max-h-[75vh] sm:max-h-[70vh] object-contain drop-shadow-2xl mx-auto select-none transition-all duration-200"
                       />
                     </div>
