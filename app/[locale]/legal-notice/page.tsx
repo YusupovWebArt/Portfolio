@@ -62,7 +62,7 @@ export async function generateMetadata({
       type: 'website',
     },
     robots: {
-      index: false,
+      index: true,
       follow: true,
     },
   }

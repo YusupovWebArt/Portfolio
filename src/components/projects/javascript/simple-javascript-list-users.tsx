@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const simpleJavascriptListUsers: Project = {
   id: 4700,
   title: 'Javascript Simple List of Users',
-  description: 'Pet project for learning and practicing JavaScript.',
-  descriptionUa: 'Пет-проєкт для вивчення та практики JavaScript.',
-  descriptionEs: 'Proyecto personal para el aprendizaje y la práctica de JavaScript.',
-  descriptionDe: 'Lern- und Übungsprojekt zur Vertiefung von JavaScript.',
+  description: 'Vanilla JavaScript user directory app fetching and rendering structured user objects dynamically.',
+  descriptionUa: 'Довідник користувачів на чистому JavaScript з динамічним рендерингом списку та ітерацією масивів.',
+  descriptionEs: 'Directorio de usuarios en JavaScript vanilla que obtiene y renderiza objetos de datos dinámicamente.',
+  descriptionDe: 'Vanilla-JavaScript-Benutzerverzeichnis zum Abrufen und dynamischen Rendern strukturierter Nutzerdaten.',
   fullDescription:
     'A lightweight user list application built with vanilla JavaScript, HTML5, and CSS3. The app fetches and renders a list of users, demonstrating core JavaScript skills including array iteration, DOM manipulation, and dynamic HTML generation from data objects.',
   fullDescriptionUa:

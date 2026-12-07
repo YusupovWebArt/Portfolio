@@ -4,10 +4,10 @@ const telefonTrainingskoffer: Project = {
   id: 17500,
   title: 'Telefontrainingskoffer',
   deepDiveBlogSlug: 'telefontrainingskoffer-interactive-edtech-streaming',
-  description: 'Callcenter Akademie',
-  descriptionUa: 'Академія кол-центрів',
-  descriptionEs: 'Academia de centros de llamadas',
-  descriptionDe: 'Callcenter Akademie',
+  description: 'German Callcenter Akademie WordPress training portal',
+  descriptionUa: 'Навчальний WordPress-портал німецької академії кол-центрів',
+  descriptionEs: 'Portal WordPress de formación para la academia alemana Callcenter Akademie',
+  descriptionDe: 'WordPress-Trainingsportal für die deutsche Callcenter Akademie',
   fullDescription:
     'Development of a custom WordPress portal for Telefontrainingskoffer, a professional German call center academy training service. Engineered a custom WordPress theme from scratch utilizing Advanced Custom Fields (ACF) and WPBakery Page Builder for dynamic layout block styling. Focused on strict German DACH market GDPR compliance for interactive contact forms and intake systems, coupled with server-side performance tuning.',
   fullDescriptionUa:

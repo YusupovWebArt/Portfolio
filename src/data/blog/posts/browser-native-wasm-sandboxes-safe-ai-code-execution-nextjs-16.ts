@@ -60,17 +60,6 @@ export const browserNativeWasmSandboxesSafeAiCodeExecutionNextjs16Post: BlogPost
         de: 'Interaktive EdTech-Plattform, die Programmierlektionen von Nutzern und KI direkt in browserbasierten WebContainers ohne Backend-Rechenkosten ausführt.',
       },
     },
-    {
-      projectId: 4,
-      slug: 'wasm-wordpress-php-in-browser',
-      name: 'WASM WordPress Playground Engine',
-      note: {
-        en: 'In-browser WordPress runtime executing full PHP 8.3 and SQLite stacks client-side via WebAssembly without a remote web server.',
-        ua: 'Браузерний рантайм WordPress, що виконує повноцінний стек PHP 8.3 та SQLite на клієнті через WebAssembly без віддаленого сервера.',
-        es: 'Motor de WordPress en navegador que ejecuta PHP 8.3 y SQLite del lado del cliente mediante WebAssembly sin servidor remoto.',
-        de: 'Browserbasierte WordPress-Laufzeitumgebung, die vollständige PHP 8.3- und SQLite-Stacks clientseitig via WebAssembly ohne Remote-Webserver ausführt.',
-      },
-    },
   ],
   tldr: {
     en: [

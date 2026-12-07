@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const simpleJavascriptDateTime: Project = {
   id: 4750,
   title: 'Javascript Date and time app',
-  description: 'Pet project for learning and practicing JavaScript.',
-  descriptionUa: 'Пет-проєкт для вивчення та практики JavaScript.',
-  descriptionEs: 'Proyecto personal para el aprendizaje y la práctica de JavaScript.',
-  descriptionDe: 'Lern- und Übungsprojekt zur Vertiefung von JavaScript.',
+  description: 'Real-time JavaScript Date and clock widget updating every second via setInterval and DOM API.',
+  descriptionUa: 'Віджет дати та часу в реальному часі на JavaScript з оновленням щосекунди через setInterval.',
+  descriptionEs: 'Widget de fecha y reloj en tiempo real con JavaScript actualizado cada segundo mediante setInterval.',
+  descriptionDe: 'Echtzeit-Datums- und Uhr-Widget mit JavaScript Date API und sekundengenauer setInterval-Aktualisierung.',
   fullDescription:
     'A lightweight date and time display application built with vanilla JavaScript, HTML5, and CSS3. The app shows the current date and time with live updates every second, practising the JavaScript Date object, setInterval, and real-time DOM manipulation.',
   fullDescriptionUa:

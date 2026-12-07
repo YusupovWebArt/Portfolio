@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const simpleVanillaCalculator: Project = {
   id: 4800,
   title: 'Vanilla Javascript Simple Calculator',
-  description: 'Pet project for learning and practicing JavaScript.',
-  descriptionUa: 'Пет-проєкт для вивчення та практики JavaScript.',
-  descriptionEs: 'Proyecto personal para el aprendizaje y la práctica de JavaScript.',
-  descriptionDe: 'Lern- und Übungsprojekt zur Vertiefung von JavaScript.',
+  description: 'Minimalist vanilla JavaScript arithmetic calculator focused on event listeners and operator state.',
+  descriptionUa: 'Мінімалістичний калькулятор на чистому JavaScript з фокусом на обробники подій та операторну логіку.',
+  descriptionEs: 'Calculadora aritmética minimalista en JavaScript vanilla centrada en eventos y lógica de operadores.',
+  descriptionDe: 'Minimalistischer Vanilla-JavaScript-Rechner mit Fokus auf Event-Listener und Operatorenlogik.',
   fullDescription:
     'A simple calculator application built with vanilla JavaScript, HTML5, and CSS3. Performs standard arithmetic operations with a straightforward button interface and real-time display - a focused learning project practising event listeners, operator logic, and DOM manipulation in pure JavaScript.',
   fullDescriptionUa:

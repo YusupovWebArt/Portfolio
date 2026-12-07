@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const simpleJavascriptCalculator: Project = {
   id: 4900,
   title: 'Modern Simple Javascript Calculator',
-  description: 'Pet project for learning and practicing JavaScript.',
-  descriptionUa: 'Пет-проєкт для вивчення та практики JavaScript.',
-  descriptionEs: 'Proyecto personal para el aprendizaje y la práctica de JavaScript.',
-  descriptionDe: 'Lern- und Übungsprojekt zur Vertiefung von JavaScript.',
+  description: 'Modern-styled vanilla JavaScript calculator with responsive layout and real-time arithmetic display.',
+  descriptionUa: 'Сучасний калькулятор на чистому JavaScript з адаптивним інтерфейсом і миттєвим підрахунком.',
+  descriptionEs: 'Calculadora moderna en JavaScript vanilla con diseño responsivo y cálculo aritmético en tiempo real.',
+  descriptionDe: 'Modern gestalteter Vanilla-JavaScript-Taschenrechner mit responsivem Layout und Echtzeit-Berechnung.',
   fullDescription:
     'A modern-styled calculator built with vanilla JavaScript, HTML5, and CSS3. Supports all basic arithmetic operations with a clean, responsive interface and real-time display updates. A focused learning project demonstrating event handling and arithmetic logic in pure JavaScript.',
   fullDescriptionUa:

@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const simpleJavascriptQuiz: Project = {
   id: 4950,
   title: 'Simple Javascript Quiz App',
-  description: 'Pet project for learning and practicing JavaScript.',
-  descriptionUa: 'Пет-проєкт для вивчення та практики JavaScript.',
-  descriptionEs: 'Proyecto personal para el aprendizaje y la práctica de JavaScript.',
-  descriptionDe: 'Lern- und Übungsprojekt zur Vertiefung von JavaScript.',
+  description: 'Interactive multiple-choice JavaScript quiz app with instant answer validation and score tracking.',
+  descriptionUa: 'Інтерактивна вікторина на JavaScript із миттєвою перевіркою відповідей та підрахунком балів.',
+  descriptionEs: 'Aplicación interactiva de cuestionario en JavaScript con validación instantánea y puntuación final.',
+  descriptionDe: 'Interaktive Multiple-Choice-Quiz-App in JavaScript mit sofortiger Auswertung und Punktestand-Anzeige.',
   fullDescription:
     'A lightweight quiz application built with vanilla JavaScript, HTML5, and CSS3. The app presents multiple-choice questions with immediate feedback on correct and incorrect answers, tracks the user\'s score, and displays a results summary - all implemented in pure JavaScript without any framework.',
   fullDescriptionUa:

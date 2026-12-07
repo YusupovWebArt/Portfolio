@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const webartPortfolioWebsiteV2: Project = {
   id: 5950,
   title: 'My Portfolio Website v2',
-  description: 'Personal portfolio site of Artur Yusupov.',
-  descriptionUa: 'Особистий сайт-портфоліо Артура Юсупова.',
-  descriptionEs: 'Sitio web de portafolio personal de Artur Yusupov.',
-  descriptionDe: 'Persönliche Portfolio-Website von Artur Yusupov.',
+  description: 'Second-generation multi-section personal portfolio website of Artur Yusupov with expanded case showcases.',
+  descriptionUa: 'Друге покоління багатосекційного сайту-портфоліо Артура Юсупова з розширеними кейсами.',
+  descriptionEs: 'Segunda generación del portafolio personal multisección de Artur Yusupov con casos ampliados.',
+  descriptionDe: 'Zweite Generation der mehrteiligen Portfolio-Website von Artur Yusupov mit erweiterten Fallstudien.',
   fullDescription:
     'The second iteration of Artur Yusupov\'s personal portfolio website, rebuilt with improved design, expanded project showcases, and enhanced JavaScript interactions. Developed using semantic HTML5, CSS3, and vanilla JavaScript, it features a multi-section layout deployed on GitHub Pages.',
   fullDescriptionUa:

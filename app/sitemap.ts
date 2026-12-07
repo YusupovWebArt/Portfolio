@@ -146,8 +146,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // Legal pages for each locale (Privacy Policy & Cookie Policy)
-  const legalSlugs = ['privacy-policy', 'cookie-policy'] as const
+  // Legal pages for each locale (Privacy Policy, Cookie Policy & Legal Notice)
+  const legalSlugs = ['privacy-policy', 'cookie-policy', 'legal-notice'] as const
   for (const locale of locales) {
     for (const slug of legalSlugs) {
       sitemapEntries.push({

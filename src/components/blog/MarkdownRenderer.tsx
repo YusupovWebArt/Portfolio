@@ -111,7 +111,7 @@ function CodeBlock({ code, language, locale }: { code: string; language: string;
   )
 }
 
-function renderInline(text: string): React.ReactNode[] {
+function renderInline(text: string, activeLocale = 'en'): React.ReactNode[] {
   // Regex to match **bold**, `code`, and [link](url)
   const tokens: React.ReactNode[] = []
   const regex = /(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)]+\))/g
@@ -143,7 +143,10 @@ function renderInline(text: string): React.ReactNode[] {
     } else if (token.startsWith('[') && token.includes('](')) {
       const linkMatch = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(token)
       if (linkMatch) {
-        const href = linkMatch[2]
+        const rawHref = linkMatch[2]
+        const href = /^\/(projects|blog|services|privacy-policy|cookie-policy|legal-notice)(\/|$|#|\?)/.test(rawHref)
+          ? `/${activeLocale}${rawHref}`
+          : rawHref
         const isThirdPartyExternal =
           /^https?:\/\//i.test(href) && !/^https?:\/\/(www\.)?yusupovartur\.com/i.test(href)
         tokens.push(
@@ -231,7 +234,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
       const HeadingTag = hasH2 ? 'h4' : 'h3'
       elements.push(
         <HeadingTag key={`h4-${i}`} className="text-lg font-bold text-slate-900 dark:text-white mt-8 mb-3 tracking-tight">
-          {renderInline(line.slice(5))}
+          {renderInline(line.slice(5), activeLocale)}
         </HeadingTag>
       )
       i++
@@ -249,7 +252,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
               : 'text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-12 mb-4 tracking-tight border-b border-slate-200 dark:border-slate-800 pb-2'
           }
         >
-          {renderInline(line.slice(4))}
+          {renderInline(line.slice(4), activeLocale)}
         </HeadingTag>
       )
       i++
@@ -259,7 +262,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
     if (line.startsWith('## ')) {
       elements.push(
         <h2 key={`h2-${i}`} className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-12 mb-4 tracking-tight border-b border-slate-200 dark:border-slate-800 pb-2">
-          {renderInline(line.slice(3))}
+          {renderInline(line.slice(3), activeLocale)}
         </h2>
       )
       i++
@@ -269,7 +272,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
     if (line.startsWith('# ')) {
       elements.push(
         <h2 key={`h1-${i}`} className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-12 mb-6 tracking-tight border-b border-slate-200 dark:border-slate-800 pb-2">
-          {renderInline(line.slice(2))}
+          {renderInline(line.slice(2), activeLocale)}
         </h2>
       )
       i++
@@ -307,7 +310,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
                   <tr>
                     {headerCells.map((th, thIdx) => (
                       <th key={thIdx} className="px-4 py-3.5 whitespace-nowrap">
-                        {renderInline(th)}
+                        {renderInline(th, activeLocale)}
                       </th>
                     ))}
                   </tr>
@@ -320,7 +323,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
                     >
                       {row.map((td, tdIdx) => (
                         <td key={tdIdx} className="px-4 py-3.5 align-top leading-relaxed">
-                          {renderInline(td)}
+                          {renderInline(td, activeLocale)}
                         </td>
                       ))}
                     </tr>
@@ -343,7 +346,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
                         {headerCells[0] || labels.decision}
                       </span>
                       <div className="font-bold text-slate-900 dark:text-white text-sm leading-snug">
-                        {renderInline(row[0])}
+                        {renderInline(row[0], activeLocale)}
                       </div>
                     </div>
                   )}
@@ -360,7 +363,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
                           </span>
                         )}
                         <div className="text-slate-700 dark:text-slate-200">
-                          {renderInline(cell)}
+                          {renderInline(cell, activeLocale)}
                         </div>
                       </div>
                     );
@@ -381,7 +384,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
           key={`quote-${i}`}
           className="my-6 pl-4 py-2 border-l-4 border-purple-500 dark:border-lime-400 italic bg-purple-50/30 dark:bg-slate-800/40 rounded-r-xl text-slate-700 dark:text-slate-300 text-sm sm:text-base"
         >
-          {renderInline(line.slice(2))}
+          {renderInline(line.slice(2), activeLocale)}
         </blockquote>
       )
       i++
@@ -399,7 +402,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
             {stepNum}
           </span>
           <div className="flex-1 text-slate-900 dark:text-white text-base sm:text-lg font-bold leading-snug">
-            {renderInline(stepText)}
+            {renderInline(stepText, activeLocale)}
           </div>
         </div>
       )
@@ -419,7 +422,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
           {listItems.map((item, idx) => (
             <li key={idx} className="flex items-start gap-2.5">
               <span className="w-1.5 h-1.5 rounded-full bg-purple-600 dark:bg-lime-400 mt-2.5 shrink-0" />
-              <span className="text-sm sm:text-base leading-relaxed">{renderInline(item)}</span>
+              <span className="text-sm sm:text-base leading-relaxed">{renderInline(item, activeLocale)}</span>
             </li>
           ))}
         </ul>
@@ -430,7 +433,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
     // Standard Paragraph
     elements.push(
       <p key={`p-${i}`} className="my-4 leading-relaxed text-slate-700 dark:text-slate-300 text-base sm:text-lg">
-        {renderInline(line)}
+        {renderInline(line, activeLocale)}
       </p>
     )
     i++

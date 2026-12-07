@@ -3,10 +3,10 @@ import { Project } from '../project-types'
 const jsVanillaSimpleTodoList: Project = {
   id: 4850,
   title: 'Javascript Simple To-Do List',
-  description: 'Pet project for learning and practicing JavaScript.',
-  descriptionUa: 'Пет-проєкт для вивчення та практики JavaScript.',
-  descriptionEs: 'Proyecto personal para el aprendizaje y la práctica de JavaScript.',
-  descriptionDe: 'Lern- und Übungsprojekt zur Vertiefung von JavaScript.',
+  description: 'Lightweight vanilla JavaScript To-Do List app demonstrating ES6+ DOM manipulation and task state updates.',
+  descriptionUa: 'Легкий застосунок To-Do List на чистому JavaScript з маніпуляціями DOM та керуванням станом завдань.',
+  descriptionEs: 'Aplicación ligera To-Do List en JavaScript vanilla con manipulación del DOM y estado de tareas ES6+.',
+  descriptionDe: 'Leichtgewichtige Vanilla-JavaScript-To-Do-App mit ES6+-DOM-Manipulation und Aufgabenverwaltung.',
   fullDescription:
     'A lightweight To-Do List application built with vanilla JavaScript, HTML5, and CSS3. Users can add tasks, mark them as complete, and remove them - all without a framework. A clean learning project demonstrating DOM manipulation and event-driven programming with ES6+.',
   fullDescriptionUa:
