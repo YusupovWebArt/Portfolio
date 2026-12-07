@@ -1,4 +1,5 @@
 import type { BlogPost, BlogLocale } from './types'
+import { fullstackAiLabSupabaseAuthPostgrestXpPost } from './posts/fullstack-ai-lab-supabase-auth-postgrest-xp-telemetry'
 import { fullstackAiLabAiInterviewEngineNotebooklmPost } from './posts/fullstack-ai-lab-ai-interview-engine-notebooklm-api'
 import { migratingNextjs16VercelToCloudflareWorkersPost } from './posts/migrating-nextjs-16-vercel-to-cloudflare-workers-zero-cost-rag'
 import { nextjsVsHeadlessWordPressPost } from './posts/nextjs-vs-headless-wordpress'
@@ -52,6 +53,7 @@ import { inBrowserLlmWebGpuPost } from './posts/in-browser-llm-webgpu-zero-serve
 export * from './types'
 
 export const allBlogPosts: BlogPost[] = [
+  fullstackAiLabSupabaseAuthPostgrestXpPost,
   fullstackAiLabAiInterviewEngineNotebooklmPost,
   migratingNextjs16VercelToCloudflareWorkersPost,
   nextjsVsHeadlessWordPressPost,
