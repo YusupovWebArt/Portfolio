@@ -24,9 +24,13 @@ Every automated run MUST enforce the following invariants before committing or p
 2. **Ground-Truth Fact Checking:**
    - Read the referenced `projectSourceFile` in `src/components/projects/...` before authoring.
    - Use only verified metrics, versions, and architectural flows present in the codebase.
-3. **SEO, GEO, Security & Design Compliance:**
-   - Include a Markdown Decision Matrix comparison table within the first 150 words (`Evaluation Dimension | Chosen Stack | Alternative`).
-   - Populate `appliedProjects` with the target Personal Project (`projectId`, `slug`, `name`, 4-locale `note`).
+3. **SEO, GEO, Accessibility & Translation Compliance:**
+   - Include a Markdown Decision Matrix comparison table (`| ... |`) in every locale (`en`, `ua`, `es`, `de`), ideally within the first 150-200 words.
+   - Use `## ` for top-level Markdown sections and `### ` for subsections (never `# ` inside article body, and never skip `<h2>`).
+   - Keep blog catalog metadata counts dynamic (`allBlogPosts.length`, never hardcode article totals).
+   - Provide complete, genuine translations across all 4 locales (`en`, `ua`, `es`, `de`): never leave `ua`/`es`/`de` identical to `en`, and never use Russian characters (`ы`, `э`, `ъ`, `ё`) inside `ua`.
+   - Ensure `coverImage` exists under `public/` and SVG covers have a rendered 1200x630 PNG in `public/images/blog/og/`.
+   - Populate `tldr` (>= 2 bullets per locale) and `appliedProjects` with the target Personal Project (`projectId`, `slug`, `name`, 4-locale `note`).
    - Zero em dashes (`—` or `–`); use standard hyphens `-` only.
    - Zero emojis in titles, features, or technology descriptions.
    - Any third-party external links in Markdown must follow `[text](https://...)` (automatically rendered with `rel="nofollow noopener noreferrer"` by `MarkdownRenderer.tsx`).

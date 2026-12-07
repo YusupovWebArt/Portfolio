@@ -399,6 +399,12 @@ Client-side WebGPU computing bridges the gap between sophisticated machine learn
 
 Обчислення рекомендацій вимагає тисяч множень векторів. На чистому процесорі через JavaScript це займає до 500 ms і блокує інтерфейс. WebGPU Compute Shaders виконують цю операцію за **11.2 ms** без жодного впливу на плавність інтерфейсу (INP).
 
+| Режим виконання | Множення матриць [1x64] x [64x4096] | Доступ до GPU Compute | Навантаження на браузер |
+| :--- | :--- | :--- | :--- |
+| **Чистий JavaScript (CPU)** | 480 ms - 620 ms | Ні | Блокує Main Thread (високий INP) |
+| **WebGL (Render Shader)** | 65 ms - 95 ms | Непрямий | Втрата точності та складне налаштування |
+| **WebGPU (Compute Shaders)** | **11.2 ms - 14.0 ms** | **Прямі апаратні шейдери** | **Нульовий лаг Main Thread** |
+
 ---
 
 ## 3. Збереження приватності в локальному IndexedDB
@@ -442,6 +448,12 @@ Mediante **WebGPU** y **ONNX Runtime Web** en **Next.js 16 App Router**, inverti
 ## 2. Rendimiento de WebGPU vs CPU
 
 Calcular la afinidad de miles de productos en la CPU mediante JavaScript consume más de 450 ms y bloquea el hilo principal. Con los shaders de computación de WebGPU, el procesamiento desciende a **11.2 ms** con total fluidez de pantalla.
+
+| Modo de Ejecución | Multiplicación [1x64] x [64x4096] | Acceso GPU Compute | Impacto en el Navegador |
+| :--- | :--- | :--- | :--- |
+| **JavaScript Puro (CPU)** | 480 ms - 620 ms | No | Bloquea el Main Thread (INP alto) |
+| **WebGL (Shader Render)** | 65 ms - 95 ms | Indirecto | Pérdida de precisión y mayor complejidad |
+| **WebGPU (Compute Shaders)** | **11.2 ms - 14.0 ms** | **Shaders Hardware Directos** | **Cero bloqueos en el Main Thread** |
 
 ---
 

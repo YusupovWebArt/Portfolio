@@ -285,6 +285,12 @@ Latency measured from different international edge locations querying a centrali
 1. **Cloudflare Hyperdrive для класичних БД:** Підтримка постійно розігрітих пулів з'єднань на Edge для MySQL/PostgreSQL, що знижує час відповіді з 280 ms до <15 ms.
 2. **Вбудовані репліки Turso libSQL:** Локальна синхронізація SQLite у пам'яті сервера поруч із процесом Next.js 16 із часом читання <2 ms.
 
+| Архітектурний підхід | Типова затримка читання | Потреба у зміні схеми БД | Вплив на TTFB / CWV |
+| :--- | :--- | :--- | :--- |
+| **Прямий запит (Токіо -> США)** | 280 ms - 320 ms | Ні | Блокує рендер (TTFB > 300 ms) |
+| **Cloudflare Hyperdrive (Edge Pool)** | **12 ms - 18 ms** | **Ні (MySQL / Postgres)** | **Миттєвий відгук без зміни коду БД** |
+| **Turso libSQL Embedded Replica** | **< 2 ms (пам'ять)** | **Міграція на libSQL** | **Субмілісекундне читання каталогів** |
+
 ---
 
 ## 1. Обмеження швидкості світла та мережеві затримки
@@ -330,6 +336,12 @@ Para plataformas de e-commerce y medios con **Headless WordPress**, este retardo
 Para alcanzar una **latencia global de lectura inferior a 20 ms**, combinamos dos tecnologías de Edge:
 1. **Cloudflare Hyperdrive para bases de datos centrales:** Mantiene grupos de conexiones TCP precalentadas y caché de consultas en los nodos Anycast de Cloudflare, reduciendo los tiempos de 280 ms a <15 ms.
 2. **Réplicas embebidas de Turso libSQL:** Sincroniza réplicas locales de SQLite en la memoria del runtime serverless, resolviendo lecturas en menos de 2 ms con escrituras asíncronas al nodo primario.
+
+| Enfoque de Arquitectura | Latencia de Lectura Típica | Cambio de Esquema BD | Impacto en TTFB / CWV |
+| :--- | :--- | :--- | :--- |
+| **Consulta Directa (Tokio -> EE. UU.)** | 280 ms - 320 ms | No | Bloquea el renderizado (TTFB > 300 ms) |
+| **Cloudflare Hyperdrive (Edge Pool)** | **12 ms - 18 ms** | **No (MySQL / Postgres)** | **Respuesta rápida sin migrar el motor** |
+| **Turso libSQL Embedded Replica** | **< 2 ms (en memoria)** | **Migración a libSQL** | **Lecturas sub-2 ms para catálogos** |
 
 ---
 

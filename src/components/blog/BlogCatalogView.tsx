@@ -477,7 +477,7 @@ export default function BlogCatalogView({
                         : 'B2B & CTO Advisory'}
                 </span>
               </div>
-              <h4 className="text-sm font-bold text-white mb-2 leading-snug">
+              <h2 className="text-sm font-bold text-white mb-2 leading-snug">
                 {isUa
                   ? 'Потрібен архітектурний аудит або консультація?'
                   : isEs
@@ -485,7 +485,7 @@ export default function BlogCatalogView({
                     : isDe
                       ? 'Benötigen Sie ein Architektur-Audit oder technische Beratung?'
                       : 'Need an Architecture Audit or Technical Advisory?'}
-              </h4>
+              </h2>
               <p className="text-xs text-slate-400 leading-relaxed mb-4">
                 {isUa
                   ? 'Аналіз TCO, міграція в хмару, субсекундна оптимізація Core Web Vitals та інтеграція автономного AI.'
@@ -583,6 +583,15 @@ export default function BlogCatalogView({
             )}
 
             {/* FEATURED POST (Hero Card across top when on 'all' without active filters) */}
+            <h2 className="sr-only">
+              {isUa
+                ? 'Статті та архітектурні розбори'
+                : isEs
+                  ? 'Artículos y casos de arquitectura'
+                  : isDe
+                    ? 'Artikel & Architektur-Analysen'
+                    : 'Articles & Architectural Deep Dives'}
+            </h2>
             {featuredPost && (
               <article className="bg-white dark:bg-slate-800/95 rounded-2xl border border-slate-200/90 dark:border-slate-700/80 shadow-md hover:shadow-xl hover:border-purple-300 dark:hover:border-lime-500/40 transition-all duration-300 overflow-hidden group">
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-0 items-stretch">

@@ -406,7 +406,7 @@ export default function BlogDetailView({
                       : 'Battle-Tested Production Proof'}
               </span>
             </div>
-            <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mb-2">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mb-2">
               {locale === 'ua'
                 ? 'Де ця архітектура працює у моєму портфоліо'
                 : locale === 'es'
@@ -414,7 +414,7 @@ export default function BlogDetailView({
                   : locale === 'de'
                     ? 'Wo diese Architektur produktiv eingesetzt wird'
                     : 'Where This Architecture is Deployed in Production'}
-            </h3>
+            </h2>
             <p className="text-sm text-slate-600 dark:text-slate-300 mb-6">
               {locale === 'ua'
                 ? 'Ці інженерні рішення не є абстрактною теорією - вони повністю реалізовані та перевірені у наступних робочих продуктах:'
@@ -434,9 +434,9 @@ export default function BlogDetailView({
                   <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-purple-300 dark:hover:border-lime-500/40 transition-all flex flex-col justify-between group h-full">
                     <div>
                       <div className="flex items-center justify-between mb-2">
-                        <h4 className="font-bold text-base text-slate-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors">
+                        <h3 className="font-bold text-base text-slate-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors">
                           {p.name}
-                        </h4>
+                        </h3>
                         <ArrowUpRight className="w-4 h-4 text-purple-600 dark:text-lime-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
                       </div>
                       <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
@@ -491,9 +491,9 @@ export default function BlogDetailView({
                   <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{serviceContent.badge}</span>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mb-2">
+                <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mb-2">
                   {serviceContent.title}
-                </h3>
+                </h2>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                   {serviceContent.shortDesc}
                 </p>
@@ -532,7 +532,7 @@ export default function BlogDetailView({
                       : 'Architecture Consulting'}
               </span>
             </div>
-            <h3 className="text-2xl font-bold text-white mb-2">
+            <h2 className="text-2xl font-bold text-white mb-2">
               {locale === 'ua'
                 ? 'Плануєте міграцію стеку або розробку продукту?'
                 : locale === 'es'
@@ -540,7 +540,7 @@ export default function BlogDetailView({
                   : locale === 'de'
                     ? 'Planen Sie eine Stack-Migration oder einen Neuaufbau?'
                     : 'Planning a tech stack migration or new build?'}
-            </h3>
+            </h2>
             <p className="text-sm text-slate-300 leading-relaxed">
               {locale === 'ua'
                 ? 'Обговоріть архітектурні вимоги вашого проєкту з інтерактивним RAG AI-асистентом або зв’яжіться напряму для інженерної оцінки.'
@@ -626,7 +626,7 @@ export default function BlogDetailView({
         {/* Related Case Studies & Articles */}
         {relatedPosts.length > 0 && (
           <div className="pt-10 border-t border-slate-200 dark:border-slate-800">
-            <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-6">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-6">
               {locale === 'ua'
                 ? 'Інші інженерні статті'
                 : locale === 'es'
@@ -634,7 +634,7 @@ export default function BlogDetailView({
                   : locale === 'de'
                     ? 'Weitere Engineering-Artikel'
                     : 'Related Engineering Articles'}
-            </h3>
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {relatedPosts.map((rel) => {
                 const relTitle = getBlogTitle(rel, locale)
@@ -647,9 +647,9 @@ export default function BlogDetailView({
                         <BookOpen className="w-3.5 h-3.5 text-purple-600 dark:text-lime-400" aria-hidden="true" />
                         <span>{relRead}</span>
                       </div>
-                      <h4 className="text-base font-bold text-slate-900 dark:text-white line-clamp-2 group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors mb-2">
+                      <h3 className="text-base font-bold text-slate-900 dark:text-white line-clamp-2 group-hover:text-purple-600 dark:group-hover:text-lime-400 transition-colors mb-2">
                         {relTitle}
-                      </h4>
+                      </h3>
                       <p className="text-xs text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
                         {relDesc}
                       </p>

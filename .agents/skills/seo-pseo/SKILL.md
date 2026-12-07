@@ -49,4 +49,5 @@ Empirical data from Google Search Console demonstrates that Google AI Overviews 
 4. **4-Language Synchronization:** Maintain 100% content parity across `en`, `ua`, `es`, and `de`. Google AI Overviews indexes all localized routes.
 5. **Strict Hyphenation:** Zero em dashes (`—` or `–`); standard hyphens `-` only across all files. Zero emojis in technical data.
 6. **External Link Equity Preservation (`nofollow`):** All third-party external links (`<a href="https://...">` outside `yusupovartur.com`, including dynamic Markdown and AI chat links) MUST include `rel="nofollow noopener noreferrer"` and `target="_blank"` so PageRank / link equity is not passed to external domains. Internal and `yusupovartur.com` links MUST NOT use `nofollow`.
+7. **Blog Heading & Metadata Hygiene:** Never hardcode total article counts in `/[locale]/blog` metadata (always compute from `allBlogPosts.length`). Use `## ` for top-level Markdown sections inside blog posts (never `# ` and never skip `<h2>`).
 

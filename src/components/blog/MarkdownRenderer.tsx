@@ -177,6 +177,7 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
   const activeLocale = locale || languageCtx?.lang || 'en'
   const labels = getMarkdownLabels(activeLocale)
   const lines = content.replace(/\r\n/g, '\n').split('\n')
+  const hasH2 = lines.some((raw) => raw.trim().startsWith('## '))
   const elements: React.ReactNode[] = []
   let i = 0
 
@@ -225,22 +226,31 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
       continue
     }
 
-    // Headings
+    // Headings (preserve strict WCAG 2.2 AA heading hierarchy under page <h1>)
     if (line.startsWith('#### ')) {
+      const HeadingTag = hasH2 ? 'h4' : 'h3'
       elements.push(
-        <h4 key={`h4-${i}`} className="text-lg font-bold text-slate-900 dark:text-white mt-8 mb-3 tracking-tight">
+        <HeadingTag key={`h4-${i}`} className="text-lg font-bold text-slate-900 dark:text-white mt-8 mb-3 tracking-tight">
           {renderInline(line.slice(5))}
-        </h4>
+        </HeadingTag>
       )
       i++
       continue
     }
 
     if (line.startsWith('### ')) {
+      const HeadingTag = hasH2 ? 'h3' : 'h2'
       elements.push(
-        <h3 key={`h3-${i}`} className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-10 mb-4 tracking-tight">
+        <HeadingTag
+          key={`h3-${i}`}
+          className={
+            hasH2
+              ? 'text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-10 mb-4 tracking-tight'
+              : 'text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-12 mb-4 tracking-tight border-b border-slate-200 dark:border-slate-800 pb-2'
+          }
+        >
           {renderInline(line.slice(4))}
-        </h3>
+        </HeadingTag>
       )
       i++
       continue
@@ -258,9 +268,9 @@ export default function MarkdownRenderer({ content, className = '', locale }: Ma
 
     if (line.startsWith('# ')) {
       elements.push(
-        <h1 key={`h1-${i}`} className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-12 mb-6 tracking-tight">
+        <h2 key={`h1-${i}`} className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-12 mb-6 tracking-tight border-b border-slate-200 dark:border-slate-800 pb-2">
           {renderInline(line.slice(2))}
-        </h1>
+        </h2>
       )
       i++
       continue
