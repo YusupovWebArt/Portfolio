@@ -38,7 +38,7 @@ export const clinicalGovernmentApiHeadlessIntegrationUnitritionPost: BlogPost = 
       de: 'Fullstack Web-Engineer & KI-Entwickler',
     },
   },
-  coverImage: '/Portfolio/images/blog/cover-healthtech-api-integration.svg',
+  coverImage: '/Portfolio/images/portfolio/sliders/nextjs/unitrition/unitrition-carb-units.webp',
   appliedProjects: [
     {
       projectId: 29000,
