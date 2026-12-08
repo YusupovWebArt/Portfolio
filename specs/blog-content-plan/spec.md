@@ -35,6 +35,7 @@ Every automated run MUST enforce the following invariants before committing or p
    - Zero em dashes (`—` or `–`); use standard hyphens `-` only.
    - Zero emojis in titles, features, or technology descriptions.
    - Any third-party external links in Markdown must follow `[text](https://...)` (automatically rendered with `rel="nofollow noopener noreferrer"` by `MarkdownRenderer.tsx`).
+   - **Solo 1st-Person Author Voice:** Write strictly in 1st-person singular (`I` / `Я` / `Yo`, e.g., `"built solo with a Spec-Driven AI workflow"`) when describing personal architecture decisions and Personal Projects. Never use agency-style plural `"we / мы / ми / nosotros"` for solo work.
    - Zero raw email, phone, or Telegram handles.
 4. **Full Build & Verification Gate (Exit Code 0 Required):**
    - `pnpm generate:blog-og`
