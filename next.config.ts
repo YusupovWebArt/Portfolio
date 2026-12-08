@@ -121,6 +121,16 @@ const nextConfig: NextConfig = {
               destination: '/en/projects/alldaymedicalcare',
               permanent: true,
             },
+            {
+              source: '/:locale(en|ua|es|de)/blog/unitrition-headless-healthtech-architecture',
+              destination: '/:locale/blog/unitrition-headless-food-composition-architecture',
+              permanent: true,
+            },
+            {
+              source: '/blog/unitrition-headless-healthtech-architecture',
+              destination: '/en/blog/unitrition-headless-food-composition-architecture',
+              permanent: true,
+            },
           ]
         },
         async rewrites() {

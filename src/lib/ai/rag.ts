@@ -1188,8 +1188,8 @@ export function resolveBlogFromQueryOrContext(
     return finish(getBlogSummaryBySlug('fullstack-ai-lab-interactive-edtech-architecture'))
   }
 
-  if (/\b(unitrition.*(arch|статт|стат|блог|articulo|artikel|deep[\s-]*dive)|healthtech.*(arch|статт|стат|блог|artikel)|fooddata|usda api)/i.test(lower)) {
-    return finish(getBlogSummaryBySlug('unitrition-headless-healthtech-architecture'))
+  if (/\b(unitrition.*(arch|статт|стат|блог|articulo|artikel|deep[\s-]*dive)|fooddata|ciqual|usda api|1169\/2011)/i.test(lower)) {
+    return finish(getBlogSummaryBySlug('unitrition-headless-food-composition-architecture'))
   }
 
   if (/\b(wasm|webassembly|php in browser|wordpress in browser|sqlite vfs)/i.test(lower)) {
@@ -1626,7 +1626,7 @@ export function synthesizeLocalRagAnswer(
     const flagshipBlogSlugs = new Set([
       'nextjs-vs-headless-wordpress-custom-php-2026',
       'fullstack-ai-lab-interactive-edtech-architecture',
-      'unitrition-headless-healthtech-architecture',
+      'unitrition-headless-food-composition-architecture',
       'autonomous-hybrid-rag-architecture-browser',
       'wcag-22-aa-european-accessibility-act-2026',
       'sub-second-cwv-bundle-optimization',
@@ -1649,7 +1649,7 @@ export function synthesizeLocalRagAnswer(
         `У моєму інженерному блозі опубліковані ${allBlogSummaries.length} детальних архітектурних розборів для CTO та технічних команд (нижче наведені 12 ключових та нових матеріалів):\n\n` +
           '1. **Next.js 16 проти Headless WordPress та Custom PHP** (/ua/blog/nextjs-vs-headless-wordpress-custom-php-2026) - Об’єктивне порівняння TCO, вартості підтримки, швидкості Core Web Vitals та робочого процесу редакції.\n' +
           '2. **Повний розбір архітектури Fullstack AI Lab** (/ua/blog/fullstack-ai-lab-interactive-edtech-architecture) - Компіляція 1 135+ MDX-уроків за 90 секунд на Next.js 16 та Rust MDX-RS, WebAssembly-пісочниця WordPress та симулятор AI-співбесід.\n' +
-          '3. **Повний розбір архітектури Unitrition** (/ua/blog/unitrition-headless-healthtech-architecture) - Headless HealthTech-платформа на Next.js 16, WordPress REST API, Supabase RLS та USDA FoodData Central API.\n' +
+          '3. **Повний розбір архітектури Unitrition** (/ua/blog/unitrition-headless-food-composition-architecture) - Калькулятор харчового складу та студія етикеток EU 1169/2011 / US FDA на Next.js 16, Headless WordPress, Supabase та Express API (USDA/CIQUAL/OFF).\n' +
           '4. **Автономна архітектура Hybrid RAG у браузері** (/ua/blog/autonomous-hybrid-rag-architecture-browser) - Як реалізувати семантичний RAG-пошук за 5мс без витрат на зовнішні векторні бази даних (Pinecone/Milvus).\n' +
           '5. **WCAG 2.2 AA та European Accessibility Act 2026** (/ua/blog/wcag-22-aa-european-accessibility-act-2026) - Практичний посібник для бізнесу в ЄС щодо обов’язкових стандартів доступності, керування фокусом та CI/CD тестів.\n' +
           '6. **Субсекундні Core Web Vitals та оптимізація бандлу** (/ua/blog/sub-second-cwv-bundle-optimization) - Практики скорочення JS-бандлу з 480KB до 98KB, Tree-Shaking, WebP/AVIF та INP < 50ms у Vite та Next.js.\n' +
@@ -1665,7 +1665,7 @@ export function synthesizeLocalRagAnswer(
         `En mi blog de ingeniería comparto ${allBlogSummaries.length} análisis técnicos en profundidad pensados para CTOs y fundadores (aquí tienes 12 estudios clave y recientes):\n\n` +
           '1. **Next.js 16 vs Headless WordPress vs Custom PHP** (/es/blog/nextjs-vs-headless-wordpress-custom-php-2026) - Comparativa objetiva de TCO, costes de mantenimiento, Core Web Vitals y flujo editorial.\n' +
           '2. **Análisis profundo de la arquitectura Fullstack AI Lab** (/es/blog/fullstack-ai-lab-interactive-edtech-architecture) - Compilación de 1.135+ lecciones MDX en 90 segundos con Next.js 16 y Rust MDX-RS, sandbox WebAssembly de WordPress y simulador de entrevistas con IA.\n' +
-          '3. **Análisis profundo de la arquitectura Unitrition** (/es/blog/unitrition-headless-healthtech-architecture) - Plataforma HealthTech Headless con Next.js 16, WordPress, Supabase RLS y API USDA FoodData Central.\n' +
+          '3. **Análisis profundo de la arquitectura Unitrition** (/es/blog/unitrition-headless-food-composition-architecture) - Calculadora de composición alimentaria y estudio de etiquetas UE 1169/2011 y FDA con Next.js 16, WordPress Headless, Supabase y API Express (USDA/CIQUAL/OFF).\n' +
           '4. **Arquitectura de Hybrid RAG autónomo en cliente** (/es/blog/autonomous-hybrid-rag-architecture-browser) - Cómo implementar búsqueda semántica en 5ms sin costes mensuales de bases de datos vectoriales.\n' +
           '5. **WCAG 2.2 AA y European Accessibility Act 2026** (/es/blog/wcag-22-aa-european-accessibility-act-2026) - Guía técnica para empresas en España y la UE sobre cumplimiento normativo, gestión de foco y tests en CI/CD.\n' +
           '6. **Core Web Vitals subsegundos y optimización de bundles** (/es/blog/sub-second-cwv-bundle-optimization) - Reducción del JS inicial de 480KB a 98KB, tree-shaking, imágenes WebP/AVIF e INP < 50ms en Vite y Next.js.\n' +
@@ -1681,7 +1681,7 @@ export function synthesizeLocalRagAnswer(
         `In meinem Engineering-Blog veröffentliche ich ${allBlogSummaries.length} tiefgehende Architektur-Analysen für CTOs und technische Entscheider (hier sind 12 zentrale und aktuelle Beiträge):\n\n` +
           '1. **Next.js 16 vs. Headless WordPress vs. Custom PHP** (/de/blog/nextjs-vs-headless-wordpress-custom-php-2026) - Objektiver Vergleich von TCO, Wartungskosten, Core Web Vitals und redaktionellem Workflow.\n' +
           '2. **Fullstack AI Lab Architektur-Deep-Dive** (/de/blog/fullstack-ai-lab-interactive-edtech-architecture) - Kompilierung von 1.135+ MDX-Lektionen in 90 Sekunden mit Next.js 16 & Rust MDX-RS, WebAssembly WordPress-Sandbox und KI-Interview-Simulator.\n' +
-          '3. **Unitrition Architektur-Deep-Dive** (/de/blog/unitrition-headless-healthtech-architecture) - Entwicklung einer Headless-HealthTech-Plattform mit Next.js 16, WordPress REST API, Supabase RLS und USDA FoodData Central API.\n' +
+          '3. **Unitrition Architektur-Deep-Dive** (/de/blog/unitrition-headless-food-composition-architecture) - Nährwertrechner und EU-1169/2011-/US-FDA-Etiketten-Studio mit Next.js 16, Headless WordPress, Supabase & Express-API (USDA/CIQUAL/OFF).\n' +
           '4. **Autonome Hybrid-RAG-Architektur im Browser** (/de/blog/autonomous-hybrid-rag-architecture-browser) - Semantisches Retrieval unter 5ms ohne laufende Kosten für externe Vektordatenbanken.\n' +
           '5. **WCAG 2.2 AA & European Accessibility Act 2026** (/de/blog/wcag-22-aa-european-accessibility-act-2026) - Praxisnahe Compliance-Anleitung für Unternehmen in der EU rund um Fokus-Management, Kontraste und CI/CD-Barrierefreiheits-Gates.\n' +
           '6. **Sub-Second Core Web Vitals & Bundle-Optimierung** (/de/blog/sub-second-cwv-bundle-optimization) - Reduktion des initialen JS von 480KB auf 98KB, Tree-Shaking, WebP/AVIF-Pipelines und INP unter 50ms.\n' +
@@ -1696,7 +1696,7 @@ export function synthesizeLocalRagAnswer(
       `In my engineering blog, I publish ${allBlogSummaries.length} architectural case studies designed for CTOs and technical leads (below are 12 flagship and recent deep-dives):\n\n` +
         '1. **Next.js 16 vs Headless WordPress vs Custom PHP** (/en/blog/nextjs-vs-headless-wordpress-custom-php-2026) - An objective TCO, maintenance, Core Web Vitals, and editorial workflow comparison.\n' +
         '2. **Fullstack AI Lab Architecture Deep-Dive** (/en/blog/fullstack-ai-lab-interactive-edtech-architecture) - Compiling 1,135+ MDX lessons in 90 seconds with Next.js 16 & Rust MDX-RS, WebAssembly WordPress playground, and AI interview simulator.\n' +
-        '3. **Unitrition Architecture Deep-Dive** (/en/blog/unitrition-headless-healthtech-architecture) - Engineering a Headless HealthTech platform with Next.js 16, WordPress REST API, Supabase RLS, and USDA FoodData Central API.\n' +
+        '3. **Unitrition Architecture Deep-Dive** (/en/blog/unitrition-headless-food-composition-architecture) - Food Composition Calculator & EU 1169/2011 / US FDA Nutrition Label Studio on Next.js 16, Headless WordPress, Supabase & Express API (USDA/CIQUAL/OFF).\n' +
         '4. **Autonomous Hybrid RAG Architecture** (/en/blog/autonomous-hybrid-rag-architecture-browser) - Building in-browser semantic retrieval under 5ms with zero external vector database overhead.\n' +
         '5. **WCAG 2.2 AA & European Accessibility Act 2026** (/en/blog/wcag-22-aa-european-accessibility-act-2026) - The practical engineering compliance guide for EU and Spanish businesses, covering keyboard focus, contrast, and CI/CD a11y gates.\n' +
         '6. **Sub-Second Core Web Vitals & Bundle Optimization** (/en/blog/sub-second-cwv-bundle-optimization) - Strategies reducing initial JS from 480KB to 98KB, tree-shaking, WebP/AVIF pipelines, and sub-50ms INP.\n' +

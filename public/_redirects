@@ -14,4 +14,9 @@
 /es/projects/all-day-medical-care-clinic /es/projects/alldaymedicalcare 308
 /de/projects/all-day-medical-care-clinic /de/projects/alldaymedicalcare 308
 /projects/all-day-medical-care-clinic /en/projects/alldaymedicalcare 308
+/en/blog/unitrition-headless-healthtech-architecture /en/blog/unitrition-headless-food-composition-architecture 308
+/ua/blog/unitrition-headless-healthtech-architecture /ua/blog/unitrition-headless-food-composition-architecture 308
+/es/blog/unitrition-headless-healthtech-architecture /es/blog/unitrition-headless-food-composition-architecture 308
+/de/blog/unitrition-headless-healthtech-architecture /de/blog/unitrition-headless-food-composition-architecture 308
+/blog/unitrition-headless-healthtech-architecture /en/blog/unitrition-headless-food-composition-architecture 308
 /Portfolio/* /:splat 200

@@ -94,7 +94,7 @@ describe('RAG Knowledge Base Specification (TDD)', () => {
     const fullstackAiLabDeepDive = kb.blog.find((b) => b.slug === 'fullstack-ai-lab-interactive-edtech-architecture')
     expect(fullstackAiLabDeepDive).toBeDefined()
 
-    const unitritionDeepDive = kb.blog.find((b) => b.slug === 'unitrition-headless-healthtech-architecture')
+    const unitritionDeepDive = kb.blog.find((b) => b.slug === 'unitrition-headless-food-composition-architecture')
     expect(unitritionDeepDive).toBeDefined()
   })
 

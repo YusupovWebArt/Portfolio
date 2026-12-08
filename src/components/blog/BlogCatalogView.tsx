@@ -315,11 +315,11 @@ export default function BlogCatalogView({
               {isUa ? 'Рекомендовані розбори:' : isEs ? 'Guías destacadas:' : isDe ? 'Empfohlene Leitfäden:' : 'Featured Guides:'}
             </span>
             <Link
-              href={`/${locale}/blog/unitrition-headless-healthtech-architecture`}
+              href={`/${locale}/blog/unitrition-headless-food-composition-architecture`}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200/90 dark:border-emerald-800/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition shadow-2xs cursor-pointer"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              <span>Unitrition: HealthTech API</span>
+              <span>Unitrition: Food-Data API</span>
               <span className="text-[10px] opacity-75 font-mono bg-emerald-200/60 dark:bg-emerald-800/40 px-1.5 py-0.2 rounded">3.7m</span>
             </Link>
             <Link

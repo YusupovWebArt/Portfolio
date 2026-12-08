@@ -57,7 +57,7 @@ const blogToServiceMap: Record<string, string> = {
   'wasm-wordpress-php-in-browser-zero-server': 'headless-wordpress-nextjs-migration',
   'wcag-22-eaa-2026': 'custom-web-development-seville',
   'fullstack-ai-lab-interactive-edtech-architecture': 'rag-ai-assistants-business',
-  'unitrition-headless-healthtech-architecture': 'custom-web-development-seville',
+  'unitrition-headless-food-composition-architecture': 'custom-web-development-seville',
 }
 
 export function getServiceForBlogPost(blogSlug: string): ServiceItem | undefined {

@@ -4,7 +4,7 @@ import { fullstackAiLabAiInterviewEngineNotebooklmPost } from './posts/fullstack
 import { migratingNextjs16VercelToCloudflareWorkersPost } from './posts/migrating-nextjs-16-vercel-to-cloudflare-workers-zero-cost-rag'
 import { nextjsVsHeadlessWordPressPost } from './posts/nextjs-vs-headless-wordpress'
 import { fullstackAiLabInteractiveEdtechArchitecturePost } from './posts/fullstack-ai-lab-interactive-edtech-architecture'
-import { unitritionHeadlessHealthtechArchitecturePost } from './posts/unitrition-headless-healthtech-architecture'
+import { unitritionHeadlessFoodCompositionArchitecturePost } from './posts/unitrition-headless-food-composition-architecture'
 import { autonomousHybridRagPost } from './posts/autonomous-hybrid-rag'
 import { wcag22Eaa2026Post } from './posts/wcag-22-eaa-2026'
 import { subSecondCwvBundleOptimizationPost } from './posts/sub-second-cwv-bundle-optimization'
@@ -58,7 +58,7 @@ export const allBlogPosts: BlogPost[] = [
   migratingNextjs16VercelToCloudflareWorkersPost,
   nextjsVsHeadlessWordPressPost,
   fullstackAiLabInteractiveEdtechArchitecturePost,
-  unitritionHeadlessHealthtechArchitecturePost,
+  unitritionHeadlessFoodCompositionArchitecturePost,
   autonomousHybridRagPost,
   subSecondCwvBundleOptimizationPost,
   wcag22Eaa2026Post,
