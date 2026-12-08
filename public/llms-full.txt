@@ -52,13 +52,13 @@
   - Dual-runtime architecture supporting SSR/SSG on Vercel (284 localized project pages, 200 blog article routes, and 524 total localized sitemap URLs across EN/UA/ES/DE) and static SPA export on GitHub Pages.
   - Built-in Hybrid RAG AI Assistant indexing all 71 projects and 50 engineering articles with interactive generative UI cards, timeline estimator, stack comparison matrix, and zero-leak Base64 contact protection.
 
-### 3.3. Unitrition - Personalized Nutrition & Dietary Platform
+### 3.3. Unitrition - Food Composition Calculator & Nutrition Label Studio
 - **Case Study URL**: https://www.yusupovartur.com/en/projects/unitrition
-- **Deep-Dive Article**: https://www.yusupovartur.com/en/blog/unitrition-headless-healthtech-architecture
+- **Deep-Dive Article**: https://www.yusupovartur.com/en/blog/unitrition-headless-food-composition-architecture
 - **Live URL**: https://www.unitrition.info
-- **Stack**: Next.js 16 App Router, React 19, TypeScript, Headless WordPress, Supabase, USDA FoodData Central API, Tailwind CSS.
+- **Stack**: Next.js 16 App Router, React 19, TypeScript, Headless WordPress, Supabase, local-first IndexedDB, Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), Tailwind CSS.
 - **Highlights**:
-  - Supports 10 specialized diet regimens with real-time Bread Units and macro/micronutrient modeling and bilingual localization.
+  - Supports 11 balanced dietary frameworks, jurisdiction-aware carbohydrate accounting (EU 1169/2011 vs US FDA), Bread Units conversion, SVG/PNG nutrition label drafts, and bilingual EN/ES content.
 
 ### 3.4. My React Portfolio Website (WebArt SPA/PWA)
 - **Case Study URL**: https://www.yusupovartur.com/en/projects/webart-react-portfolio

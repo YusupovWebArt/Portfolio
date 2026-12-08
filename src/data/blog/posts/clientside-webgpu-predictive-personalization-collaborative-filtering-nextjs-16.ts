@@ -63,12 +63,12 @@ export const clientsideWebgpuPredictivePersonalizationCollaborativeFilteringNext
     {
       projectId: 3,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'HealthTech nutrition engine executing on-device carbohydrate and insulin calculations without transmitting clinical metrics to cloud backends.',
-        ua: 'HealthTech-платформа харчування, що виконує розрахунки вуглеводів та інсуліну на пристрої без передачі чутливих клінічних даних у хмару.',
-        es: 'Plataforma HealthTech que ejecuta cálculos nutricionales en el dispositivo sin transmitir datos clínicos a servidores en la nube.',
-        de: 'HealthTech-Ernaehrungs-Engine, die Kohlenhydrat- und Insulinberechnungen direkt auf dem Geraet durchfuehrt, ohne klinische Metriken an Cloud-Backends zu uebertragen.',
+        en: 'Local-first food composition and Bread Units engine performing meal modeling in browser IndexedDB without requiring server accounts or cloud telemetry.',
+        ua: 'Local-first рушій розрахунку харчового складу та Хлібних Одиниць у браузерному IndexedDB без обов’язкової реєстрації та передачі даних у хмару.',
+        es: 'Motor local-first de composición alimentaria y Raciones de Hidratos en IndexedDB del navegador sin cuentas obligatorias ni envío de datos a la nube.',
+        de: 'Local-First-Nährwert- und Broteinheiten-Engine mit Berechnung direkt im Browser via IndexedDB ohne Registrierungszwang oder Cloud-Übertragung.',
       },
     },
   ],

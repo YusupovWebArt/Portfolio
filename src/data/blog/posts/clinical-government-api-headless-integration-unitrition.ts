@@ -43,12 +43,12 @@ export const clinicalGovernmentApiHeadlessIntegrationUnitritionPost: BlogPost = 
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'Precision nutrition platform integrating USDA FoodData Central API with real-time Bread Units calculations, glycemic load curves, and 10 dietary frameworks.',
-        ua: 'Платформа персоналізованого харчування з інтеграцією USDA FoodData Central API, розрахунком Хлібних Одиниць, глікемічних кривих та 10 дієтичних протоколів.',
-        es: 'Plataforma de nutrición de precisión que integra la API USDA FoodData Central con cálculo en tiempo real de Unidades de Pan y curvas de carga glucémica.',
-        de: 'Plattform fuer Praezisionsernaehrung mit Integration der USDA FoodData Central API, Echtzeit-Berechnung von Broteinheiten, glykaemischen Lastkurven und 10 Ernaehrungsprotokollen.',
+        en: 'Food composition calculator integrating USDA FoodData Central, ANSES CIQUAL, and Open Food Facts with Bread Units conversion, EU 1169/2011 / US FDA label drafts, and 11 dietary frameworks.',
+        ua: 'Калькулятор харчового складу з інтеграцією USDA FoodData Central, ANSES CIQUAL і Open Food Facts, конвертером Хлібних Одиниць, макетами етикеток EU 1169/2011 та US FDA і 11 дієтичними фреймворками.',
+        es: 'Calculadora de composición alimentaria que integra USDA FoodData Central, ANSES CIQUAL y Open Food Facts con Raciones de Hidratos, etiquetas UE 1169/2011 y FDA y 11 marcos dietéticos.',
+        de: 'Nährwertrechner mit Integration von USDA FoodData Central, ANSES CIQUAL und Open Food Facts, Broteinheiten-Umrechnung, EU-1169/2011-/US-FDA-Etiketten und 11 Ernährungsmodellen.',
       },
     },
     {

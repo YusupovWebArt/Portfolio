@@ -43,7 +43,7 @@ export const headlessWordPressNextJs16CachingArchitecturePost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
         en: 'Headless Next.js 16 and WordPress architecture utilizing selective tag-based cache purging for instant nutritional content sync and 38ms TTFB.',
         ua: 'Headless-архітектура на Next.js 16 та WordPress із вибірковим очищенням тегів кешу для миттєвої синхронізації нутриціологічного контенту та TTFB 38мс.',

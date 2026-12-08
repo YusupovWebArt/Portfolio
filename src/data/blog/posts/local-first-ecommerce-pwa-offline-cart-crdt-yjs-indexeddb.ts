@@ -65,12 +65,12 @@ export const localFirstEcommercePwaOfflineCartCrdtYjsIndexeddbPost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'Decoupled HealthTech platform with offline-capable state synchronization, local dietary calculation, and seamless background replication.',
-        ua: 'Відокремлена HealthTech-платформа з офлайн-синхронізацією стану, локальним розрахунком дієтичних планів та фоновою реплікацією даних.',
-        es: 'Plataforma HealthTech desacoplada con sincronización de estado offline, cálculo nutricional local y replicación en segundo plano.',
-        de: 'Entkoppelte HealthTech-Plattform mit offline-faehiger Statussynchronisation, lokaler Ernaehrungsberechnung und nahtloser Hintergrundreplikation.',
+        en: 'Local-first food composition calculator storing meal logs privately in browser IndexedDB by default, with optional Supabase sync for authenticated accounts.',
+        ua: 'Local-first калькулятор харчового складу зі збереженням щоденників у IndexedDB браузера за замовчуванням і опціональною синхронізацією в Supabase.',
+        es: 'Calculadora de composición alimentaria local-first que guarda registros en IndexedDB del navegador por defecto, con sincronización opcional en Supabase.',
+        de: 'Local-First-Nährwertrechner mit standardmäßiger Speicherung in Browser-IndexedDB und optionaler Supabase-Synchronisierung für angemeldete Konten.',
       },
     },
   ],

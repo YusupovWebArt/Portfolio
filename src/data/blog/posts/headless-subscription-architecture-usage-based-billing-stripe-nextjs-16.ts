@@ -63,12 +63,12 @@ export const headlessSubscriptionArchitectureUsageBasedBillingStripeNextjs16Post
     {
       projectId: 3,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'HealthTech nutrition platform providing tier-based subscription access to USDA clinical databases and meal planning algorithms.',
-        ua: 'HealthTech-платформа харчування з багаторівневою підпискою на доступ до клінічних баз USDA та алгоритмів розрахунку інсуліну.',
-        es: 'Plataforma HealthTech con acceso por suscripción a bases de datos clínicas del USDA y algoritmos de planificación nutricional.',
-        de: 'HealthTech-Ernährungsplattform mit gestuftem Abonnementzugang zu klinischen USDA-Datenbanken und Algorithmen zur Mahlzeitenplanung.',
+        en: 'Food composition & label studio providing free local-first tools alongside optional Pro subscriptions for cloud recipe sync and multi-source USDA/CIQUAL/OFF workflows.',
+        ua: 'Калькулятор харчового складу та студія етикеток із безкоштовними local-first інструментами та опціональною Pro-підпискою для хмарної синхронізації рецептур.',
+        es: 'Estudio de composición y etiquetas con herramientas local-first gratuitas y suscripción Pro opcional para sincronización de recetas y flujos USDA/CIQUAL/OFF.',
+        de: 'Nährwertrechner und Etiketten-Studio mit kostenlosen Local-First-Tools sowie optionalen Pro-Abos für Cloud-Rezeptursync und USDA/CIQUAL/OFF-Workflows.',
       },
     },
   ],

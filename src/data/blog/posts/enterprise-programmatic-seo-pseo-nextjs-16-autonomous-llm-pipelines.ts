@@ -54,12 +54,12 @@ export const enterpriseProgrammaticSeoPseoNextjs16AutonomousLlmPipelinesPost: Bl
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'Programmatic nutrition facts catalog across 10 dietary regimens and thousands of food combinations with clinical API validation.',
-        ua: 'Каталог програмного SEO з нутритивними планами для 10 дієт та тисяч продуктів із клінічною валідацією через API.',
-        es: 'Catálogo de SEO programático con planes nutricionales para 10 dietas y miles de combinaciones con validación clínica por API.',
-        de: 'Programmatischer Naehrwert-Katalog ueber 10 Ernaehrungsplaene und Tausende von Lebensmittelkombinationen mit klinischer API-Validierung.',
+        en: 'Bilingual EN/ES food composition catalog across 11 dietary frameworks and thousands of open-database food items from USDA FoodData Central, ANSES CIQUAL, and Open Food Facts.',
+        ua: 'Двомовний каталог харчового складу EN/ES для 11 дієтичних фреймворків і тисяч продуктів із відкритих баз USDA FoodData Central, ANSES CIQUAL та Open Food Facts.',
+        es: 'Catálogo bilingüe EN/ES de composición alimentaria con 11 marcos dietéticos y miles de alimentos de USDA FoodData Central, ANSES CIQUAL y Open Food Facts.',
+        de: 'Zweisprachiger EN/ES-Nährwertkatalog über 11 Ernährungsmodelle und Tausende Einträge aus USDA FoodData Central, ANSES CIQUAL und Open Food Facts.',
       },
     },
     {

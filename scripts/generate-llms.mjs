@@ -169,7 +169,7 @@ function buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoute
 
 - [Next.js 16 & Hybrid RAG Portfolio Platform](${BASE_URL}/en/projects/yusupovartur-nextjs-portfolio): Enterprise fullstack platform with React 19 Server Components, autonomous Hybrid RAG engine indexing ${projectCount} case studies and ${blogPosts.length} engineering articles across ${totalSitemapRoutes} localized SSG routes (EN/UA/ES/DE), and WCAG 2.2 AA compliance.
 - [Fullstack AI Lab](${BASE_URL}/en/projects/fullstack-ai-lab): Interactive EdTech platform for Fullstack mastery (React 19, Next.js 16, WordPress core internals, TypeScript) powered by native Rust MDX-RS compilation across 1,135+ lessons, in-browser WASM WordPress 7.0 / PHP 8.4 Playground, AI Technical Interview Engine, Google NotebookLM Audio Overview prompt generator, and Supabase personal cloud progress synchronization. Live: https://www.fullstackailab.com
-- [Unitrition](${BASE_URL}/en/projects/unitrition): Personalized nutrition modeling platform supporting 10 dietary regimens, built with Next.js 16 App Router, Headless WordPress, Supabase, and USDA FoodData Central API. Live: https://www.unitrition.info
+- [Unitrition](${BASE_URL}/en/projects/unitrition): Full-stack food composition calculator, meal builder, and EU 1169/2011 / US FDA nutrition label studio built with Next.js 16 App Router, Headless WordPress, Supabase, local-first IndexedDB, and Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) across 11 balanced dietary frameworks. Live: https://www.unitrition.info
 - [My React Portfolio Website](${BASE_URL}/en/projects/webart-react-portfolio): High-performance SPA/PWA built with React 19, TypeScript, Tailwind CSS v4, View Transitions API, and Vitest test suite.
 
 ## Selected Commercial Case Studies (${projectCount} Total Indexed)
@@ -261,13 +261,13 @@ function buildLlmsFullTxt({
   - Dual-runtime architecture supporting SSR/SSG on Vercel (${projectRouteCount} localized project pages, ${blogRouteCount} blog article routes, and ${totalSitemapRoutes} total localized sitemap URLs across EN/UA/ES/DE) and static SPA export on GitHub Pages.
   - Built-in Hybrid RAG AI Assistant indexing all ${projectCount} projects and ${blogPosts.length} engineering articles with interactive generative UI cards, timeline estimator, stack comparison matrix, and zero-leak Base64 contact protection.
 
-### 3.3. Unitrition - Personalized Nutrition & Dietary Platform
+### 3.3. Unitrition - Food Composition Calculator & Nutrition Label Studio
 - **Case Study URL**: ${BASE_URL}/en/projects/unitrition
-- **Deep-Dive Article**: ${BASE_URL}/en/blog/unitrition-headless-healthtech-architecture
+- **Deep-Dive Article**: ${BASE_URL}/en/blog/unitrition-headless-food-composition-architecture
 - **Live URL**: https://www.unitrition.info
-- **Stack**: Next.js 16 App Router, React 19, TypeScript, Headless WordPress, Supabase, USDA FoodData Central API, Tailwind CSS.
+- **Stack**: Next.js 16 App Router, React 19, TypeScript, Headless WordPress, Supabase, local-first IndexedDB, Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), Tailwind CSS.
 - **Highlights**:
-  - Supports 10 specialized diet regimens with real-time Bread Units and macro/micronutrient modeling and bilingual localization.
+  - Supports 11 balanced dietary frameworks, jurisdiction-aware carbohydrate accounting (EU 1169/2011 vs US FDA), Bread Units conversion, SVG/PNG nutrition label drafts, and bilingual EN/ES content.
 
 ### 3.4. My React Portfolio Website (WebArt SPA/PWA)
 - **Case Study URL**: ${BASE_URL}/en/projects/webart-react-portfolio

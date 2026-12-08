@@ -64,7 +64,7 @@ export const deterministicFinancialLedgerDoubleEntryTigerbeetleNextjs16Post: Blo
     {
       projectId: 3,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
         en: 'Multi-currency subscription ledger maintaining zero-drift account balances for clinical consultations, lab kit orders, and automated recurring billing.',
         ua: 'Мультивалютний реєстр підписок із нульовим відхиленням балансів для клінічних консультацій, замовлень тестів та автоматичного рекурентного білінгу.',

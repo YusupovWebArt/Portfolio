@@ -65,7 +65,7 @@ export const headlessMulticurrencyCheckoutWoocommerceStripePost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
         en: 'Decoupled Next.js 16 App Router architecture isolating dynamic calculation and payment routines from backend content management systems.',
         ua: 'Архітектура Next.js 16 App Router, що ізолює динамічні розрахунки та платіжні сценарії від бекенд-системи управління контентом.',

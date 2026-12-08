@@ -54,12 +54,12 @@ export const automatedVisualAccessibilityMetadataMultimodalLlmsEaa2026Post: Blog
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'Decoupled HealthTech nutrition catalog with automatic visual parsing of food labels and accessible nutritional metadata extraction.',
-        ua: 'Відокремлений каталог HealthTech з автоматичним візуальним парсингом етикеток продуктів та вилученням доступних нутритивних метаданих.',
-        es: 'Catálogo de HealthTech desacoplado con análisis visual automático de etiquetas nutricionales y extracción de metadatos accesibles.',
-        de: 'Entkoppelter HealthTech-Ernährungskatalog mit automatischer visueller Analyse von Lebensmitteletiketten und barrierefreier Extraktion von Nährwert-Metadaten.',
+        en: 'Decoupled food composition catalog and EU 1169/2011 / US FDA nutrition label studio with accessible nutrient tables and SVG/PNG exports.',
+        ua: 'Відокремлений каталог харчового складу та студія етикеток EU 1169/2011 і US FDA з доступними таблицями нутрієнтів та експортом у SVG/PNG.',
+        es: 'Catálogo desacoplado de composición alimentaria y estudio de etiquetas UE 1169/2011 y US FDA con tablas accesibles y exportación SVG/PNG.',
+        de: 'Entkoppelter Nährwertkatalog und EU-1169/2011-/US-FDA-Etiketten-Studio mit barrierefreien Nährwerttabellen und SVG/PNG-Export.',
       },
     },
     {

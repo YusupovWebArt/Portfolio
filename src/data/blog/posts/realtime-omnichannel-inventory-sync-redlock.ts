@@ -65,7 +65,7 @@ export const realtimeOmnichannelInventorySyncRedlockPost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
         en: 'Decoupled Next.js 16 App Router architecture isolating high-throughput asynchronous job queues from persistent origin databases.',
         ua: 'Відокремлена архітектура Next.js 16 App Router, що ізолює високонавантажені черги асинхронних завдань від реляційних баз даних джерела.',

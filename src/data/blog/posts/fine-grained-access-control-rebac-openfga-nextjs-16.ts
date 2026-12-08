@@ -53,12 +53,12 @@ export const fineGrainedAccessControlRebacOpenfgaNextjs16Post: BlogPost = {
     {
       projectId: 3,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'HIPAA-grade medical record isolation where dietitians, clinical supervisors, and patients share meal plans and lab metrics via transitive ReBAC graph relationships.',
-        ua: 'Ізоляція медичних записів рівня HIPAA, де дієтологи, куратори та пацієнти мають доступ до планів харчування та аналізів через транзитивні графи зв’язків ReBAC.',
-        es: 'Aislamiento de historiales médicos grado HIPAA donde nutricionistas y pacientes comparten dietas y analíticas mediante relaciones transitivas de grafos ReBAC.',
-        de: 'Medizinische Datensatz-Isolation nach HIPAA-Standard, bei der Ernaehrungsberater, klinische Betreuer und Patienten Ernaehrungsplaene und Laborwerte ueber transitive ReBAC-Graphbeziehungen teilen.',
+        en: 'Local-first IndexedDB meal logs with optional Supabase RLS account isolation so saved recipes, label drafts, and dietary settings remain strictly private per user.',
+        ua: 'Локальні щоденники харчування в IndexedDB з опціональною ізоляцією акаунтів у Supabase RLS для приватності збережених рецептур, етикеток і налаштувань.',
+        es: 'Registros locales en IndexedDB con aislamiento opcional por cuenta en Supabase RLS para mantener en privado recetas, borradores de etiquetas y preferencias.',
+        de: 'Local-First-Protokolle in IndexedDB mit optionaler Konto-Isolation per Supabase RLS, sodass gespeicherte Rezepturen und Etikettenentwürfe privat bleiben.',
       },
     },
     {

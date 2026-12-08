@@ -63,7 +63,7 @@ export const cryptographicPasskeysWebauthnZeroKnowledgeAttestationNextjs16Post: 
     {
       projectId: 3,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
         en: 'Cryptographic patient authentication and clinical record signature verification complying with HIPAA and zero-leakage security boundaries.',
         ua: 'Криптографічна аутентифікація пацієнтів та верифікація медичних підписів відповідно до стандартів HIPAA без витоків даних.',

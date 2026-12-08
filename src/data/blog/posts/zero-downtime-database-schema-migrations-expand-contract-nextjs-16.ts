@@ -63,12 +63,12 @@ export const zeroDowntimeDatabaseSchemaMigrationsExpandContractNextjs16Post: Blo
     {
       projectId: 3,
       slug: 'unitrition',
-      name: 'Unitrition HealthTech Platform',
+      name: 'Unitrition',
       note: {
-        en: 'Zero-downtime clinical database schema migrations supporting patient medical record transitions with 100% backward compatibility and audit logging.',
-        ua: 'Міграція клінічних схем даних без простоїв, що забезпечує оновлення медичних карт пацієнтів зі 100% зворотною сумісністю та аудитом.',
-        es: 'Migraciones de esquemas de bases de datos clínicas sin tiempo de inactividad que respaldan registros médicos de pacientes con total compatibilidad.',
-        de: 'Zero-Downtime-Migrationen klinischer Datenbankschemata zur Aktualisierung von Patientenakten mit 100% Abwärtskompatibilität und Revisionssicherheit.',
+        en: 'Zero-downtime Supabase PostgreSQL and IndexedDB schema migrations preserving user recipes, custom label templates, and dietary preferences without interrupting active sessions.',
+        ua: 'Міграції схем Supabase PostgreSQL та IndexedDB без простоїв зі збереженням рецептур користувачів, шаблонів етикеток та налаштувань без переривання сесій.',
+        es: 'Migraciones de esquema sin tiempo de inactividad en Supabase PostgreSQL e IndexedDB preservando recetas, plantillas de etiquetas y preferencias de usuario.',
+        de: 'Zero-Downtime-Schema-Migrationen in Supabase PostgreSQL und IndexedDB zum nahtlosen Erhalt von Rezepturen, Etikettenvorlagen und Nutzereinstellungen.',
       },
     },
   ],
