@@ -51,3 +51,17 @@ Every automated run MUST enforce the following invariants before committing or p
 5. **Scoped Git Commit & Push:**
    - Stage ONLY the new post file, generated OG image(s), `src/data/blog/index.ts`, `public/llms.txt`, `public/llms-full.txt`, `public/feed.xml`, `src/lib/ai/generated/rag-index.generated.ts`, and `specs/blog-content-plan/plan.json` (never `git add -A`, never stage `docs/marketing/`).
    - Commit and push to `origin master`.
+
+---
+
+## 3. Post-Generation Multi-Layer Verification Gate (Mandatory)
+
+After generating any blog article, the agent MUST verify the generated output across all 7 quality dimensions before committing or pushing:
+
+1. **Validity & Schema Correctness:** Strict TypeScript (`pnpm exec tsc --noEmit`), ESLint (`pnpm lint`), valid `BlogPost` structure, `tldr` (>= 2 bullets per locale), `appliedProjects`, and `plan.json` integrity (`blog-content-plan.test.ts`).
+2. **Content & Translation Correctness:** Ground-truth facts verified against `projectSourceFile`, genuine native translations across `en`/`ua`/`es`/`de`, zero Russian characters (`ы`, `э`, `ъ`, `ё`) in `ua`, strict 1st-person singular solo engineer voice (`I` / `Я` / `Yo` / `Ich`), zero em dashes (`-` only), and zero emojis.
+3. **Layout, Markup & Accessibility (WCAG 2.2 AA):** Proper Markdown rendering (`MarkdownRenderer.tsx`), `## ` top-level headings without skipping `<h2>` or emitting `<h1>` in article bodies, responsive GFM tables (`blog-markdown.test.tsx`), `alt` + `title` on all `<img>` tags, and no numeric article counters on `/[locale]/blog` (`blog-seo-geo-a11y.test.ts`).
+4. **Functionality & Build Integrity:** Full unit/component test suite (`pnpm test`), Vite SPA build (`pnpm build`), and Cloudflare Workers static export (`pnpm build:cf`).
+5. **Security & Privacy:** Zero plaintext contacts or `[at]` placeholders (`node scripts/check-contact-leak.mjs` + `contact-leak.test.ts`), and strict isolation of `docs/marketing/`.
+6. **External Links:** All third-party URLs use valid `[text](https://...)` Markdown syntax, resolve cleanly without malformed brackets, and render with `target="_blank"` and `rel="nofollow noopener noreferrer"` in `MarkdownRenderer.tsx`.
+7. **SEO & GEO Readiness:** Markdown Decision Matrix comparison table within the first 150-200 words in all 4 locales, rendered `1200x630` OG PNG cover (`pnpm generate:blog-og`), updated `/llms.txt` and `/llms-full.txt` (`pnpm generate:llms`), and synced BM25 RAG index (`pnpm generate:rag-index`).

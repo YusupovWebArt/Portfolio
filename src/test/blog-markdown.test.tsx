@@ -41,8 +41,10 @@ describe('MarkdownRenderer Specification (TDD)', () => {
 #### Level 4 Heading
 `
     const { container } = render(<MarkdownRenderer content={content} />)
-    expect(container.querySelector('h1')?.textContent).toBe('Level 1 Heading')
-    expect(container.querySelector('h2')?.textContent).toBe('Level 2 Heading')
+    expect(container.querySelectorAll('h1').length).toBe(0)
+    const h2s = container.querySelectorAll('h2')
+    expect(h2s[0]?.textContent).toBe('Level 1 Heading')
+    expect(h2s[1]?.textContent).toBe('Level 2 Heading')
     expect(container.querySelector('h3')?.textContent).toBe('Level 3 Heading')
     expect(container.querySelector('h4')?.textContent).toBe('Level 4 Heading')
   })
