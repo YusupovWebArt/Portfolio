@@ -148,7 +148,7 @@ export const de: Translation = {
           },
           unitrition: {
             label: 'Unitrition (unitrition.info):',
-            text: 'HealthTech-Plattform für Ernährung und Broteinheiten, aufgebaut auf Headless WordPress, Next.js 16 App Router, Supabase und USDA API.',
+            text: 'Nährwertrechner & EU/FDA-Etiketten-Studio auf Basis von Headless WordPress, Next.js 16 App Router, Supabase und Express-API (USDA/CIQUAL/OFF).',
           },
           portfolioPlatform: {
             label: 'Portfolio-Plattform (yusupovartur.com):',

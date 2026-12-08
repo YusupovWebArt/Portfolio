@@ -148,7 +148,7 @@ export const ua: Translation = {
           },
           unitrition: {
             label: 'Unitrition (unitrition.info):',
-            text: 'HealthTech-платформа харчування та хлібних одиниць на Headless WordPress, Next.js 16 App Router, Supabase та USDA API.',
+            text: 'Калькулятор харчового складу та студія етикеток EU/FDA на Headless WordPress, Next.js 16 App Router, Supabase та Express API (USDA/CIQUAL/OFF).',
           },
           portfolioPlatform: {
             label: 'Платформа-портфоліо (yusupovartur.com):',

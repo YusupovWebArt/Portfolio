@@ -1714,7 +1714,7 @@ export function synthesizeLocalRagAnswer(
         'Мої власні авторські розробки (Personal Flagship Products), де я виступаю архітектором, Product Owner та Lead Fullstack інженером:\n\n' +
           '1. **Next.js 16 & Hybrid RAG Portfolio Platform** (yusupovartur.com) - Enterprise fullstack-платформа на Next.js 16 App Router, React 19 Server Components, TypeScript 6 та кастомному автономному AI Hybrid RAG двигуні, що індексує 71 проєкт на 284+ SSG маршрутах (EN/UA/ES/DE) із WCAG 2.2 AA.\n' +
           '2. **Fullstack AI Lab** (fullstackailab.com) - Інтерактивна освітня інженерна платформа для вивчення Fullstack (React 19, Next.js 16, TypeScript, WordPress core) на базі нативного Rust-компілятора MDX-RS (1 135+ уроків), симуляторів рантайму, WASM-пісочниці, генератора аудіопідкастів для Google NotebookLM та гейміфікації на Supabase.\n' +
-          '3. **Unitrition** (unitrition.info) - Повнофункціональна платформа персоналізованого харчування для 10 дієтичних планів на базі Headless WordPress, Next.js 16, Supabase та інтеграції USDA FoodData Central API.\n' +
+          '3. **Unitrition** (unitrition.info) - Калькулятор харчового складу, конструктор раціонів та студія етикеток EU 1169/2011 / US FDA для 11 дієтичних фреймворків на базі Headless WordPress, Next.js 16, Supabase, IndexedDB та Express API (USDA/CIQUAL/OFF).\n' +
           '4. **My React Portfolio Website** - Високопродуктивний односторінковий застосунок-портфоліо на React 19, TypeScript, Tailwind CSS v4 та 4-мовній i18n екосистемі із 29 Vitest тестами.\n\n' +
           'Нижче доступні картки цих проєктів із прямим переходом до кейсів:'
       )
@@ -1724,7 +1724,7 @@ export function synthesizeLocalRagAnswer(
         'Mis proyectos propios destacados (Personal Flagship Products), donde actúo como arquitecto, Product Owner y Lead Fullstack Engineer:\n\n' +
           '1. **Next.js 16 & Hybrid RAG Portfolio Platform** (yusupovartur.com) - Plataforma fullstack empresarial con Next.js 16 App Router, React 19 Server Components, TypeScript 6 y motor propio Hybrid RAG que indexa 71 proyectos en más de 284 rutas SSG (EN/UA/ES/DE) con WCAG 2.2 AA.\n' +
           '2. **Fullstack AI Lab** (fullstackailab.com) - Plataforma educativa interactiva de ingeniería Fullstack (React 19, Next.js 16, TypeScript, WordPress core) impulsada por compilación Rust MDX-RS (1.135+ lecciones), simuladores de ejecución, sandbox WASM, generador de podcasts para Google NotebookLM y gamificación en Supabase.\n' +
-          '3. **Unitrition** (unitrition.info) - Plataforma completa de nutrición personalizada para 10 dietas, construida con Headless WordPress, Next.js 16 App Router, Supabase y API de USDA.\n' +
+          '3. **Unitrition** (unitrition.info) - Calculadora de composición alimentaria, constructor de comidas y estudio de etiquetas UE 1169/2011 y FDA para 11 marcos dietéticos con Headless WordPress, Next.js 16, Supabase, IndexedDB y API Express (USDA/CIQUAL/OFF).\n' +
           '4. **My React Portfolio Website** - Aplicación SPA de alto rendimiento desarrollada con React 19, TypeScript, Tailwind CSS v4 y sistema i18n cuatrilingüe respaldada por 29 pruebas Vitest.\n\n' +
           'A continuación puedes explorar las tarjetas de estos proyectos:'
       )
@@ -1734,7 +1734,7 @@ export function synthesizeLocalRagAnswer(
         'Meine eigenen Flagship-Produkte (Personal Flagship Products), bei denen ich als Architekt, Product Owner und Lead Fullstack Engineer verantwortlich bin:\n\n' +
           '1. **Next.js 16 & Hybrid RAG Portfolio Platform** (yusupovartur.com) - Enterprise-Fullstack-Plattform mit Next.js 16 App Router, React 19 Server Components, TypeScript 6 und einer eigenen autonomen Hybrid-RAG-Engine, die 71 Fallstudien auf 284+ SSG-Routen (EN/UA/ES/DE) inklusive WCAG 2.2 AA indexiert.\n' +
           '2. **Fullstack AI Lab** (fullstackailab.com) - Interaktive Engineering-Lernplattform für Fullstack-Entwicklung (React 19, Next.js 16, TypeScript, WordPress Core) auf Basis von nativer Rust MDX-RS-Kompilierung (1.135+ Lektionen), Laufzeit-Simulatoren, In-Browser-WASM-Sandbox, Google NotebookLM Audio-Prompt-Generator und Supabase-Gamification.\n' +
-          '3. **Unitrition** (unitrition.info) - Umfassende Plattform zur personalisierten Ernährungsmodellierung für 10 Ernährungspläne, umgesetzt mit Headless WordPress, Next.js 16 App Router, Supabase und USDA API.\n' +
+          '3. **Unitrition** (unitrition.info) - Nährwertrechner, Mahlzeiten-Konfigurator und EU-1169/2011-/US-FDA-Etiketten-Studio für 11 Ernährungsmodelle mit Headless WordPress, Next.js 16 App Router, Supabase, IndexedDB und Express-API (USDA/CIQUAL/OFF).\n' +
           '4. **My React Portfolio Website** - Performante Single-Page-Portfolio-Applikation auf Basis von React 19, TypeScript, Tailwind CSS v4 und 4-sprachiger i18n-Architektur mit 29 Vitest-Specs.\n\n' +
           'Nachfolgend können Sie die Fallstudienkarten direkt erkunden:'
       )
@@ -1743,7 +1743,7 @@ export function synthesizeLocalRagAnswer(
       'My personal flagship products where I act as Architect, Product Owner, and Lead Fullstack Engineer:\n\n' +
         '1. **Next.js 16 & Hybrid RAG Portfolio Platform** (yusupovartur.com) - Enterprise fullstack platform with Next.js 16 App Router, React 19 Server Components, TypeScript 6, and a custom autonomous Hybrid RAG engine indexing 71 case studies across 284+ SSG routes (EN/UA/ES/DE) with WCAG 2.2 AA.\n' +
         '2. **Fullstack AI Lab** (fullstackailab.com) - Interactive engineering educational platform for Fullstack mastery (React 19, Next.js 16, TypeScript, WordPress core internals) powered by native Rust MDX-RS compilation (1,135+ lessons), runtime simulators, in-browser WASM playground, Google NotebookLM audio prompt engine, and Supabase gamification.\n' +
-        '3. **Unitrition** (unitrition.info) - Comprehensive dietary modeling platform supporting 10 nutrition plans, built with Headless WordPress, Next.js 16 App Router, Supabase, and USDA API integration.\n' +
+        '3. **Unitrition** (unitrition.info) - Food composition calculator, meal builder & EU 1169/2011 / US FDA nutrition label studio supporting 11 balanced dietary frameworks, built with Headless WordPress, Next.js 16 App Router, Supabase, local-first IndexedDB, and Express API (USDA/CIQUAL/OFF).\n' +
         '4. **My React Portfolio Website** - High-performance single-page portfolio application built with React 19, TypeScript, Tailwind CSS v4, and 4-language i18n backed by 29 Vitest specs.\n\n' +
         'Explore the case study cards below:'
     )
@@ -1756,7 +1756,7 @@ export function synthesizeLocalRagAnswer(
           '- **Next.js 16 & Full-Stack**:\n' +
           '  - **Next.js 16 & Hybrid RAG Portfolio Platform** - корпоративна fullstack-платформа з автономним Hybrid RAG AI-асистентом на 71 кейс.\n' +
           '  - **Fullstack AI Lab** - інтерактивна інженерна освітня екосистема на 1 135+ MDX-уроків із Rust MDX-RS, симулятором аварій та NotebookLM AI.\n' +
-          '  - **Unitrition** - персоналізована платформа харчування на Next.js 16 App Router, Headless WP, Supabase та USDA API.\n' +
+          '  - **Unitrition** - калькулятор харчового складу та студія етикеток EU/FDA на Next.js 16 App Router, Headless WP, Supabase, IndexedDB та Express API.\n' +
           '- **Custom WordPress & Enterprise**:\n' +
           '  - **IT-Magic** - enterprise-портал для провідного AWS Advanced Consulting Partner із кастомною темою, Schema.org та топовими позиціями в Google.\n' +
           '- **React 19 & Web Apps**:\n' +
@@ -1772,7 +1772,7 @@ export function synthesizeLocalRagAnswer(
           '- **Next.js 16 y Full-Stack**:\n' +
           '  - **Next.js 16 & Hybrid RAG Portfolio Platform** - Plataforma fullstack empresarial con motor propio Hybrid RAG y 284+ rutas SSG.\n' +
           '  - **Fullstack AI Lab** - Ecosistema educativo interactivo con 1.135+ lecciones MDX en Rust MDX-RS, simulador de fallos y NotebookLM AI.\n' +
-          '  - **Unitrition** - Plataforma de nutrición personalizada con Next.js 16 App Router, Headless WP, Supabase y API USDA.\n' +
+          '  - **Unitrition** - Calculadora de composición alimentaria y estudio de etiquetas UE/FDA con Next.js 16 App Router, Headless WP, Supabase, IndexedDB y API Express.\n' +
           '- **WordPress a medida y Enterprise**:\n' +
           '  - **IT-Magic** - Portal corporativo para socio consultor de AWS con tema PHP personalizado y optimización SEO técnica.\n' +
           '- **React 19 y Aplicaciones Web**:\n' +
@@ -1788,7 +1788,7 @@ export function synthesizeLocalRagAnswer(
           '- **Next.js 16 & Full-Stack**:\n' +
           '  - **Next.js 16 & Hybrid RAG Portfolio Platform** - Enterprise-Fullstack-Plattform mit autonomer Hybrid-RAG-Engine, 284+ SSG-Routen und WCAG 2.2 AA.\n' +
           '  - **Fullstack AI Lab** - Interaktive Engineering-Lernplattform mit 1.135+ MDX-Lektionen über Rust MDX-RS, Laufzeit-Simulatoren und NotebookLM AI.\n' +
-          '  - **Unitrition** - Personalisierte Ernährungsplattform mit Next.js 16 App Router, Headless WordPress, Supabase und USDA API.\n' +
+          '  - **Unitrition** - Nährwertrechner & EU/FDA-Etiketten-Studio mit Next.js 16 App Router, Headless WordPress, Supabase, IndexedDB und Express-API.\n' +
           '- **Custom WordPress & Enterprise**:\n' +
           '  - **IT-Magic** - Enterprise-Cloud-Consulting-Plattform für einen AWS Advanced Partner mit maßgeschneidertem PHP-Theme und Top-Rankings.\n' +
           '- **React 19 & Web-Apps**:\n' +
@@ -1803,7 +1803,7 @@ export function synthesizeLocalRagAnswer(
         '- **Next.js 16 & Full-Stack**:\n' +
         '  - **Next.js 16 & Hybrid RAG Portfolio Platform** - Enterprise fullstack platform with an autonomous Hybrid RAG engine, 284+ SSG routes, and WCAG 2.2 AA compliance.\n' +
         '  - **Fullstack AI Lab** - Interactive engineering educational ecosystem with 1,135+ MDX lessons compiled via Rust MDX-RS, outage simulators, and NotebookLM AI.\n' +
-        '  - **Unitrition** - Personalized nutrition platform built with Next.js 16 App Router, Headless WordPress, Supabase, and USDA API.\n' +
+        '  - **Unitrition** - Food composition calculator & EU/FDA nutrition label studio built with Next.js 16 App Router, Headless WordPress, Supabase, IndexedDB, and Express API.\n' +
         '- **Custom WordPress & Enterprise**:\n' +
         '  - **IT-Magic** - Enterprise cloud consulting platform for an AWS Advanced Partner with bespoke PHP theme and top Google rankings.\n' +
         '- **React 19 & Modern Web Apps**:\n' +

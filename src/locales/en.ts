@@ -149,7 +149,7 @@ export const en: Translation = {
           },
           unitrition: {
             label: 'Unitrition (unitrition.info):',
-            text: 'HealthTech nutrition and bread units platform built on Headless WordPress, Next.js 16 App Router, Supabase, and USDA API.',
+            text: 'Food composition calculator & EU/FDA nutrition label studio built on Headless WordPress, Next.js 16 App Router, Supabase, and Express API (USDA/CIQUAL/OFF).',
           },
           portfolioPlatform: {
             label: 'Portfolio Platform (yusupovartur.com):',
