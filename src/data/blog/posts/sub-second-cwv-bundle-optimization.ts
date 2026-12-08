@@ -55,7 +55,7 @@ export const subSecondCwvBundleOptimizationPost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition E-Commerce Platform',
+      name: 'Unitrition',
       note: {
         en: 'Achieved 0.3s First Contentful Paint and 99 PageSpeed on mobile using route prefetching and lean component lazy-loading.',
         ua: 'Досягнуто 0.3с First Contentful Paint та 99 PageSpeed на мобільних пристроях завдяки префетчингу та ледачому завантаженню компонентів.',

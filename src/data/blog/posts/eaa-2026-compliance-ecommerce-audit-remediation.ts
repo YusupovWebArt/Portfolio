@@ -54,7 +54,7 @@ export const eaa2026EcommerceCompliancePost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition E-Commerce Platform',
+      name: 'Unitrition',
       note: {
         en: 'Certified enterprise nutrition e-commerce platform featuring accessible multi-step checkout, contrast validation, and screen reader live announcements.',
         ua: 'Сертифікована e-commerce платформа спортивного харчування з доступним покроковим чекаутом, валідацією контрасту та живими оголошеннями для screen reader.',

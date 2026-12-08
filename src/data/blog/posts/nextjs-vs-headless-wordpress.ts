@@ -43,7 +43,7 @@ export const nextjsVsHeadlessWordPressPost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition E-Commerce Platform',
+      name: 'Unitrition',
       note: {
         en: 'Next.js 16 SSG/SSR e-commerce architecture delivering 0.3s FCP, zero bundle bloat, and sub-second catalog transitions.',
         ua: 'E-commerce архітектура на Next.js 16 SSG/SSR із показником 0.3с FCP та субсекундними переходами каталогу.',

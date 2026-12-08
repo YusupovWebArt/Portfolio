@@ -43,7 +43,7 @@ export const automatedAccessibilityTestingCicdPost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition E-Commerce Platform',
+      name: 'Unitrition',
       note: {
         en: 'Enforces automated accessibility gating in GitHub Actions CI using Axe-Core and Playwright to maintain WCAG 2.2 AA compliance across all catalog views.',
         ua: 'Автоматизований контроль доступності в GitHub Actions CI за допомогою Axe-Core та Playwright для збереження відповідності WCAG 2.2 AA в каталозі.',

@@ -54,7 +54,7 @@ export const wcag22Eaa2026Post: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition E-Commerce Platform',
+      name: 'Unitrition',
       note: {
         en: 'Accessible semantic e-commerce layout with zero keyboard traps, screen-reader optimized product filtering, and strict ARIA roles.',
         ua: 'Доступна семантична e-commerce верстка без пасток фокусу, оптимізована для скрінрідерів із суворими ARIA-ролями.',

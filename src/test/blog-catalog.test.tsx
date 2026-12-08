@@ -69,7 +69,7 @@ describe('BlogCatalogView Specification (TDD)', () => {
 
     // Check that production proof badges are rendered
     expect(screen.getAllByText(/Applied in Production:/i).length).toBeGreaterThan(0)
-    expect(screen.getAllByText('Unitrition E-Commerce Platform').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Unitrition').length).toBeGreaterThan(0)
   })
 
   it('dispatches open-ai-chat-context when clicking Ask AI Assistant in B2B Advisory card', () => {

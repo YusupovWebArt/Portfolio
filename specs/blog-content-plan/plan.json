@@ -78,7 +78,7 @@
       "category": "architecture",
       "technologies": ["Headless WordPress", "WP REST API", "Next.js 16", "React 19"],
       "workingTitle": "Headless WordPress + WP REST API & Next.js 16 RSC: Why We Kept WP as CMS",
-      "angle": "Why we kept WordPress as a structured editorial backend via WP REST API while moving the HealthTech storefront and calculators to Next.js 16 React Server Components."
+      "angle": "Why we kept WordPress as a structured editorial backend via WP REST API while moving the food composition calculators, meal builder, and EU/FDA label studio to Next.js 16 React Server Components."
     },
     {
       "id": 7,
@@ -90,7 +90,7 @@
       "projectSourceFile": "src/components/projects/nextjs/unitrition.tsx",
       "category": "performance",
       "technologies": ["Recharts 3", "Code Splitting & RSC", "Image Optimization", "Lighthouse 95+"],
-      "workingTitle": "Recharts 3 & Dynamic Code Splitting: Visualizing 10 Diet Frameworks at Lighthouse 95+",
+      "workingTitle": "Recharts 3 & Dynamic Code Splitting: Visualizing 11 Dietary Frameworks & Relative Glycemic Load at Lighthouse 95+",
       "angle": "Why we selected Recharts 3 with dynamic RSC code splitting and image optimization over heavier charting suites to keep mobile Lighthouse scores at 95+."
     },
     {
@@ -103,7 +103,7 @@
       "projectSourceFile": "src/components/projects/nextjs/unitrition.tsx",
       "category": "seo-geo",
       "technologies": ["Schema.org JSON-LD", "Next.js Metadata API", "Hreflang (EN/ES)", "Sitemap & robots.ts"],
-      "workingTitle": "Next.js Metadata API, Schema.org JSON-LD & Hreflang (EN/ES) for HealthTech SEO",
+      "workingTitle": "Next.js Metadata API, Schema.org JSON-LD & Hreflang (EN/ES) for Bilingual Food-Composition SEO",
       "angle": "Why we built programmatic EN/ES metadata, Schema.org JSON-LD graphs, and automated sitemap/robots rules using Next.js 16 Metadata API instead of manual SEO plugins."
     },
     {
@@ -116,8 +116,8 @@
       "projectSourceFile": "src/components/projects/nextjs/unitrition.tsx",
       "category": "architecture",
       "technologies": ["Supabase (PostgreSQL)", "Node.js + Express", "Internal REST API", "OWASP Security"],
-      "workingTitle": "Supabase PostgreSQL & Node.js/Express: Normalizing 10 Diet Frameworks in Unitrition",
-      "angle": "Why we paired Node.js + Express with Supabase PostgreSQL and OWASP security hardening to normalize nutrition metrics across 10 clinical diet frameworks."
+      "workingTitle": "Supabase PostgreSQL, Local-First IndexedDB & Node.js/Express: Normalizing 11 Dietary Frameworks in Unitrition",
+      "angle": "Why we paired Node.js + Express with local-first IndexedDB, optional Supabase PostgreSQL, and OWASP security hardening to normalize USDA FoodData Central, ANSES CIQUAL, and Open Food Facts across 11 balanced dietary frameworks."
     },
     {
       "id": 10,
