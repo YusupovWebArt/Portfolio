@@ -892,7 +892,9 @@ export const FAQ: FaqItem[] = [
       'ernährung',
       'ernaehrung',
       'broteinheiten',
-      'klinisch',
+      'ciqual',
+      'open food facts',
+      'eu 1169',
     ],
     answer:
       'In Unitrition, a dedicated Node.js + Express API integrates USDA FoodData Central, ANSES CIQUAL, and Open Food Facts, normalizing heterogeneous nutrient schemas and powering jurisdiction-aware carbohydrate accounting (EU 1169/2011 vs US FDA), Bread Units conversion, and SVG/PNG nutrition label drafts. Meal logs remain local-first in browser IndexedDB with optional Supabase Auth sync. Read full breakdown: /en/blog/unitrition-headless-food-composition-architecture',

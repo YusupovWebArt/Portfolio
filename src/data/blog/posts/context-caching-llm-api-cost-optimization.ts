@@ -54,12 +54,12 @@ export const contextCachingLlmApiCostsPost: BlogPost = {
     {
       projectId: 29000,
       slug: 'unitrition',
-      name: 'Unitrition E-Commerce Platform',
+      name: 'Unitrition',
       note: {
-        en: 'Production dietary advisory LLM caching FDA and clinical nutrition schemas in Gemini context cache to enable sub-500ms meal recommendations.',
-        ua: 'Клінічний дієтологічний LLM-модуль із кешуванням схем FDA в контексті Gemini для надання рекомендацій із затримкою до 500мс.',
-        es: 'Módulo de asesoramiento nutricional con LLM que cachea esquemas de la FDA en Gemini para ofrecer recomendaciones de dietas en menos de 500ms.',
-        de: 'Klinisches Ernährungsberatungs-LLM mit Caching von FDA- und Nährwert-Schemata im Gemini-Kontextcache für Mahlzeitenempfehlungen unter 500ms.',
+        en: 'Food composition & recipe parsing utility caching EU 1169/2011 and US FDA labeling schemas in Gemini context cache for sub-500ms meal parsing.',
+        ua: 'Калькулятор харчового складу та рецептур із кешуванням схем маркування EU 1169/2011 і US FDA у контексті Gemini для парсингу страв до 500мс.',
+        es: 'Utilidad de composición alimentaria y recetas que cachea esquemas de etiquetado UE 1169/2011 y US FDA en Gemini para procesar comidas en menos de 500ms.',
+        de: 'Nährwert- und Rezeptur-Utility mit Caching von EU-1169/2011- und US-FDA-Etikettenschemas im Gemini-Kontextcache für Analysen unter 500ms.',
       },
     },
     {
