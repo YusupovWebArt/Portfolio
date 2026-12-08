@@ -213,10 +213,10 @@ export default function BlogDetailView({
           <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-100 dark:border-white/5">
             <div className="flex items-center gap-3">
               <img
-                src="/Portfolio/icon.svg?v=3"
+                src="/Portfolio/icon.svg?v=4"
                 alt="Artur Yusupov (AY)"
                 title="Artur Yusupov (AY)"
-                className="w-10 h-10 rounded-full shrink-0 shadow-xs"
+                className="w-10 h-10 rounded-xl shrink-0 shadow-xs"
               />
               <div>
                 <div className="font-semibold text-sm text-slate-900 dark:text-white">

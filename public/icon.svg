@@ -1,19 +1,19 @@
 <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="g-ay-bg" x1="12" y1="88" x2="88" y2="12" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7E22CE"/>
-      <stop offset="48%" stop-color="#9333EA"/>
-      <stop offset="100%" stop-color="#84CC16"/>
+    <linearGradient id="g-ay-bg" x1="0" y1="100" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#17153B"/>
+      <stop offset="100%" stop-color="#14291E"/>
+    </linearGradient>
+    <linearGradient id="g-ay-stroke" x1="8" y1="92" x2="92" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#A3E635"/>
     </linearGradient>
   </defs>
-  <circle cx="50" cy="50" r="50" fill="url(#g-ay-bg)"/>
-  <!-- Subtle depth shadow for crisp white legibility at 16x16 -->
-  <g fill="#0F172A" fill-opacity="0.24" transform="translate(0, 2)">
-    <path d="M16 72L29.5 28H39.5L53 72H43.5L40.5 61.5H28.5L25.5 72H16ZM30.5 53H38.5L34.5 38.5L30.5 53Z"/>
-    <path d="M51 28H61.5L68.5 46.5L75.5 28H86L73.5 55.5V72H63.5V55.5L51 28Z"/>
-  </g>
+  <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#g-ay-bg)" stroke="url(#g-ay-stroke)" stroke-width="5"/>
   <!-- Crisp White Letter A -->
-  <path d="M16 72L29.5 28H39.5L53 72H43.5L40.5 61.5H28.5L25.5 72H16ZM30.5 53H38.5L34.5 38.5L30.5 53Z" fill="#FFFFFF"/>
+  <path d="M17 72L30.5 28H40.5L54 72H44L41 61.5H29L26 72H17ZM31 53H39L35 38.5L31 53Z" fill="#FFFFFF"/>
   <!-- Crisp White Letter Y -->
   <path d="M51 28H61.5L68.5 46.5L75.5 28H86L73.5 55.5V72H63.5V55.5L51 28Z" fill="#FFFFFF"/>
 </svg>
