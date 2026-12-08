@@ -3,46 +3,38 @@ import path from 'node:path'
 import { chromium } from '@playwright/test'
 
 const SVG_CONTENT = `<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="100" height="100" rx="22" fill="#0B0F19"/>
-  <rect x="2" y="2" width="96" height="96" rx="20" stroke="#334155" stroke-width="2.5" stroke-opacity="0.6"/>
-  <!-- Clear Letter A -->
-  <path d="M14 78L28 22H40L54 78H42L38.5 63H26.5L23 78H14ZM29 52H36L32.5 36L29 52Z" fill="url(#g-ay-purp)"/>
-  <!-- Clear Letter Y -->
-  <path d="M52 22H64L69.5 39L75 22H87L75.5 50V78H63.5V50L52 22Z" fill="url(#g-ay-lime)"/>
   <defs>
-    <linearGradient id="g-ay-purp" x1="14" y1="22" x2="54" y2="78" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#A855F7"/>
-      <stop offset="1" stop-color="#6366F1"/>
-    </linearGradient>
-    <linearGradient id="g-ay-lime" x1="52" y1="22" x2="87" y2="78" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#BEF264"/>
-      <stop offset="0.6" stop-color="#A3E635"/>
-      <stop offset="1" stop-color="#10B981"/>
+    <linearGradient id="g-ay-bg" x1="12" y1="88" x2="88" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E22CE"/>
+      <stop offset="48%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#84CC16"/>
     </linearGradient>
   </defs>
+  <circle cx="50" cy="50" r="50" fill="url(#g-ay-bg)"/>
+  <!-- Subtle depth shadow for crisp white legibility at 16x16 -->
+  <g fill="#0F172A" fill-opacity="0.24" transform="translate(0, 2)">
+    <path d="M16 72L29.5 28H39.5L53 72H43.5L40.5 61.5H28.5L25.5 72H16ZM30.5 53H38.5L34.5 38.5L30.5 53Z"/>
+    <path d="M51 28H61.5L68.5 46.5L75.5 28H86L73.5 55.5V72H63.5V55.5L51 28Z"/>
+  </g>
+  <!-- Crisp White Letter A -->
+  <path d="M16 72L29.5 28H39.5L53 72H43.5L40.5 61.5H28.5L25.5 72H16ZM30.5 53H38.5L34.5 38.5L30.5 53Z" fill="#FFFFFF"/>
+  <!-- Crisp White Letter Y -->
+  <path d="M51 28H61.5L68.5 46.5L75.5 28H86L73.5 55.5V72H63.5V55.5L51 28Z" fill="#FFFFFF"/>
 </svg>`
 
 const SVG_MASKABLE_CONTENT = `<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="100" height="100" fill="#0B0F19"/>
-  <g transform="translate(10, 10) scale(0.8)">
-    <rect width="100" height="100" rx="22" fill="#0B0F19"/>
-    <rect x="2" y="2" width="96" height="96" rx="20" stroke="#334155" stroke-width="2.5" stroke-opacity="0.6"/>
-    <!-- Clear Letter A -->
-    <path d="M14 78L28 22H40L54 78H42L38.5 63H26.5L23 78H14ZM29 52H36L32.5 36L29 52Z" fill="url(#gm-ay-purp)"/>
-    <!-- Clear Letter Y -->
-    <path d="M52 22H64L69.5 39L75 22H87L75.5 50V78H63.5V50L52 22Z" fill="url(#gm-ay-lime)"/>
-  </g>
   <defs>
-    <linearGradient id="gm-ay-purp" x1="14" y1="22" x2="54" y2="78" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#A855F7"/>
-      <stop offset="1" stop-color="#6366F1"/>
-    </linearGradient>
-    <linearGradient id="gm-ay-lime" x1="52" y1="22" x2="87" y2="78" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#BEF264"/>
-      <stop offset="0.6" stop-color="#A3E635"/>
-      <stop offset="1" stop-color="#10B981"/>
+    <linearGradient id="gm-ay-bg" x1="12" y1="88" x2="88" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E22CE"/>
+      <stop offset="48%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#84CC16"/>
     </linearGradient>
   </defs>
+  <rect width="100" height="100" fill="url(#gm-ay-bg)"/>
+  <g transform="translate(10, 10) scale(0.8)">
+    <path d="M16 72L29.5 28H39.5L53 72H43.5L40.5 61.5H28.5L25.5 72H16ZM30.5 53H38.5L34.5 38.5L30.5 53Z" fill="#FFFFFF"/>
+    <path d="M51 28H61.5L68.5 46.5L75.5 28H86L73.5 55.5V72H63.5V55.5L51 28Z" fill="#FFFFFF"/>
+  </g>
 </svg>`
 
 function createIco(pngBuffers) {
