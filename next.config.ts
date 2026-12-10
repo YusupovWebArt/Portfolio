@@ -131,6 +131,16 @@ const nextConfig: NextConfig = {
               destination: '/en/blog/unitrition-headless-food-composition-architecture',
               permanent: true,
             },
+            {
+              source: '/:locale(en|ua|es|de)/blog/clinical-government-api-headless-integration-unitrition',
+              destination: '/:locale/blog/open-food-data-api-headless-integration-unitrition',
+              permanent: true,
+            },
+            {
+              source: '/blog/clinical-government-api-headless-integration-unitrition',
+              destination: '/en/blog/open-food-data-api-headless-integration-unitrition',
+              permanent: true,
+            },
           ]
         },
         async rewrites() {

@@ -10,10 +10,10 @@ export const unitritionHeadlessFoodCompositionArchitecturePost: BlogPost = {
     de: 'Unitrition Architektur-Deep-Dive: Nährwertrechner und Etiketten-Studio mit Next.js 16, Headless WordPress & Supabase',
   },
   description: {
-    en: 'Technical breakdown of Unitrition (unitrition.info): decoupling Headless WordPress from Next.js 16 App Router, aggregating USDA FoodData Central, ANSES CIQUAL, and Open Food Facts via Express API, EU 1169/2011 vs US FDA label formatting, and local-first IndexedDB privacy.',
-    ua: 'Технічний розбір Unitrition (unitrition.info): розділення Headless WordPress та Next.js 16 App Router, агрегація USDA FoodData Central, ANSES CIQUAL та Open Food Facts через Express API, макети етикеток EU 1169/2011 і US FDA та локальна приватність IndexedDB.',
-    es: 'Desglose técnico de Unitrition (unitrition.info): desacoplamiento de WordPress Headless y Next.js 16 App Router, agregación de USDA FoodData Central, ANSES CIQUAL y Open Food Facts con API Express, etiquetas UE 1169/2011 frente a FDA y privacidad local-first en IndexedDB.',
-    de: 'Technischer Deep-Dive zu Unitrition (unitrition.info): Entkopplung von Headless WordPress und Next.js 16 App Router, Aggregation von USDA FoodData Central, ANSES CIQUAL und Open Food Facts über eine Express-API, EU-1169/2011- & US-FDA-Etiketten sowie Local-First-Datenschutz mit IndexedDB.',
+    en: 'Technical breakdown of Unitrition (unitrition.info) - Food Composition Calculator & Meal Builder and EU Regulation 1169/2011 & US FDA 21 CFR 101.9 Nutrition Label Studio: Open Food Data APIs (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), 11 non-disease dietary frameworks, and local-first IndexedDB privacy.',
+    ua: 'Технічний розбір Unitrition (unitrition.info) - калькулятора харчового складу, конструктора страв і студії етикеток EU 1169/2011 та US FDA 21 CFR 101.9: відкриті харчові API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), 11 збалансованих дієтичних фреймворків і локальний IndexedDB.',
+    es: 'Desglose técnico de Unitrition (unitrition.info) - calculadora de composición alimentaria, constructor de comidas y estudio de etiquetas UE 1169/2011 y US FDA 21 CFR 101.9: APIs abiertas (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), 11 marcos dietéticos equilibrados e IndexedDB local-first.',
+    de: 'Technischer Deep-Dive zu Unitrition (unitrition.info) - Nährwertrechner, Mahlzeiten-Konfigurator und EU 1169/2011 & US FDA 21 CFR 101.9 Etiketten-Studio: offene Lebensmittel-APIs (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), 11 ausgewogene Ernährungsmodelle und Local-First-IndexedDB.',
   },
   date: '2026-10-21',
   readTime: {
@@ -95,7 +95,7 @@ Food makers, recipe developers, and nutrition-conscious users face a practical s
 | **Next.js 16 RSC + Headless WordPress REST API** | Monolithic WordPress Theme with Custom AJAX | Keeps editorial publishing in WordPress while delivering a React 19 App Router frontend with **95+ PageSpeed** and clean client/server boundaries. |
 | **Dedicated Express API Aggregating USDA, CIQUAL & OFF** | Direct Client-Side Requests to External APIs | Protects API credentials, normalizes heterogeneous nutrient schemas into a single typed model, and enforces rate limiting and caching. |
 | **Local-First IndexedDB + Opt-In Supabase Auth** | Mandatory Server Account for Every User | Visitors can log meals and draft labels privately in browser IndexedDB without registration, syncing via Supabase only when opted in. |
-| **Deterministic Regulatory Math + Non-Clinical Recharts** | Opaque Black-Box Scoring | Jurisdiction-aware EU 1169/2011 vs US FDA math, cooking yield scaling, and educational relative glycemic load curves remain fully transparent and testable. |
+| **Deterministic Regulatory Math + Educational Recharts** | Opaque Black-Box Scoring | Jurisdiction-aware EU Regulation 1169/2011 vs US FDA 21 CFR 101.9 math, cooking yield scaling, and educational relative glycemic load curves across 11 non-disease dietary frameworks remain fully transparent and testable. |
 
 ---
 
@@ -144,7 +144,7 @@ Every calculation engine and sanitization pipeline is guarded by automated Vites
 | **Next.js 16 RSC + Headless WordPress REST API** | Монолітна тема WordPress з AJAX | Редакційні гайди керуються у WordPress, а користувачі отримують швидкий фронтенд на React 19 з **95+ PageSpeed**. |
 | **Окремий Express API для USDA, CIQUAL та OFF** | Прямі запити з браузера до зовнішніх API | Захищає ключі API, уніфікує різні схеми нутрієнтів у єдину типізовану модель та забезпечує кешування і rate-limiting. |
 | **Local-First IndexedDB + опціональний Supabase Auth** | Обов’язкова реєстрація для кожного візиту | Щоденники та чернетки етикеток зберігаються приватно в IndexedDB браузера, а хмарна синхронізація вмикається лише за бажанням. |
-| **Детермінована математика + освітній Recharts** | Непрозорий скоринг | Прозорий облік EU 1169/2011 проти US FDA, коефіцієнти кулінарного виходу та неклінічна візуалізація відносного глікемічного навантаження. |
+| **Детермінована математика + освітній Recharts** | Непрозорий скоринг | Прозорий облік EU 1169/2011 проти US FDA 21 CFR 101.9, коефіцієнти кулінарного виходу та освітня візуалізація відносного глікемічного навантаження для 11 збалансованих дієтичних фреймворків. |
 
 ---
 
@@ -238,7 +238,7 @@ Lebensmittelhersteller, Rezeptentwickler und ernährungsbewusste Nutzer stehen v
 | **Next.js 16 RSC + Headless WordPress REST API** | Monolithisches WordPress-Theme | Redaktionelle Pflege bleibt in WordPress, während das React-19-Frontend **95+ PageSpeed** erreicht. |
 | **Eigene Express-API für USDA, CIQUAL & OFF** | Direkte Browser-Abfragen | Schützt API-Schlüssel, vereinheitlicht unterschiedliche Nährwertschemas und ermöglicht Caching sowie Rate-Limiting. |
 | **Local-First IndexedDB + optionale Supabase Auth** | Registrierungszwang | Mahlzeiten und Etikettenentwürfe bleiben privat im Browser (IndexedDB); Cloud-Sync über Supabase ist rein optional. |
-| **Deterministische Norm-Logik + edukative Recharts** | Intransparentes Scoring | Klare Trennung zwischen EU 1169/2011 und US FDA, Ausbeutefaktoren beim Kochen und nicht-klinische Kurven zur relativen glykämischen Last. |
+| **Deterministische Norm-Logik + edukative Recharts** | Intransparentes Scoring | Klare Trennung zwischen EU-Verordnung 1169/2011 und US FDA 21 CFR 101.9, Ausbeutefaktoren beim Kochen und edukative Kurven zur relativen glykämischen Last über 11 ausgewogene Ernährungsmodelle. |
 
 ---
 

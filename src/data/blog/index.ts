@@ -15,7 +15,7 @@ import { legacyMigrationCloudInfrastructurePost } from './posts/legacy-migration
 import { headlessWordPressNextJs16CachingArchitecturePost } from './posts/headless-wordpress-nextjs-16-caching-architecture'
 import { woocommerceHposRedisCaching10kSkusPost } from './posts/woocommerce-hpos-redis-caching-10k-skus'
 import { wasmWordPressPhpInBrowserZeroServerPost } from './posts/wasm-wordpress-php-in-browser-zero-server'
-import { clinicalGovernmentApiHeadlessIntegrationUnitritionPost } from './posts/clinical-government-api-headless-integration-unitrition'
+import { openFoodDataApiHeadlessIntegrationUnitritionPost } from './posts/open-food-data-api-headless-integration-unitrition'
 import { enterpriseCloudWebSecurityWafAntiScrapingPost } from './posts/enterprise-cloud-web-security-waf-anti-scraping'
 import { headlessMulticurrencyCheckoutWoocommerceStripePost } from './posts/headless-multicurrency-checkout-woocommerce-stripe'
 import { inBrowserSemanticSearchWebassemblyEmbeddingsEcommercePost } from './posts/in-browser-semantic-search-webassembly-embeddings-ecommerce'
@@ -70,7 +70,7 @@ export const allBlogPosts: BlogPost[] = [
   headlessWordPressNextJs16CachingArchitecturePost,
   woocommerceHposRedisCaching10kSkusPost,
   wasmWordPressPhpInBrowserZeroServerPost,
-  clinicalGovernmentApiHeadlessIntegrationUnitritionPost,
+  openFoodDataApiHeadlessIntegrationUnitritionPost,
   enterpriseCloudWebSecurityWafAntiScrapingPost,
   headlessMulticurrencyCheckoutWoocommerceStripePost,
   inBrowserSemanticSearchWebassemblyEmbeddingsEcommercePost,
