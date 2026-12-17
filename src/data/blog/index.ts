@@ -1,5 +1,6 @@
 import type { BlogPost, BlogLocale } from './types'
 import { migratingNextjs15To16LtsTypescript67Post } from './posts/migrating-nextjs-15-to-16-lts-typescript-6-7-guide'
+import { fullstackAiLabInMemoryContentCacheTreeGeneratorsPost } from './posts/fullstack-ai-lab-in-memory-content-cache-tree-generators'
 import { fullstackAiLabZustandBaseUiSimulatorsPost } from './posts/fullstack-ai-lab-zustand-v5-base-ui-interactive-simulators'
 import { fullstackAiLabSupabaseAuthPostgrestXpPost } from './posts/fullstack-ai-lab-supabase-auth-postgrest-xp-telemetry'
 import { fullstackAiLabAiInterviewEngineNotebooklmPost } from './posts/fullstack-ai-lab-ai-interview-engine-notebooklm-api'
@@ -55,6 +56,7 @@ import { inBrowserLlmWebGpuPost } from './posts/in-browser-llm-webgpu-zero-serve
 export * from './types'
 
 export const allBlogPosts: BlogPost[] = [
+  fullstackAiLabInMemoryContentCacheTreeGeneratorsPost,
   fullstackAiLabZustandBaseUiSimulatorsPost,
   fullstackAiLabSupabaseAuthPostgrestXpPost,
   fullstackAiLabAiInterviewEngineNotebooklmPost,
