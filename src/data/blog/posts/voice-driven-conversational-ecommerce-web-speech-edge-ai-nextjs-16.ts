@@ -552,7 +552,7 @@ Implementing this native voice commerce architecture delivers measurable improve
 - **Mobile Cart Additions:** +32.4% faster time-to-cart compared to traditional multi-tiered facet navigation.
 - **Microphone Init Overhead:** Slashed from 650ms (WASM engine) to <30ms using native browser bindings.
 - **Client JS Footprint:** 0 KB third-party bundle weight added to the critical rendering path.
-- **Accessibility:** 100% compliance with EAA 2026 and WCAG 2.2 AA standards for hands-free commerce journeys.`,
+- **Accessibility:** 100% compliance with EAA (Ley 11/2023 / EN 301 549) and WCAG 2.2 AA standards for hands-free commerce journeys.`,
     ua: `## Короткий зміст (BLUF)
 
 Традиційний пошук у мобільних інтернет-магазинах страждає від повільного введення тексту, захаращених випадних списків фільтрів та незручних сенсорних зон. Конверсія мобільних пристроїв стабільно відстає від десктопної (зазвичай 1.8% проти 3.9%), що зумовлено високим когнітивним навантаженням під час вибору товару та взаємодії з кошиком.
@@ -1640,6 +1640,6 @@ Die Implementierung dieser nativen Voice-Commerce-Architektur liefert messbare V
 - **Mobile Warenkorb-Hinzufügungen:** +32,4 % schnellere Time-to-Cart im Vergleich zur traditionellen mehrstufigen Facettennavigation.
 - **Mikrofon-Initialisierungs-Overhead:** Reduziert von 650 ms (WASM-Engine) auf < 30 ms durch native Browser-Bindings.
 - **Client-JS-Footprint:** 0 KB zusätzliches Drittanbieter-Bundle-Gewicht im kritischen Rendering-Pfad.
-- **Barrierefreiheit:** 100 % Konformität mit den Standards EAA 2026 und WCAG 2.2 AA für freihändige Einkaufsprozesse.`,
+- **Barrierefreiheit:** 100 % Konformität mit den Standards EAA (Ley 11/2023 / EN 301 549) und WCAG 2.2 AA für freihändige Einkaufsprozesse.`,
   },
 }

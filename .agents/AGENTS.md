@@ -8,7 +8,7 @@ These rules apply to any AI coding assistant (such as Antigravity, Claude, or ot
 
 Before designing, refactoring, writing code, or proposing modifications, the agent **MUST** read and align its execution plan with the foundational project specifications:
 
-0. **[Constitution (.specify/memory/constitution.md)](file:///d:/PORTFOLIO/Portfolio/.specify/memory/constitution.md):** Permanent immutable project contract (Strict zero-`any`, DevSecOps, CWV budgets, i18n parity, WCAG 2.2 AA / EAA 2026, SDLC phase gating).
+0. **[Constitution (.specify/memory/constitution.md)](file:///d:/PORTFOLIO/Portfolio/.specify/memory/constitution.md):** Permanent immutable project contract (Strict zero-`any`, DevSecOps, CWV budgets, i18n parity, WCAG 2.2 AA / EAA Ley 11/2023 & EN 301 549, SDLC phase gating).
 1. **[DESIGN_SYSTEM.md](file:///d:/PORTFOLIO/Portfolio/DESIGN_SYSTEM.md):** Defines layout constraints, color palettes, spacing, typography scale, dark-mode styling, and custom stepper pagination logic.
 2. **[SECURITY.md](file:///d:/PORTFOLIO/Portfolio/SECURITY.md):** Defines security headers, client-side Base64 decryption, noscript fallbacks, and the zero-commit secrets policy.
 3. **[ARCHITECTURE.md](file:///d:/PORTFOLIO/Portfolio/ARCHITECTURE.md):** Details directory structure, imports, dynamic stepper calculations, chatbot FAQ matching triggers, and GitHub Actions CI/CD workflows.
@@ -21,7 +21,7 @@ Before designing, refactoring, writing code, or proposing modifications, the age
 - **Active Rules:** Consult [`.agents/rules/project-context.md`](file:///d:/PORTFOLIO/Portfolio/.agents/rules/project-context.md) and [`.agents/rules/code-style.md`](file:///d:/PORTFOLIO/Portfolio/.agents/rules/code-style.md) for architectural boundaries and verification suites.
 - **On-Demand Skills:** Consult [`.agents/skills/`](file:///d:/PORTFOLIO/Portfolio/.agents/skills/) for domain-specific procedures:
   - `tdd-react`: TDD Red-Green-Refactor discipline and semantic role-based queries.
-  - `a11y-wcag22`: European Accessibility Act 2026 and WCAG 2.2 AA standards.
+  - `a11y-wcag22`: European Accessibility Act (Ley 11/2023, EN 301 549) and WCAG 2.2 AA standards.
   - `perf-cwv`: Core Web Vitals performance budgets and image pipelines.
   - `i18n-locales`: 3-language synchronization (`en`, `ua`, `es`) and key parity checks.
   - `seo-pseo`: JSON-LD structured data and programmatic metadata.

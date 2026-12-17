@@ -36,7 +36,7 @@ All AI coding agents (Antigravity, Claude Code, Cursor) and human contributors M
 - **No Emojis in Data:** Never use emojis in technical project titles, feature names, or stack tags.
 - **Visual Design:** Strictly adhere to tokens and components documented in `DESIGN_SYSTEM.md`.
 
-### Principle 6: Accessibility (European Accessibility Act 2026 / WCAG 2.2 AA)
+### Principle 6: Accessibility (European Accessibility Act / Spanish Ley 11/2023 / EN 301 549 / WCAG 2.2 AA)
 - Semantic HTML landmarks (`header`, `main`, `nav`, `section`, `footer`) are required on all views.
 - Full keyboard operability: interactive elements must support `Tab`, `Enter`, `Space`, and `Escape` for modals.
 - Minimum contrast ratio of 4.5:1 for normal text and 3:1 for large text across both light and dark themes.

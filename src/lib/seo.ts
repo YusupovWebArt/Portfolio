@@ -591,7 +591,7 @@ export function buildPersonAndWebsiteJsonLd(locale = 'en') {
               'Retrieval-Augmented Generation (RAG)',
               'Optimización Core Web Vitals',
               'Accesibilidad Web WCAG 2.2 AA',
-              'European Accessibility Act (EAA 2026)',
+              'European Accessibility Act (EAA / Ley 11/2023, EN 301 549)',
             ]
           : isUa
             ? [
@@ -605,7 +605,7 @@ export function buildPersonAndWebsiteJsonLd(locale = 'en') {
                 'Retrieval-Augmented Generation (RAG)',
                 'Оптимізація Core Web Vitals',
                 'Доступність WCAG 2.2 AA',
-                'European Accessibility Act (EAA 2026)',
+                'European Accessibility Act (EAA / Ley 11/2023, EN 301 549)',
               ]
             : isDe
               ? [
@@ -619,7 +619,7 @@ export function buildPersonAndWebsiteJsonLd(locale = 'en') {
                   'Retrieval-Augmented Generation (RAG)',
                   'Core Web Vitals Optimierung',
                   'Barrierefreiheit WCAG 2.2 AA',
-                  'European Accessibility Act (EAA 2026)',
+                  'European Accessibility Act (EAA / Ley 11/2023, EN 301 549)',
                 ]
               : [
                   'WordPress Development',
@@ -632,7 +632,7 @@ export function buildPersonAndWebsiteJsonLd(locale = 'en') {
                   'Retrieval-Augmented Generation (RAG)',
                   'Core Web Vitals Optimization',
                   'WCAG 2.2 AA Accessibility',
-                  'European Accessibility Act (EAA 2026)',
+                  'European Accessibility Act (EAA / Ley 11/2023, EN 301 549)',
                 ],
       },
       {

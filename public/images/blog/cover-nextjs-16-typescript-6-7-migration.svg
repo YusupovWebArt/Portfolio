@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="50%" stop-color="#0b1528"/>
+      <stop offset="100%" stop-color="#050a16"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g opacity="0.06" stroke="#38bdf8" stroke-width="1">
+    <path d="M0,70 H1200 M0,140 H1200 M0,210 H1200 M0,280 H1200 M0,350 H1200 M0,420 H1200 M0,490 H1200 M0,560 H1200"/>
+    <path d="M100,0 V630 M200,0 V630 M300,0 V630 M400,0 V630 M500,0 V630 M600,0 V630 M700,0 V630 M800,0 V630 M900,0 V630 M1000,0 V630 M1100,0 V630"/>
+  </g>
+
+  <circle cx="230" cy="175" r="170" fill="#38bdf8" opacity="0.08" filter="url(#glow)"/>
+  <circle cx="980" cy="455" r="185" fill="#6366f1" opacity="0.09" filter="url(#glow)"/>
+
+  <!-- Left Content Column -->
+  <g transform="translate(76, 98)">
+    <rect width="380" height="34" rx="17" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="18" y="22" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.4">NEXT.JS 16 LTS &amp; TYPESCRIPT 6/7</text>
+
+    <text x="0" y="88" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.6">Next.js 15 to 16 LTS</text>
+    <text x="0" y="142" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="44" font-weight="800" fill="url(#accentGrad)" letter-spacing="-0.6">&amp; TypeScript 6 / 7</text>
+
+    <text x="0" y="194" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">Async Request APIs, Turbopack, proxy.ts Security</text>
+    <text x="0" y="220" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">&amp; Go-Native tsgo Readiness in Production</text>
+
+    <!-- Metric Cards -->
+    <g transform="translate(0, 266)">
+      <rect width="166" height="72" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="16" y="27" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748b" letter-spacing="0.5">NEXT.JS TARGET</text>
+      <text x="16" y="54" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="22" font-weight="700" fill="#38bdf8">16.4 LTS</text>
+
+      <rect x="182" width="166" height="72" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="198" y="27" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748b" letter-spacing="0.5">COMPILER PATH</text>
+      <text x="198" y="54" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="22" font-weight="700" fill="#818cf8">TS 6 -&gt; 7</text>
+
+      <rect x="364" width="166" height="72" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="380" y="27" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748b" letter-spacing="0.5">TYPE SAFETY</text>
+      <text x="380" y="54" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="22" font-weight="700" fill="#34d399">Zero Any</text>
+    </g>
+
+    <!-- Bottom Flow Pill -->
+    <g transform="translate(0, 372)">
+      <rect width="530" height="48" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="26" cy="24" r="5" fill="#38bdf8"/>
+      <text x="44" y="29" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12.5" fill="#cbd5e1">Await params -&gt; proxy.ts -&gt; Turbopack -&gt; tsgo Check</text>
+    </g>
+  </g>
+
+  <!-- Right Code Card -->
+  <g transform="translate(668, 92)">
+    <rect width="456" height="446" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+    <rect width="456" height="42" rx="16" fill="#1e293b" opacity="0.55"/>
+    <circle cx="25" cy="21" r="5" fill="#ef4444"/>
+    <circle cx="43" cy="21" r="5" fill="#f59e0b"/>
+    <circle cx="61" cy="21" r="5" fill="#10b981"/>
+    <text x="84" y="26" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" fill="#94a3b8">next.config.ts &amp; proxy.ts</text>
+
+    <g transform="translate(24, 68)" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">
+      <text y="16" fill="#64748b">// 1. Async App Router params in Next 16</text>
+      <text y="40" fill="#38bdf8">export async function</text>
+      <text x="158" y="40" fill="#f1f5f9">Page(props) {</text>
+      <text y="64" fill="#cbd5e1">  const { locale, slug } = </text>
+      <text x="198" y="64" fill="#34d399">await</text>
+      <text x="242" y="64" fill="#f1f5f9">props.params</text>
+      <text y="88" fill="#cbd5e1">  return &lt;ArticleView locale={locale} /&gt;</text>
+      <text y="110" fill="#f1f5f9">}</text>
+
+      <text y="150" fill="#64748b">// 2. Network boundary replaces middleware</text>
+      <text y="174" fill="#38bdf8">export function</text>
+      <text x="118" y="174" fill="#f1f5f9">proxy(req: NextRequest) {</text>
+      <text y="198" fill="#cbd5e1">  return enforceSecurityHeaders(req)</text>
+      <text y="220" fill="#f1f5f9">}</text>
+
+      <text y="260" fill="#64748b">// 3. Strict TS 6.0 -&gt; TS 7.0 (tsgo)</text>
+      <text y="284" fill="#818cf8">"moduleResolution"</text>
+      <text x="136" y="284" fill="#f1f5f9">: </text>
+      <text x="150" y="284" fill="#34d399">"bundler"</text>
+      <text x="220" y="284" fill="#f1f5f9">,</text>
+      <text y="308" fill="#818cf8">"strict"</text>
+      <text x="68" y="308" fill="#f1f5f9">:</text>
+      <text x="82" y="308" fill="#fbbf24">true</text>
+      <text x="114" y="308" fill="#f1f5f9">,</text>
+      <text x="132" y="308" fill="#818cf8">"noEmit"</text>
+      <text x="200" y="308" fill="#f1f5f9">:</text>
+      <text x="214" y="308" fill="#fbbf24">true</text>
+
+      <rect y="330" width="408" height="32" rx="6" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.4"/>
+      <text x="14" y="350" fill="#34d399">PASS: tsc --noEmit (0 errors) | 536 routes</text>
+    </g>
+  </g>
+</svg>

@@ -15,7 +15,7 @@ export const customWebSevilleService: ServiceItem = {
         { value: '100%', label: 'Desarrollo a medida sin plantillas lentas' },
         { value: '<1s', label: 'Carga instantánea en teléfonos móviles' },
         { value: 'Local SEO', label: 'Optimización para Google Maps y Sevilla' },
-        { value: 'EAA 2026', label: 'Cumplimiento de accesibilidad europea' },
+        { value: 'EAA / Ley 11/2023', label: 'Cumplimiento de accesibilidad europea (EN 301 549)' },
       ],
       problemsSolved: [
         {
@@ -27,8 +27,8 @@ export const customWebSevilleService: ServiceItem = {
           desc: 'Una web no es un folleto digital, es un comercial activo las 24 horas. Estructuro cada sección con llamadas a la acción claras, botones de contacto directo a WhatsApp y formularios sin fricción.',
         },
         {
-          title: 'Falta de adaptación a la nueva Ley Europea de Accesibilidad (EAA 2026)',
-          desc: 'A partir de 2025/2026 la normativa europea exige que los servicios digitales sean accesibles para todas las personas. Desarrollo con estándares WCAG 2.2 AA para proteger a tu negocio de sanciones administrativas.',
+          title: 'Falta de adaptación a la Ley Europea de Accesibilidad (EAA / Ley 11/2023)',
+          desc: 'En vigor desde junio de 2025, la normativa europea (EN 301 549) exige que los servicios digitales sean accesibles para todas las personas. Desarrollo con estándares WCAG 2.2 AA para proteger a tu negocio de sanciones administrativas.',
         },
       ],
       deliverables: [
@@ -65,17 +65,17 @@ export const customWebSevilleService: ServiceItem = {
         {
           step: 'Etapa 2',
           title: 'Diseño de la Interfaz y Contenidos',
-          desc: 'Creamos la maqueta visual y organizamos los textos para transmitir máxima confianza profesional.',
+          desc: 'Diseño la maqueta visual y organizo los textos para transmitir máxima confianza profesional.',
         },
         {
           step: 'Etapa 3',
           title: 'Programación y Pruebas de Velocidad',
-          desc: 'Construimos la web con código optimizado y verificamos que cargue en menos de un segundo en cualquier móvil.',
+          desc: 'Construyo la web con código optimizado y verifico que cargue en menos de un segundo en cualquier móvil.',
         },
         {
           step: 'Etapa 4',
           title: 'Puesta en Marcha y Formación Sencilla',
-          desc: 'Publicamos la web en tu dominio propio, configuramos tus correos corporativos y te enseñamos a gestionarla fácilmente.',
+          desc: 'Publico la web en tu dominio propio, configuro tus correos corporativos y te enseño a gestionarla fácilmente.',
         },
       ],
       faqs: [
@@ -110,7 +110,7 @@ export const customWebSevilleService: ServiceItem = {
         { value: '100%', label: 'Bespoke code without slow template bloat' },
         { value: '<1s', label: 'Instant mobile page loading' },
         { value: 'Local SEO', label: 'Google Maps and local search optimization' },
-        { value: 'EAA 2026', label: 'European accessibility compliance' },
+        { value: 'EAA / EN 301 549', label: 'European accessibility compliance (Ley 11/2023)' },
       ],
       problemsSolved: [
         {
@@ -122,8 +122,8 @@ export const customWebSevilleService: ServiceItem = {
           desc: 'A website is not a digital brochure; it is an active sales representative operating 24/7. I structure each section with high-contrast calls to action, friction-free forms, and 1-click WhatsApp connections.',
         },
         {
-          title: 'Risk of non-compliance with the European Accessibility Act (EAA 2026)',
-          desc: 'European legislation requires commercial digital services to be accessible to all users. I build adhering to WCAG 2.2 AA standards to safeguard your business from compliance penalties.',
+          title: 'Risk of non-compliance with the European Accessibility Act (EAA / Ley 11/2023)',
+          desc: 'European legislation (enforced since June 2025 under EN 301 549) requires commercial digital services to be accessible to all users. I build adhering to WCAG 2.2 AA standards to safeguard your business from compliance penalties.',
         },
       ],
       deliverables: [
@@ -160,17 +160,17 @@ export const customWebSevilleService: ServiceItem = {
         {
           step: 'Stage 2',
           title: 'UI Design & Content Structuring',
-          desc: 'We craft high-fidelity mockups and organize text content to build immediate trust and credibility.',
+          desc: 'I craft high-fidelity mockups and organize text content to build immediate trust and credibility.',
         },
         {
           step: 'Stage 3',
           title: 'Engineering & Velocity Optimization',
-          desc: 'We develop the website with modern code, verifying sub-second loading speeds across mobile connections.',
+          desc: 'I develop the website with modern code, verifying sub-second loading speeds across mobile connections.',
         },
         {
           step: 'Stage 4',
           title: 'Launch & Intuitive Client Training',
-          desc: 'We deploy to your domain, configure corporate emails, and provide hands-on guidance on updating content.',
+          desc: 'I deploy to your domain, configure corporate emails, and provide hands-on guidance on updating content.',
         },
       ],
       faqs: [
@@ -205,7 +205,7 @@ export const customWebSevilleService: ServiceItem = {
         { value: '100%', label: 'Індивідуальний код без важких шаблонів' },
         { value: '<1с', label: 'Миттєве завантаження на телефонах' },
         { value: 'Local SEO', label: 'Оптимізація для Google Maps та Севільї' },
-        { value: 'EAA 2026', label: 'Відповідність нормам доступності ЄС' },
+        { value: 'EAA / EN 301 549', label: 'Відповідність нормам доступності ЄС (Ley 11/2023)' },
       ],
       problemsSolved: [
         {
@@ -217,8 +217,8 @@ export const customWebSevilleService: ServiceItem = {
           desc: 'Сайт повинен працювати як ефективний інструмент продажів 24/7. Кожен блок проєкту спрямовує відвідувача до швидкого контакту у WhatsApp або дзвінка.',
         },
         {
-          title: 'Ризик штрафів за порушення Європейського акту доступності (EAA 2026)',
-          desc: 'Нове європейське законодавство зобов\'язує комерційні сайти бути доступними для всіх категорій користувачів. Я будую сайти за стандартом WCAG 2.2 AA.',
+          title: 'Ризик штрафів за порушення Європейського акту доступності (EAA / Ley 11/2023)',
+          desc: 'Європейське законодавство (чинне з червня 2025 року за стандартом EN 301 549) зобов\'язує комерційні сайти бути доступними для всіх категорій користувачів. Я будую сайти за стандартом WCAG 2.2 AA.',
         },
       ],
       deliverables: [
@@ -255,17 +255,17 @@ export const customWebSevilleService: ServiceItem = {
         {
           step: 'Етап 2',
           title: 'Проєктування інтерфейсу та тексти',
-          desc: 'Створюємо зручні макети сторінок та формуємо тексти, що викликають максимальну довіру.',
+          desc: 'Створюю зручні макети сторінок та формую тексти, що викликають максимальну довіру.',
         },
         {
           step: 'Етап 3',
           title: 'Програмування та тестування швидкості',
-          desc: 'Пишемо оптимізований код та перевіряємо миттєве відкриття сторінок на смартфонах.',
+          desc: 'Пишу оптимізований код та перевіряю миттєве відкриття сторінок на смартфонах.',
         },
         {
           step: 'Етап 4',
           title: 'Запуск та просте навчання керуванню',
-          desc: 'Розгортаємо сайт на вашому домені, налаштовуємо корпоративну пошту та показуємо, як легко оновлювати контент.',
+          desc: 'Розгортаю сайт на вашому домені, налаштовую корпоративну пошту та показую, як легко оновлювати контент.',
         },
       ],
       faqs: [
@@ -300,7 +300,7 @@ export const customWebSevilleService: ServiceItem = {
         { value: '100%', label: 'Individueller Code ohne Template-Ballast' },
         { value: '<1s', label: 'Sofortiges Laden auf Smartphones' },
         { value: 'Local SEO', label: 'Optimiert für Google Maps & regionale Suche' },
-        { value: 'EAA 2026', label: 'Europäische Barrierefreiheits-Konformität' },
+        { value: 'EAA / EN 301 549', label: 'Europäische Barrierefreiheits-Konformität (Ley 11/2023)' },
       ],
       problemsSolved: [
         {
@@ -312,8 +312,8 @@ export const customWebSevilleService: ServiceItem = {
           desc: 'Eine Website ist keine digitale Visitenkarte, sondern Ihr Vertriebsmitarbeiter rund um die Uhr. Ich strukturiere jede Seite mit klaren Handlungsaufforderungen, schlanken Formularen und 1-Klick-WhatsApp-Kontakt.',
         },
         {
-          title: 'Risiko von Bußgeldern beim European Accessibility Act (EAA 2026)',
-          desc: 'Das europäische Barrierefreiheitsrecht verlangt zugängliche kommerzielle Webangebote für alle Nutzer. Ich entwickle nach WCAG 2.2 AA Standards und schütze Ihr Unternehmen vor rechtlichen Risiken.',
+          title: 'Risiko von Bußgeldern beim European Accessibility Act (EAA / EN 301 549)',
+          desc: 'Das seit Juni 2025 geltende europäische Barrierefreiheitsrecht (EN 301 549 / Ley 11/2023) verlangt zugängliche kommerzielle Webangebote für alle Nutzer. Ich entwickle nach WCAG 2.2 AA Standards und schütze Ihr Unternehmen vor rechtlichen Risiken.',
         },
       ],
       deliverables: [
@@ -350,17 +350,17 @@ export const customWebSevilleService: ServiceItem = {
         {
           step: 'Phase 2',
           title: 'UI-Design & Content-Strukturierung',
-          desc: 'Wir erstellen hochwertige Entwürfe und strukturieren Ihre Inhalte für maximale Glaubwürdigkeit.',
+          desc: 'Ich erstelle hochwertige Entwürfe und strukturiere Ihre Inhalte für maximale Glaubwürdigkeit.',
         },
         {
           step: 'Phase 3',
           title: 'Entwicklung & Speed-Optimierung',
-          desc: 'Wir programmieren Ihre Website mit modernem Code und prüfen Sub-Sekunden-Ladezeiten im Mobilfunk.',
+          desc: 'Ich programmiere Ihre Website mit modernem Code und prüfe Sub-Sekunden-Ladezeiten im Mobilfunk.',
         },
         {
           step: 'Phase 4',
           title: 'Go-Live & verständliche Einweisung',
-          desc: 'Wir veröffentlichen die Seite unter Ihrer Domain, richten E-Mails ein und zeigen Ihnen die einfache Inhaltsbearbeitung.',
+          desc: 'Ich veröffentliche die Seite unter Ihrer Domain, richte E-Mails ein und zeige Ihnen die einfache Inhaltsbearbeitung.',
         },
       ],
       faqs: [

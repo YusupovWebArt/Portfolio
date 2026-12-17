@@ -19,7 +19,7 @@
 - **NFR-2 (Security & Privacy)**: Zero secrets in git; Base64 obfuscation for sensitive contacts; opt-in consent for tracking.
 - **NFR-3 (Performance)**: Adheres to Core Web Vitals budget (LCP <= 1.2s, CLS = 0.00, bundle budgets).
 - **NFR-4 (i18n)**: 100% key parity across `en`, `ua`, and `es`.
-- **NFR-5 (Accessibility)**: Full keyboard operability and WCAG 2.2 AA / EAA 2026 conformance with zero axe errors.
+- **NFR-5 (Accessibility)**: Full keyboard operability and WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) conformance with zero axe errors.
 - **NFR-6 (Style Rules)**: Zero em dashes (use standard hyphens `-` only), zero emojis in project/technical data.
 
 ## 4. Architectural Boundaries and Decisions

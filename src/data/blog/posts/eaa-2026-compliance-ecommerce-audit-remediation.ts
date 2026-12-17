@@ -3,16 +3,16 @@ import type { BlogPost } from '../types'
 export const eaa2026EcommerceCompliancePost: BlogPost = {
   slug: 'eaa-2026-compliance-ecommerce-audit-remediation',
   title: {
-    en: 'European Accessibility Act (EAA 2026) for E-Commerce: Compliance Architecture, Penalties & Remediation Blueprint',
-    ua: 'Європейський акт про доступність (EAA 2026) для E-Commerce: архітектура відповідності, штрафи та план ремедіації',
-    es: 'Ley Europea de Accesibilidad (EAA 2026) para E-Commerce: arquitectura de cumplimiento, sanciones y plan de remediación',
-    de: 'European Accessibility Act (EAA 2026 / BFSG) im E-Commerce: Compliance-Architektur, Bußgelder & technischer Umsetzungsleitfaden',
+    en: 'European Accessibility Act (EAA / Ley 11/2023) for E-Commerce: Compliance Architecture, Penalties & Remediation Blueprint',
+    ua: 'Європейський акт про доступність (EAA / Ley 11/2023) для E-Commerce: архітектура відповідності, штрафи та план ремедіації',
+    es: 'Ley Europea de Accesibilidad (EAA / Ley 11/2023) para E-Commerce: arquitectura de cumplimiento, sanciones y plan de remediación',
+    de: 'European Accessibility Act (EAA / Ley 11/2023 / BFSG) im E-Commerce: Compliance-Architektur, Bußgelder & technischer Umsetzungsleitfaden',
   },
   description: {
-    en: 'A comprehensive engineering guide on achieving European Accessibility Act (EAA 2026 / Directive 2019/882 / EN 301 549) and WCAG 2.2 Level AA compliance for online stores in the EU. Legal implications, fines up to 100,000 EUR, checkout accessibility, screen reader patterns, and practical remediation code.',
-    ua: 'Повний інженерний посібник з досягнення відповідності European Accessibility Act (EAA 2026 / Директива 2019/882 / EN 301 549) та WCAG 2.2 Level AA для онлайн-магазинів у ЄС: юридичні наслідки, штрафи до 100 000 євро, доступний чекаут та код виправлення.',
-    es: 'Guía técnica exhaustiva para cumplir con la Ley Europea de Accesibilidad (EAA 2026 / Directiva 2019/882 / EN 301 549) y WCAG 2.2 Nivel AA en tiendas online en la UE: sanciones de hasta 100.000 euros, accesibilidad en el checkout y código práctico de remediación.',
-    de: 'Ein umfassender technischer Leitfaden zur Erfüllung des European Accessibility Act (EAA 2026 / Richtlinie 2019/882 / EN 301 549 / BFSG) und WCAG 2.2 Level AA für Online-Shops in der EU. Rechtliche Folgen, Bußgelder bis zu 100.000 EUR, barrierefreier Checkout, Screenreader-Muster und praxisnaher Remediation-Code.',
+    en: 'A comprehensive engineering guide on achieving European Accessibility Act (EAA / Ley 11/2023 / Directive 2019/882 / EN 301 549) and WCAG 2.2 Level AA compliance for online stores in the EU. Legal implications, fines up to 100,000 EUR, checkout accessibility, screen reader patterns, and practical remediation code.',
+    ua: 'Повний інженерний посібник з досягнення відповідності European Accessibility Act (EAA / Ley 11/2023 / Директива 2019/882 / EN 301 549) та WCAG 2.2 Level AA для онлайн-магазинів у ЄС: юридичні наслідки, штрафи до 100 000 євро, доступний чекаут та код виправлення.',
+    es: 'Guía técnica exhaustiva para cumplir con la Ley Europea de Accesibilidad (EAA / Ley 11/2023 / Directiva 2019/882 / EN 301 549) y WCAG 2.2 Nivel AA en tiendas online en la UE: sanciones de hasta 100.000 euros, accesibilidad en el checkout y código práctico de remediación.',
+    de: 'Ein umfassender technischer Leitfaden zur Erfüllung des European Accessibility Act (EAA / Ley 11/2023 / Richtlinie 2019/882 / EN 301 549 / BFSG) und WCAG 2.2 Level AA für Online-Shops in der EU. Rechtliche Folgen, Bußgelder bis zu 100.000 EUR, barrierefreier Checkout, Screenreader-Muster und praxisnaher Remediation-Code.',
   },
   date: '2026-11-12',
   readTime: {
@@ -28,7 +28,7 @@ export const eaa2026EcommerceCompliancePost: BlogPost = {
     es: 'Accesibilidad y Normativa',
     de: 'Barrierefreiheit & Compliance',
   },
-  tags: ['EAA 2026', 'WCAG 2.2 AA', 'E-Commerce', 'WooCommerce', 'React 19', 'A11y', 'EN 301 549', 'Compliance'],
+  tags: ['EAA / Ley 11/2023', 'WCAG 2.2 AA', 'E-Commerce', 'WooCommerce', 'React 19', 'A11y', 'EN 301 549', 'Compliance'],
   author: {
     name: 'Artur Yusupov',
     role: {
@@ -128,7 +128,7 @@ Furthermore, international companies selling into the EU are subject to extrater
 
 
 
-#### Quick EAA 2026 Compliance Decision Matrix: Third-Party Overlay vs Native WCAG 2.2 AA
+#### Quick EAA / Ley 11/2023 Compliance Decision Matrix: Third-Party Overlay vs Native WCAG 2.2 AA
 
 | Compliance Criterion | Third-Party Overlay Plugin | Native Codebase Engineering (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
@@ -359,7 +359,7 @@ Investing in native accessibility is not merely legal risk mitigation; it expand
 
 
 
-#### Матриця відповідності EAA 2026: сторонні плагіни проти нативного коду WCAG 2.2 AA
+#### Матриця відповідності EAA / Ley 11/2023: сторонні плагіни проти нативного коду WCAG 2.2 AA
 
 | Критерій комплаєнсу | Сторонній віджет доступності (Overlay) | Нативна розробка коду (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
@@ -511,7 +511,7 @@ Cualquier tienda internacional que comercialice productos hacia la UE, cobre en 
 
 
 
-#### Matriz de decisión EAA 2026: Widgets superpuestos vs Ingeniería nativa WCAG 2.2 AA
+#### Matriz de decisión EAA / Ley 11/2023: Widgets superpuestos vs Ingeniería nativa WCAG 2.2 AA
 
 | Criterio de conformidad | Widget de accesibilidad externo (Overlay) | Ingeniería nativa de código (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
@@ -604,7 +604,7 @@ Darüber hinaus unterliegen internationale Unternehmen, die in die EU verkaufen,
 
 
 
-#### EAA-2026-Entscheidungsmatrix: Drittanbieter-Overlays vs. Natives WCAG 2.2 AA
+#### EAA / EN 301 549-Entscheidungsmatrix: Drittanbieter-Overlays vs. Natives WCAG 2.2 AA
 
 | Compliance-Kriterium | Externes Overlay-Plugin | Native Codebasis-Entwicklung (WCAG 2.2 AA) |
 | :--- | :--- | :--- |

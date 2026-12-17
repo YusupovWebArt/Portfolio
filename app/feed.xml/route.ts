@@ -56,7 +56,7 @@ export function GET(): Response {
   <channel>
     <title>Artur Yusupov - Engineering Blog &amp; Architecture Deep-Dives</title>
     <link>${SITE_URL}/en/blog</link>
-    <description>Production engineering guides on Next.js 16, React 19, Headless WordPress, Hybrid RAG AI, WooCommerce HPOS, Core Web Vitals, and WCAG 2.2 AA / EAA 2026 compliance.</description>
+    <description>Production engineering guides on Next.js 16, React 19, Headless WordPress, Hybrid RAG AI, WooCommerce HPOS, Core Web Vitals, and WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) compliance.</description>
     <language>en-us</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />

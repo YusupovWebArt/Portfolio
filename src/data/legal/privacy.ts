@@ -37,7 +37,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Crucial privacy and security standards governing the AI Assistant console:',
         ],
         bulletPoints: [
-          'EU AI Act Art. 50(1) Transparency: Users are explicitly notified prior to and during conversation that they are interacting with an automated AI system (not a human), and that generated answers are informational and non-binding.',
+          'EU AI Act Art. 50(1) Transparency (as amended by Regulation (EU) 2026/1744, effective August 2, 2026): Users are explicitly notified prior to and during conversation that they are interacting with an automated AI system (not a human), and that generated answers are informational and non-binding.',
           'Ephemeral Processing & Pseudonymized Rate Limiting: User questions and synthesized AI answers are processed ephemerally in volatile memory (deterministic local synthesis by default; external LLM only if explicitly enabled) with HMAC-SHA256 pseudonymized IP rate limiting. No permanent database logging, conversational profiling, or model training on user submissions is performed.',
           'Local-First Context: Session message history is retained strictly within the visitor\'s browser sessionStorage and is immediately wiped when clicking Clear Chat or closing the browsing session.',
           'Strict Prohibition of Sensitive Data: Visitors are expressly prohibited from submitting proprietary business trade secrets, third-party confidential credentials, health or medical data, or special categories of personal data (GDPR Art. 9) into the chat console.',
@@ -104,7 +104,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Garantías estrictas de privacidad y seguridad aplicadas a la consola de IA:',
         ],
         bulletPoints: [
-          'Transparencia Art. 50.1 Reglamento Europeo de IA: Se informa de forma visible desde el primer mensaje de que el usuario interactúa con un sistema automatizado de IA (no una persona) y que las respuestas tienen carácter meramente informativo y no vinculante.',
+          'Transparencia Art. 50.1 Reglamento Europeo de IA (actualizado por el Reglamento (UE) 2026/1744, aplicable desde el 2 de agosto de 2026): Se informa de forma visible desde el primer mensaje de que el usuario interactúa con un sistema automatizado de IA (no una persona) y que las respuestas tienen carácter meramente informativo y no vinculante.',
           'Tratamiento Efímero y Limitación de Tasa Seudonimizada: Las consultas y respuestas se procesan de forma estrictamente efímera en memoria (síntesis local determinista por defecto; LLM externo solo si se habilita) con limitación de tasa mediante hash HMAC-SHA256 de IP. No existe registro en bases de datos persistentes ni entrenamiento con entradas del usuario.',
           'Almacenamiento Local de Sesión: El historial temporal de mensajes se mantiene únicamente en el almacenamiento local del navegador del visitante (sessionStorage) y se elimina de inmediato al pulsar "Limpiar chat" o cerrar la ventana de navegación.',
           'Prohibición de Datos Confidenciales o Médicos: Queda expresamente prohibido introducir secretos comerciales, claves de acceso confidenciales de terceros, datos de salud o categorías especiales de datos personales (art. 9 RGPD) en la consola de chat.',
@@ -171,7 +171,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Ключові стандарти приватності консолі:',
         ],
         bulletPoints: [
-          'Прозорість за ст. 50(1) EU AI Act: Відвідувач прямо повідомляється з першого повідомлення, що спілкується з автоматизованою ШІ-системою (а не з людиною), а відповіді мають інформаційний і необов\'язковий характер.',
+          'Прозорість за ст. 50(1) EU AI Act (у редакції Регламенту (ЄС) 2026/1744, чинній з 2 серпня 2026 року): Відвідувач прямо повідомляється з першого повідомлення, що спілкується з автоматизованою ШІ-системою (а не з людиною), а відповіді мають інформаційний і необов\'язковий характер.',
           'Ефемерна обробка та псевдонімізований Rate Limiting: Запити користувача та відповіді обробляються виключно в оперативній пам\'яті (детермінований локальний синтез за замовчуванням; зовнішній LLM лише за окремого увімкнення) із захистом від зловживань через HMAC-SHA256 хеш IP. Жодні діалоги не записуються до баз даних.',
           'Локальна історія: Тимчасова історія повідомлень зберігається виключно у браузері відвідувача (sessionStorage) і повністю очищається при натисканні "Очистити чат" або закритті вкладки.',
           'Заборона конфіденційних даних: Відвідувачам суворо заборонено вводити комерційні таємниці, конфіденційні паролі третіх осіб або медичні дані спеціальних категорій (ст. 9 GDPR).',
@@ -238,7 +238,7 @@ export const privacyData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> = {
           'Strenge Datenschutz- und Sicherheitsstandards für die KI-Konsole:',
         ],
         bulletPoints: [
-          'KI-Transparenz gemäß Art. 50 Abs. 1 EU AI Act: Nutzer werden von Beginn an klar darüber informiert, dass sie mit einem automatisierten KI-System (keinem Menschen) interagieren und die Antworten rein informativ sowie unverbindlich sind.',
+          'KI-Transparenz gemäß Art. 50 Abs. 1 EU AI Act (Verordnung (EU) 2026/1744, anwendbar seit dem 2. August 2026): Nutzer werden von Beginn an klar darüber informiert, dass sie mit einem automatisierten KI-System (keinem Menschen) interagieren und die Antworten rein informativ sowie unverbindlich sind.',
           'Flüchtige Echtzeitverarbeitung & Pseudonymisiertes Rate-Limiting: Nutzereingaben und KI-Antworten werden ausschließlich flüchtig im Arbeitsspeicher verarbeitet (standardmäßig deterministische lokale Synthese; externes LLM nur falls explizit aktiviert), geschützt durch HMAC-SHA256-IP-Hashing ohne dauerhafte Datenbankprotokollierung oder Modelltraining.',
           'Lokaler Sitzungsverlauf: Der temporäre Chatverlauf wird ausschließlich im sessionStorage Ihres Browsers vorgehalten und beim Klicken auf "Chat leeren" oder beim Schließen des Tabs sofort gelöscht.',
           'Verbot sensibler Daten: Besuchern ist es ausdrücklich untersagt, Geschäftsgeheimnisse, vertrauliche Zugangsdaten Dritter, Gesundheitsdaten oder besondere Kategorien personenbezogener Daten (Art. 9 DSGVO) in die Chat-Konsole einzugeben.',

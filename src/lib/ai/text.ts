@@ -240,6 +240,7 @@ const SYNONYM_EXPANSIONS: Record<string, string[]> = {
   tecnologia: ['technologies', 'stack', 'tech'],
   tecnologias: ['technologies', 'stack', 'tech'],
   stack: ['technologies', 'tech'],
+  cms: ['wordpress', 'headless'],
 
   // Services / offerings
   послуги: ['services', 'offerings', 'solutions'],

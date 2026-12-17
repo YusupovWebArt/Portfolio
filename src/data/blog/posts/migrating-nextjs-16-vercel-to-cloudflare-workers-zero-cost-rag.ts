@@ -163,7 +163,7 @@ Every \`git push origin master\` triggers two independent pipelines:
      - **TDD:** \`pnpm test\` (44 Vitest suites, 249 specs)
      - **SCA:** \`pnpm audit --prod --audit-level=high\`
      - **Vite Production Build + Contact Leak Scan:** \`pnpm build\` + \`node scripts/check-contact-leak.mjs\` (verifies zero plaintext email/phone strings in built HTML/JS)
-     - **A11y & CWV:** Playwright E2E + axe-core WCAG 2.2 AA / EAA 2026 + Lighthouse CI
+     - **A11y & CWV:** Playwright E2E + axe-core WCAG 2.2 AA / EAA (Ley 11/2023 / EN 301 549) + Lighthouse CI
    - Only when all 9 gates pass does GitHub Actions publish \`dist/\` to the \`gh-pages\` fallback mirror.
 
 ---

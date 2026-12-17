@@ -1,4 +1,5 @@
 import type { BlogPost, BlogLocale } from './types'
+import { migratingNextjs15To16LtsTypescript67Post } from './posts/migrating-nextjs-15-to-16-lts-typescript-6-7-guide'
 import { fullstackAiLabZustandBaseUiSimulatorsPost } from './posts/fullstack-ai-lab-zustand-v5-base-ui-interactive-simulators'
 import { fullstackAiLabSupabaseAuthPostgrestXpPost } from './posts/fullstack-ai-lab-supabase-auth-postgrest-xp-telemetry'
 import { fullstackAiLabAiInterviewEngineNotebooklmPost } from './posts/fullstack-ai-lab-ai-interview-engine-notebooklm-api'
@@ -61,6 +62,7 @@ export const allBlogPosts: BlogPost[] = [
   nextjsVsHeadlessWordPressPost,
   fullstackAiLabInteractiveEdtechArchitecturePost,
   unitritionHeadlessFoodCompositionArchitecturePost,
+  migratingNextjs15To16LtsTypescript67Post,
   autonomousHybridRagPost,
   subSecondCwvBundleOptimizationPost,
   wcag22Eaa2026Post,

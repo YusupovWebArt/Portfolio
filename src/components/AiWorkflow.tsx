@@ -92,7 +92,7 @@ without exposing any plaintext credentials or scraper tokens.`,
     phaseCode: '03',
     artifactBadge: 'vitest · axe-core',
     artifactFile: 'src/test/workflow.spec.tsx',
-    artifactSnippet: `// TDD Red-Green-Refactor + EAA 2026 A11y Gate
+    artifactSnippet: `// TDD Red-Green-Refactor + EAA (Ley 11/2023) A11y Gate
 it('passes WCAG 2.2 AA accessibility & semantic role checks', async () => {
   render(<FeaturePanel />)
   const tab = screen.getByRole('tab', { name: /Hybrid Verification/i })
@@ -104,7 +104,7 @@ it('passes WCAG 2.2 AA accessibility & semantic role checks', async () => {
       { label: 'TypeScript Strict Compiler', command: 'pnpm exec tsc --noEmit', metric: '0 errors' },
       { label: 'ESLint & WPCS Rule Gate', command: 'pnpm lint', metric: '0 warnings' },
       { label: 'TDD Unit & Integration Suite', command: 'pnpm test (Vitest)', metric: '230+ specs' },
-      { label: 'WCAG 2.2 AA / EAA 2026 Audit', command: 'Playwright + axe-core', metric: '0 violations' },
+      { label: 'WCAG 2.2 AA / EAA (Ley 11/2023)', command: 'Playwright + axe-core', metric: '0 violations' },
     ],
   },
   {
@@ -118,11 +118,11 @@ it('passes WCAG 2.2 AA accessibility & semantic role checks', async () => {
       - run: pnpm test && pnpm test:a11y
       - run: pnpm build:next && pnpm check:budget
       # Budgets: LCP < 1.2s | INP < 50ms | CLS < 0.02
-      # GEO Endpoints: /llms.txt + JSON-LD @graph (519 SSG routes)`,
+      # GEO Endpoints: /llms.txt + JSON-LD @graph (536+ SSG routes)`,
     qualityGates: [
       { label: 'Core Web Vitals Budget', command: 'Lighthouse CI (LHCI)', metric: '95-100 Score' },
       { label: 'Static Bundle Size Budget', command: 'pnpm check:budget', metric: '196 KB gzip' },
-      { label: 'GEO & Linked JSON-LD @graph', command: 'llms.txt + Schema.org', metric: '519 SSG routes' },
+      { label: 'GEO & Linked JSON-LD @graph', command: 'llms.txt + Schema.org', metric: '536+ SSG routes' },
       { label: 'Automated Production Deploy', command: 'GitHub Actions -> Vercel', metric: 'Zero downtime' },
     ],
   },

@@ -45,7 +45,7 @@ export const legalNoticeData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> =
         id: 'ai-transparency',
         title: '5. AI System Transparency (EU AI Act Art. 50)',
         paragraphs: [
-          'In accordance with Article 50(1) of Regulation (EU) 2024/1689 (EU Artificial Intelligence Act), users are informed that the interactive chat console on this website is an automated Hybrid RAG AI system, not a human operator.',
+          'In accordance with Article 50(1) of Regulation (EU) 2024/1689 (EU AI Act, as updated by Regulation (EU) 2026/1744 - Digital Omnibus on AI, transparency obligations effective August 2, 2026), users are informed that the interactive chat console on this website is an automated Hybrid RAG AI system, not a human operator.',
           'Responses are generated automatically from the portfolio knowledge base, may contain inaccuracies, and carry no contractual or legal force. Details on ephemeral processing and privacy safeguards are documented in the Privacy Policy (/en/privacy-policy).',
         ],
       },
@@ -101,7 +101,7 @@ export const legalNoticeData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> =
         id: 'ai-transparency',
         title: '5. Transparencia del Sistema de IA (Art. 50 Reglamento Europeo de IA)',
         paragraphs: [
-          'En cumplimiento del artículo 50.1 del Reglamento (UE) 2024/1689 (Ley de Inteligencia Artificial de la UE), se informa de forma expresa de que el asistente interactivo integrado en esta web es un sistema automatizado de Inteligencia Artificial (Hybrid RAG) y no una persona física.',
+          'En cumplimiento del artículo 50.1 del Reglamento (UE) 2024/1689 (Reglamento de Inteligencia Artificial de la UE, actualizado por el Reglamento (UE) 2026/1744 - Ómnibus Digital de IA, aplicable desde el 2 de agosto de 2026), se informa de forma expresa de que el asistente interactivo integrado en esta web es un sistema automatizado de Inteligencia Artificial (Hybrid RAG) y no una persona física.',
           'Sus respuestas se generan automáticamente a partir de la base de conocimiento del portfolio, pueden contener imprecisiones y carecen de valor contractual. El tratamiento efímero de las consultas se detalla en la Política de Privacidad (/es/privacy-policy).',
         ],
       },
@@ -157,7 +157,7 @@ export const legalNoticeData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> =
         id: 'ai-transparency',
         title: '5. KI-Transparenzhinweis gemäß Art. 50 EU AI Act',
         paragraphs: [
-          'Gemäß Artikel 50 Absatz 1 der Verordnung (EU) 2024/1689 (KI-Verordnung / EU AI Act) weisen wir ausdrücklich darauf hin, dass es sich beim interaktiven Chat-Assistenten dieser Website um ein automatisiertes KI-System (Hybrid RAG) und nicht um einen Menschen handelt.',
+          'Gemäß Artikel 50 Absatz 1 der Verordnung (EU) 2024/1689 (EU AI Act, aktualisiert durch die Verordnung (EU) 2026/1744 - Digital Omnibus on AI, anwendbar seit dem 2. August 2026) weisen wir ausdrücklich darauf hin, dass es sich beim interaktiven Chat-Assistenten dieser Website um ein automatisiertes KI-System (Hybrid RAG) und nicht um einen Menschen handelt.',
           'Antworten werden automatisch aus der Portfolio-Wissensdatenbank generiert, können Fehler enthalten und sind rechtlich unverbindlich. Einzelheiten zur flüchtigen Datenverarbeitung finden Sie in der Datenschutzerklärung (/de/privacy-policy).',
         ],
       },
@@ -213,7 +213,7 @@ export const legalNoticeData: Record<'en' | 'ua' | 'es' | 'de', LegalPageData> =
         id: 'ai-transparency',
         title: '5. Прозорість системи ШІ (ст. 50 Регламенту ЄС про ШІ)',
         paragraphs: [
-          'Відповідно до статті 50(1) Регламенту (ЄС) 2024/1689 (EU AI Act) повідомляємо, що інтерактивний чат-асистент на цьому сайті є автоматизованою системою штучного інтелекту (Hybrid RAG), а не людиною.',
+          'Відповідно до статті 50(1) Регламенту (ЄС) 2024/1689 (EU AI Act, оновленого Регламентом (ЄС) 2026/1744 - Digital Omnibus on AI, чинного у частині прозорості з 2 серпня 2026 року) повідомляємо, що інтерактивний чат-асистент на цьому сайті є автоматизованою системою штучного інтелекту (Hybrid RAG), а не людиною.',
           'Відповіді генеруються автоматично на базі матеріалів портфоліо, можуть містити неточності та не мають юридичної сили. Правила ефемерної обробки запитів описані у Політиці конфіденційності (/ua/privacy-policy).',
         ],
       },

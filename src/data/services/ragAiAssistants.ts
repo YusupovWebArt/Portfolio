@@ -9,11 +9,11 @@ export const ragAiAssistantsService: ServiceItem = {
     es: {
       badge: 'Inteligencia Artificial / RAG & Automatización B2B',
       title: 'Asistentes Virtuales de IA con RAG y Automatización 24/7 para Empresas',
-      shortDesc: 'Implementa un consultor de IA inteligente que responde preguntas complejas basándose estrictamente en tus documentos y tarifas reales. Cero alucinaciones, atención continua y captación de clientes.',
+      shortDesc: 'Implementa un consultor de IA inteligente que responde preguntas complejas basándose estrictamente en tus documentos y tarifas reales. Respuestas ancladas en contexto con citas y escalado automático 24/7.',
       heroLead: 'La mayoría de los chatbots tradicionales frustran a los usuarios con respuestas automáticas torpes. Desarrollo asistentes avanzados con arquitectura RAG (Generación Aumentada por Recuperación) que comprenden el lenguaje natural, consultan la base de conocimiento de tu empresa en milisegundos y transfieren al cliente cualificado directamente a tu WhatsApp.',
       metrics: [
         { value: '24/7', label: 'Disponibilidad ininterrumpida sin esperas' },
-        { value: '0%', label: 'Alucinaciones de precios o datos falsos' },
+        { value: 'RAG Estricto', label: 'Respuestas ancladas en fuentes y fallback determinista' },
         { value: '<500ms', label: 'Respuesta semántica en tiempo real' },
         { value: '100%', label: 'Privacidad RGPD y procesamiento seguro' },
       ],
@@ -60,22 +60,22 @@ export const ragAiAssistantsService: ServiceItem = {
         {
           step: 'Fase 1',
           title: 'Recopilación de Documentos y Casos de Uso',
-          desc: 'Reunimos los catálogos, normativas internas y preguntas más repetidas de tus clientes para alimentar el motor.',
+          desc: 'Analizo tus catálogos, normativas internas y preguntas más repetidas de tus clientes para alimentar el motor.',
         },
         {
           step: 'Fase 2',
           title: 'Entrenamiento del Índice Semántico y Pruebas',
-          desc: 'Configuramos la búsqueda vectorial y realizamos pruebas intensivas para asegurar que las respuestas sean 100% exactas.',
+          desc: 'Configuro la búsqueda vectorial y ejecuto pruebas de validación para asegurar citas fieles a los documentos y escalado seguro cuando falte un dato.',
         },
         {
           step: 'Fase 3',
           title: 'Integración en tu Sitio Web o CRM',
-          desc: 'Incrustamos el componente de chat interactivo adaptado a los colores y tipografía de tu marca.',
+          desc: 'Incrusto el componente de chat interactivo adaptado a los colores y tipografía de tu marca.',
         },
         {
           step: 'Fase 4',
           title: 'Lanzamiento y Ajuste Continuo',
-          desc: 'Monitorizamos las interacciones de las primeras semanas para afinar el tono de comunicación y añadir nuevas respuestas.',
+          desc: 'Monitorizo las interacciones de las primeras semanas para afinar el tono de comunicación y añadir nuevas respuestas.',
         },
       ],
       faqs: [
@@ -99,16 +99,16 @@ export const ragAiAssistantsService: ServiceItem = {
       ctaHeadline: '¿Quieres automatizar la atención a clientes y captar leads mientras duermes?',
       ctaLead: 'Escríbeme por WhatsApp. Te muestro una demostración interactiva de cómo funciona un asistente RAG adaptado a tu sector.',
       whatsappMessage: 'Hola Artur, me gustaría informarme sobre la implementación de un Asistente de IA con RAG para mi empresa.',
-      schemaDescription: 'Servicio de desarrollo e integración de Asistentes Virtuales de IA con RAG para empresas y clínicas en España. Atención 24/7, cero alucinaciones y cumplimiento RGPD.',
+      schemaDescription: 'Servicio de desarrollo e integración de Asistentes Virtuales de IA con RAG para empresas en España. Atención 24/7, respuestas ancladas en contexto con fallback determinista y cumplimiento RGPD.',
     },
     en: {
       badge: 'Artificial Intelligence / B2B RAG & Automation',
       title: 'Custom RAG AI Assistants & 24/7 Automation Engines for Businesses',
-      shortDesc: 'Deploy an intelligent AI consultant that answers complex customer questions strictly using your verified documents and price sheets. Zero hallucinations, 24/7 availability, and lead capture.',
+      shortDesc: 'Deploy an intelligent AI consultant that answers complex customer questions strictly using your verified documents and price sheets. Context-grounded retrieval, source citations, and 24/7 lead qualification.',
       heroLead: 'Traditional chatbots frustrate visitors with robotic, repetitive menu trees. I engineer autonomous Retrieval-Augmented Generation (RAG) assistants that comprehend natural conversational language, query your business documents in milliseconds, and transfer qualified leads directly to your WhatsApp.',
       metrics: [
         { value: '24/7', label: 'Continuous customer qualification' },
-        { value: '0%', label: 'Hallucinations or fabricated price data' },
+        { value: 'Grounded', label: 'Strict context citation & deterministic fallback' },
         { value: '<500ms', label: 'Real-time semantic vector response' },
         { value: '100%', label: 'GDPR privacy compliance and safeguards' },
       ],
@@ -155,22 +155,22 @@ export const ragAiAssistantsService: ServiceItem = {
         {
           step: 'Phase 1',
           title: 'Knowledge Ingestion & Use Case Scoping',
-          desc: 'We gather your service guidelines, catalogs, and top customer inquiries to build the factual grounding repository.',
+          desc: 'I gather your service guidelines, catalogs, and top customer inquiries to build the factual grounding repository.',
         },
         {
           step: 'Phase 2',
           title: 'Vector Index Construction & Accuracy Tuning',
-          desc: 'We configure embeddings, calibrate similarity thresholds, and run stress tests to ensure 100% factual fidelity.',
+          desc: 'I configure retrieval scoring, calibrate similarity thresholds, and run validation tests for faithful citations and safe fallback when data is absent.',
         },
         {
           step: 'Phase 3',
           title: 'Frontend Embed & CRM Integration',
-          desc: 'We embed the chat console onto your website, perfectly styled to your company color palette and fonts.',
+          desc: 'I embed the chat console onto your website, styled to your company color palette and fonts.',
         },
         {
           step: 'Phase 4',
           title: 'Deployment & Continuous Optimization',
-          desc: 'We monitor live interactions during the first month to refine conversational nuances and expand knowledge coverage.',
+          desc: 'I monitor live interactions during the first month to refine conversational nuances and expand knowledge coverage.',
         },
       ],
       faqs: [
@@ -194,16 +194,16 @@ export const ragAiAssistantsService: ServiceItem = {
       ctaHeadline: 'Ready to capture and qualify leads around the clock?',
       ctaLead: 'Reach out on WhatsApp. I will give you a live demonstration of a RAG assistant customized for your industry.',
       whatsappMessage: 'Hi Artur, I would like to learn more about deploying a custom RAG AI Assistant for my business.',
-      schemaDescription: 'Custom RAG AI Assistant and business automation development for companies and clinics in Spain. 24/7 client qualification, zero hallucinations, and GDPR compliance.',
+      schemaDescription: 'Custom RAG AI Assistant and business automation development for companies in Spain. 24/7 client qualification, context-grounded answers with fallback guardrails, and GDPR compliance.',
     },
     ua: {
       badge: 'Штучний Інтелект / RAG & B2B Автоматизація',
       title: 'Корпоративні RAG AI-асистенти та цілодобова автоматизація для бізнесу',
-      shortDesc: 'Впровадження розумного ІІ-консультанта, який відповідає на запитання клієнтів строго за вашими документами та реальними тарифами. 0% галюцинацій, цілодобова робота та кваліфікація лідів.',
+      shortDesc: 'Впровадження розумного ШІ-консультанта, який відповідає на запитання клієнтів строго за вашими документами та реальними тарифами. Чітка прив\'язка до джерел, детермінований фолбек та цілодобова робота.',
       heroLead: 'Звичайні чат-боти дратують користувачів примітивними шаблонними відповідями. Я розробляю автономних асистентів з архітектурою RAG (Retrieval-Augmented Generation), які розуміють живу мову, миттєво знаходять інформацію у базі знань вашої компанії та передають готового гарячого клієнта у WhatsApp.',
       metrics: [
         { value: '24/7', label: 'Цілодобова робота без затримок і вихідних' },
-        { value: '0%', label: 'Вигаданих цін чи неправдивих відповідей' },
+        { value: 'Grounding', label: 'Сувора прив\'язка до джерел та фолбек на менеджера' },
         { value: '<500мс', label: 'Семантичний пошук та генерація в реальному часі' },
         { value: '100%', label: 'Безпека даних та відповідність GDPR' },
       ],
@@ -250,22 +250,22 @@ export const ragAiAssistantsService: ServiceItem = {
         {
           step: 'Фаза 1',
           title: 'Збір матеріалів та визначення сценаріїв',
-          desc: 'Аналізуємо часті запитання клієнтів, тарифи та регламенти послуг для формування фактологічної бази знань.',
+          desc: 'Я аналізую часті запитання клієнтів, тарифи та регламенти послуг для формування фактологічної бази знань.',
         },
         {
           step: 'Фаза 2',
           title: 'Створення векторного індексу та тестування',
-          desc: 'Налаштовуємо точність пошуку та проводимо серію стрес-тестів для досягнення 100% відповідності фактів.',
+          desc: 'Налаштовую точність пошуку та проводжу серію тестів для коректного цитування джерел і безпечного переходу на менеджера за відсутності даних.',
         },
         {
           step: 'Фаза 3',
           title: 'Інтеграція у веб-сайт або CRM-систему',
-          desc: 'Підключаємо віджет чату на сайт із повною адаптацією під дизайн-систему вашого бренду.',
+          desc: 'Підключаю віджет чату на сайт із повною адаптацією під дизайн-систему вашого бренду.',
         },
         {
           step: 'Фаза 4',
           title: 'Запуск та щотижневе калібрування',
-          desc: 'Аналізуємо перші запити відвідувачів, доповнюємо базу знань новими відповідями та оптимізуємо конверсію.',
+          desc: 'Аналізую перші запити відвідувачів, доповнюю базу знань новими відповідями та оптимізую конверсію.',
         },
       ],
       faqs: [
@@ -289,16 +289,16 @@ export const ragAiAssistantsService: ServiceItem = {
       ctaHeadline: 'Бажаєте кваліфікувати лідів та консультувати клієнтів 24/7?',
       ctaLead: 'Напишіть мені у WhatsApp. Продемонструю живий приклад роботи корпоративного RAG-асистента для вашої ніші.',
       whatsappMessage: 'Вітаю Артуре! Хочу дізнатися більше про впровадження RAG AI-асистента для мого бізнесу.',
-      schemaDescription: 'Розробка та впровадження корпоративних RAG AI-асистентів для бізнесу та клінік в Іспанії та Європі. Цілодобова консультація, 0% галюцинацій та відповідність GDPR.',
+      schemaDescription: 'Розробка та впровадження корпоративних RAG AI-асистентів для бізнесу в Іспанії та Європі. Цілодобова консультація, відповіді з опорою на джерела та відповідність GDPR.',
     },
     de: {
       badge: 'Künstliche Intelligenz / B2B RAG & Automatisierung',
       title: 'Maßgeschneiderte RAG-KI-Assistenten & 24/7 Automatisierung für Unternehmen',
-      shortDesc: 'Setzen Sie einen intelligenten KI-Berater ein, der Kundenfragen strikt anhand Ihrer verifizierten Dokumente und Preislisten beantwortet. Keine Halluzinationen, 24/7-Verfügbarkeit und direkte Lead-Qualifizierung.',
+      shortDesc: 'Setzen Sie einen intelligenten KI-Berater ein, der Kundenfragen strikt anhand Ihrer verifizierten Dokumente und Preislisten beantwortet. Quellenbasierte Antworten, deterministischer Fallback und 24/7-Lead-Qualifizierung.',
       heroLead: 'Klassische Chatbots frustrieren Besucher mit starren Menü-Bäumen. Ich entwickle autonome Retrieval-Augmented-Generation-Assistenten (RAG), die natürliche Sprache verstehen, Ihre Unternehmensdokumente in Millisekunden durchsuchen und qualifizierte Leads direkt per WhatsApp übergeben.',
       metrics: [
         { value: '24/7', label: 'Durchgehende Lead-Qualifizierung' },
-        { value: '0%', label: 'Halluzinationen oder erfundene Preise' },
+        { value: 'Grounded', label: 'Strikte Quellenbindung & Fallback ohne Preis-Fantasien' },
         { value: '<500ms', label: 'Semantische Vektor-Antwort in Echtzeit' },
         { value: '100%', label: 'DSGVO-Konformität & Datenschutz-Schutz' },
       ],
@@ -345,22 +345,22 @@ export const ragAiAssistantsService: ServiceItem = {
         {
           step: 'Phase 1',
           title: 'Wissensaufnahme & Anwendungsfall-Analyse',
-          desc: 'Wir sammeln Ihre Leitfäden, Kataloge und häufigsten Kundenfragen als verlässliche Faktengrundlage.',
+          desc: 'Ich strukturiere Ihre Leitfäden, Kataloge und häufigsten Kundenfragen als verlässliche Faktengrundlage.',
         },
         {
           step: 'Phase 2',
           title: 'Vektor-Index-Aufbau & Präzisions-Tuning',
-          desc: 'Wir konfigurieren Embeddings, kalibrieren Schwellenwerte und testen die Faktentreue unter realen Szenarien auf 100%.',
+          desc: 'Ich konfiguriere Embeddings, kalibriere Schwellenwerte und teste Faktentreue sowie sichere Eskalation bei fehlenden Informationen.',
         },
         {
           step: 'Phase 3',
           title: 'Frontend-Einbindung & CRM-Übergabe',
-          desc: 'Wir integrieren die Chat-Konsole nahtlos in Farbschema und Typografie Ihrer bestehenden Website.',
+          desc: 'Ich integriere die Chat-Konsole nahtlos in Farbschema und Typografie Ihrer bestehenden Website.',
         },
         {
           step: 'Phase 4',
           title: 'Go-Live & laufende Feinabstimmung',
-          desc: 'Im ersten Monat werten wir echte Nutzeranfragen aus, um Nuancen zu verfeinern und die Wissensbasis gezielt zu erweitern.',
+          desc: 'Im ersten Monat werte ich echte Nutzeranfragen aus, um Nuancen zu verfeinern und die Wissensbasis gezielt zu erweitern.',
         },
       ],
       faqs: [
@@ -384,7 +384,7 @@ export const ragAiAssistantsService: ServiceItem = {
       ctaHeadline: 'Bereit, Leads rund um die Uhr automatisch zu qualifizieren?',
       ctaLead: 'Melden Sie sich per WhatsApp. Ich zeige Ihnen eine Live-Demonstration eines RAG-Assistenten abgestimmt auf Ihre Branche.',
       whatsappMessage: 'Hallo Artur, ich möchte mehr über die Einführung eines maßgeschneiderten RAG-KI-Assistenten für mein Unternehmen erfahren.',
-      schemaDescription: 'Entwicklung maßgeschneiderter RAG-KI-Assistenten und Geschäftsautomatisierung für Unternehmen und Kliniken in Spanien und der EU. 24/7 Qualifizierung, keine Halluzinationen und DSGVO-konform.',
+      schemaDescription: 'Entwicklung maßgeschneiderter RAG-KI-Assistenten und Geschäftsautomatisierung für Unternehmen in Spanien und der EU. 24/7 Qualifizierung, strikte Quellenbindung und DSGVO-konform.',
     },
   },
 }

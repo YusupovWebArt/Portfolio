@@ -178,7 +178,7 @@ Spec-Driven Development treats human intent and software architecture as a stric
 
 Under SDD, the harness enforces a mandatory 3-document prerequisite sequence before any source file mutation is permitted:
 
-1. **\`spec.md\`**: Defines functional requirements, user journeys, and accessibility standards (WCAG 2.2 AA / EAA 2026).
+1. **\`spec.md\`**: Defines functional requirements, user journeys, and accessibility standards (WCAG 2.2 AA / EAA (Ley 11/2023 / EN 301 549)).
 2. **\`plan.md\`**: Defines technical constraints, file touchpoints, architectural boundaries, and performance budgets.
 3. **\`tasks.md\`**: Breaks the implementation into a Directed Acyclic Graph (DAG) of atomic checklist tasks.
 
@@ -519,7 +519,7 @@ Autonomous AI coding agents are transforming software velocity, but unconstraine
 
 У SDD система вимагає обов'язкової наявності трьох артефактів перед будь-якою правкою вихідного коду:
 
-1. **\`spec.md\`**: Функціональні вимоги, користувацькі сценарії та стандарти доступності (WCAG 2.2 AA / EAA 2026).
+1. **\`spec.md\`**: Функціональні вимоги, користувацькі сценарії та стандарти доступності (WCAG 2.2 AA / EAA (Ley 11/2023 / EN 301 549)).
 2. **\`plan.md\`**: Технічні межі, модифіковані файли, правила архітектури та ліміти продуктивності.
 3. **\`tasks.md\`**: Атомарний чеклист у форматі орієнтованого ациклічного графа (DAG).
 
@@ -815,7 +815,7 @@ El enfoque de Desarrollo Dirigido por Especificaciones transforma las intencione
 
 Con SDD, el sistema exige la presencia obligatoria de tres documentos antes de permitir cualquier modificación en el código:
 
-1. **\`spec.md\`**: Requisitos funcionales, flujos de usuario y estándares de accesibilidad (WCAG 2.2 AA / EAA 2026).
+1. **\`spec.md\`**: Requisitos funcionales, flujos de usuario y estándares de accesibilidad (WCAG 2.2 AA / EAA (Ley 11/2023 / EN 301 549)).
 2. **\`plan.md\`**: Restricciones técnicas, límites arquitectónicos y presupuestos de rendimiento.
 3. **\`tasks.md\`**: Lista de tareas atómicas estructurada como un grafo acíclico dirigido (DAG).
 
@@ -1111,7 +1111,7 @@ Spec-Driven Development behandelt menschliche Intention und Softwarearchitektur 
 
 Unter SDD erzwingt das Harness eine obligatorische 3-Dokumente-Sequenz, bevor jegliche Mutation von Quelldateien zugelassen wird:
 
-1. **\`spec.md\`**: Definiert funktionale Anforderungen, User Journeys und Barrierefreiheitsstandards (WCAG 2.2 AA / EAA 2026).
+1. **\`spec.md\`**: Definiert funktionale Anforderungen, User Journeys und Barrierefreiheitsstandards (WCAG 2.2 AA / EAA (Ley 11/2023 / EN 301 549)).
 2. **\`plan.md\`**: Definiert technische Rahmenbedingungen, betroffene Dateien, Architekturgrenzen und Performance-Budgets.
 3. **\`tasks.md\`**: Zerlegt die Implementierung in einen gerichteten azyklischen Graphen (DAG) atomarer Checklisten-Aufgaben.
 

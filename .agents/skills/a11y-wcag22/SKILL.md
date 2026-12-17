@@ -1,17 +1,17 @@
 ﻿---
 name: a11y-wcag22
-description: European Accessibility Act (EAA 2026 / EN 301 549) and WCAG 2.2 AA compliance standards, keyboard navigation, and semantic DOM rules.
+description: European Accessibility Act (Ley 11/2023 / EN 301 549) and WCAG 2.2 AA compliance standards, keyboard navigation, and semantic DOM rules.
 ---
 
-# Accessibility Skill: WCAG 2.2 AA and European Accessibility Act (EAA 2026)
+# Accessibility Skill: WCAG 2.2 AA and European Accessibility Act (EAA / EN 301 549)
 
 This skill governs web accessibility requirements for all UI components in the portfolio.
 
 ---
 
-## 1. Regulatory Context (2026)
+## 1. Regulatory Context (Effective June 28, 2025)
 
-Under the **European Accessibility Act (EAA 2026 / EN 301 549)**, digital services and professional platforms targeting the EU must comply with WCAG 2.2 Level AA. Automated axe-core scans provide the primary CI audit trail.
+Under the **European Accessibility Act (Directive (EU) 2019/882, Spanish Ley 11/2023 / EN 301 549)**, enforced since June 28, 2025, digital services and professional platforms targeting the EU must comply with WCAG 2.2 Level AA. Automated axe-core scans provide the primary CI audit trail.
 
 ---
 

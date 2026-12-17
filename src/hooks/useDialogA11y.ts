@@ -16,7 +16,7 @@ export interface UseDialogA11yOptions {
 const dialogStack: symbol[] = []
 
 /**
- * Hook providing WCAG 2.2 AA and European Accessibility Act (EAA 2026) compliant dialog accessibility:
+ * Hook providing WCAG 2.2 AA and European Accessibility Act (EAA / EN 301 549) compliant dialog accessibility:
  * 1. Background inerting (marking background sibling elements inert so screen readers and keyboard focus cannot leak out)
  * 2. Focus entrapment (loops Tab / Shift+Tab within focusable elements)
  * 3. Escape key handling with nested dialog stacking

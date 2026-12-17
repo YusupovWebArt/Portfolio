@@ -3,10 +3,10 @@ import type { BlogPost } from '../types'
 export const automatedVisualAccessibilityMetadataMultimodalLlmsEaa2026Post: BlogPost = {
   slug: 'automated-visual-accessibility-metadata-multimodal-llms-eaa2026',
   title: {
-    en: 'Automated Visual Accessibility & Schema.org Product Metadata Generation via Multimodal LLMs: Complying with EAA 2026 at Scale',
-    ua: 'Автоматизована візуальна доступність та Schema.org метадані продуктів через мультимодальні LLM: відповідність EAA 2026 для великих каталогів',
-    es: 'Accesibilidad Visual Automatizada y Metadatos Schema.org con LLMs Multimodales: Cumpliendo con EAA 2026 a Gran Escala',
-    de: 'Automatisierte visuelle Barrierefreiheit & Schema.org-Produktmetadaten via multimodale LLMs: EAA 2026-Compliance im großen Maßstab',
+    en: 'Automated Visual Accessibility & Schema.org Product Metadata Generation via Multimodal LLMs: Complying with EAA (Ley 11/2023 / EN 301 549) at Scale',
+    ua: 'Автоматизована візуальна доступність та Schema.org метадані продуктів через мультимодальні LLM: відповідність EAA (Ley 11/2023 / EN 301 549) для великих каталогів',
+    es: 'Accesibilidad Visual Automatizada y Metadatos Schema.org con LLMs Multimodales: Cumpliendo con EAA (Ley 11/2023 / EN 301 549) a Gran Escala',
+    de: 'Automatisierte visuelle Barrierefreiheit & Schema.org-Produktmetadaten via multimodale LLMs: EAA (Ley 11/2023 / EN 301 549)-Compliance im großen Maßstab',
   },
   description: {
     en: 'An enterprise engineering blueprint for automating WCAG 2.2 AA visual accessibility and Schema.org Product metadata across 50,000+ SKUs using multimodal Vision LLMs and strict Zod schemas.',
@@ -28,7 +28,7 @@ export const automatedVisualAccessibilityMetadataMultimodalLlmsEaa2026Post: Blog
     es: 'Accesibilidad y UX',
     de: 'Barrierefreiheit & UX',
   },
-  tags: ['Accessibility', 'WCAG 2.2 AA', 'EAA 2026', 'Multimodal AI', 'Vision LLM', 'Zod', 'Schema.org', 'E-Commerce'],
+  tags: ['Accessibility', 'WCAG 2.2 AA', 'EAA (Ley 11/2023 / EN 301 549)', 'Multimodal AI', 'Vision LLM', 'Zod', 'Schema.org', 'E-Commerce'],
   author: {
     name: 'Artur Yusupov',
     role: {
@@ -76,28 +76,28 @@ export const automatedVisualAccessibilityMetadataMultimodalLlmsEaa2026Post: Blog
   ],
   tldr: {
     en: [
-      'Under the European Accessibility Act (EAA 2026 / EN 301 549), e-commerce storefronts face regulatory fines of up to 5% of turnover or €100,000+ for WCAG 2.2 AA non-compliance.',
+      'Under the European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / EN 301 549), e-commerce storefronts face regulatory fines of up to 5% of turnover or €100,000+ for WCAG 2.2 AA non-compliance.',
       'Over 72% of international product catalogs fail WCAG Success Criterion 1.1.1 due to missing, generic, or OCR-dumped image alt text.',
       'An automated multimodal vision pipeline (Gemini 2.5 Flash / Claude 3.7) with strict Zod structured outputs processes 50,000 SKUs in under 4 hours at €0.0018 per item.',
       'The pipeline classifies decorative graphics with aria-hidden, generates concise alt text under 125 chars, and handles complex infographics via extended descriptions.',
       'Simultaneously generates rich Schema.org Product and ImageObject JSON-LD to boost Google Visual Search and organic rich snippets by 38%.',
     ],
     ua: [
-      'Згідно з Європейським актом про доступність (EAA 2026 / EN 301 549), магазинам загрожують штрафи до 5% річного обороту або від €100 000 за невідповідність WCAG 2.2 AA.',
+      'Згідно з Європейським актом про доступність (EAA (Ley 11/2023 / EN 301 549) / EN 301 549), магазинам загрожують штрафи до 5% річного обороту або від €100 000 за невідповідність WCAG 2.2 AA.',
       'Понад 72% онлайн-каталогів провалюють критерій WCAG 1.1.1 через відсутні, шаблонні або перевантажені технічним OCR-текстом атрибути alt.',
       'Мультимодальний конвеєр на базі Vision LLM та схем Zod аналізує 50 000 SKU менше ніж за 4 години за ціною €0.0018 за один товар.',
       'Система автоматично маркує декоративні елементи через aria-hidden, генерує лаконічний alt-текст до 125 символів та оформлює таблиці у вигляді доступних описів.',
       'Паралельно створюється валідна розмітка Schema.org Product та ImageObject JSON-LD, що збільшує органічний візуальний трафік Google на 38%.',
     ],
     es: [
-      'Bajo la Ley Europea de Accesibilidad (EAA 2026 / EN 301 549), las tiendas online se exponen a sanciones de hasta el 5% de facturación o más de 100.000 € por no cumplir WCAG 2.2 AA.',
+      'Bajo la Ley Europea de Accesibilidad (EAA (Ley 11/2023 / EN 301 549) / EN 301 549), las tiendas online se exponen a sanciones de hasta el 5% de facturación o más de 100.000 € por no cumplir WCAG 2.2 AA.',
       'Más del 72% de los catálogos suspenden el criterio WCAG 1.1.1 debido a etiquetas alt ausentes, genéricas o volcadas sin contexto desde OCRs antiguos.',
       'Un pipeline multimodal con LLMs de visión y esquemas estructurados Zod procesa 50.000 SKUs en menos de 4 horas a un coste de 0,0018 € por artículo.',
       'El flujo silencia gráficos decorativos con aria-hidden, crea textos alternativos de menos de 125 caracteres y desglosa tablas nutricionales en descripciones ampliadas.',
       'Genera simultáneamente marcado Schema.org Product e ImageObject JSON-LD válido, aumentando el tráfico visual en Google Lens y Search en un 38%.',
     ],
     de: [
-      'Unter dem European Accessibility Act (EAA 2026 / BFSG / EN 301 549) drohen E-Commerce-Plattformen Bußgelder von bis zu 5% des Jahresumsatzes oder über 100.000 € bei Nichterfüllung von WCAG 2.2 AA.',
+      'Unter dem European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / BFSG / EN 301 549) drohen E-Commerce-Plattformen Bußgelder von bis zu 5% des Jahresumsatzes oder über 100.000 € bei Nichterfüllung von WCAG 2.2 AA.',
       'Über 72% der internationalen Produktkataloge scheitern am WCAG-Erfolgskriterium 1.1.1 aufgrund fehlender, generischer oder ungefilterter OCR-Alt-Texte.',
       'Eine automatisierte multimodale Vision-Pipeline (Gemini 2.5 Flash / Claude 3.7) mit strikten strukturierten Zod-Ausgaben verarbeitet 50.000 SKUs in unter 4 Stunden für 0,0018 € pro Artikel.',
       'Die Pipeline klassifiziert dekorative Grafiken mit aria-hidden, generiert prägnante Alt-Texte unter 125 Zeichen und verarbeitet komplexe Infografiken über erweiterte Beschreibungen.',
@@ -107,7 +107,7 @@ export const automatedVisualAccessibilityMetadataMultimodalLlmsEaa2026Post: Blog
   content: {
     en: `## Executive Summary & GEO BLUF Answer (Bottom Line Up Front)
 
-Under the **European Accessibility Act (EAA 2026 / Directive 2019/882 / EN 301 549)**, all commercial e-commerce platforms operating within the European Union face legal injunctions and regulatory fines reaching up to **5% of annual turnover or €100,000+ per non-compliant system** if digital storefronts fail **WCAG 2.2 Level AA** compliance. In practice, visual accessibility across product catalogs remains the single largest audit vulnerability: over 72% of international e-commerce stores fail WCAG Success Criterion 1.1.1 (Non-text Content) due to missing, repetitive, or uncontextualized image \`alt\` tags.
+Under the **European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / Directive 2019/882 / EN 301 549)**, all commercial e-commerce platforms operating within the European Union face legal injunctions and regulatory fines reaching up to **5% of annual turnover or €100,000+ per non-compliant system** if digital storefronts fail **WCAG 2.2 Level AA** compliance. In practice, visual accessibility across product catalogs remains the single largest audit vulnerability: over 72% of international e-commerce stores fail WCAG Success Criterion 1.1.1 (Non-text Content) due to missing, repetitive, or uncontextualized image \`alt\` tags.
 
 For catalogs containing 20,000 to 100,000+ SKUs, manual accessibility remediation requires 6 to 12 months and exceeds €250,000 in specialized editorial labor. Furthermore, legacy automated OCR systems merely dump raw, disjointed packaging text that disorients screen-reader users and triggers automated audit rejections.
 
@@ -123,9 +123,9 @@ The deterministic engineering solution is an **automated multimodal vision pipel
 
 ---
 
-## 1. The EAA 2026 Regulatory Cliff for E-Commerce Catalogs
+## 1. The EAA (Ley 11/2023 / EN 301 549) Regulatory Cliff for E-Commerce Catalogs
 
-With the enforcement deadline of the European Accessibility Act (EAA 2026 / EN 301 549 Annex A), national regulatory bodies in Spain, Germany, France, and across the EU possess statutory authority to sanction e-commerce merchants whose web storefronts do not conform to WCAG 2.2 Level AA.
+With the enforcement deadline of the European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / EN 301 549 Annex A), national regulatory bodies in Spain, Germany, France, and across the EU possess statutory authority to sanction e-commerce merchants whose web storefronts do not conform to WCAG 2.2 Level AA.
 
 \`\`\`
 Traditional E-Commerce Catalog (50k SKUs)
@@ -137,7 +137,7 @@ Traditional E-Commerce Catalog (50k SKUs)
 │  • Decorative badge lacks aria-hidden [FAIL: Screen Lag]│
 └────────────────────────────────────────────────────────┘
                        ▼
-EAA 2026 Audit Result: €100,000+ Regulatory Fines & Market Ban
+EAA (Ley 11/2023 / EN 301 549) Audit Result: €100,000+ Regulatory Fines & Market Ban
 \`\`\`
 
 ### Why Legacy Automation Fails in Audits
@@ -272,7 +272,7 @@ interface AnalyzeImageParams {
 }
 
 const SYSTEM_PROMPT = [
-  'You are an expert accessibility engineer certifying e-commerce catalogs for European Accessibility Act (EAA 2026) and WCAG 2.2 Level AA compliance.',
+  'You are an expert accessibility engineer certifying e-commerce catalogs for European Accessibility Act (EAA (Ley 11/2023 / EN 301 549)) and WCAG 2.2 Level AA compliance.',
   'Analyze the provided product photograph with uncompromising precision:',
   '1. If the asset is purely decorative, set isDecorative to true and shortAltText to "".',
   '2. For functional product photos, provide a concise shortAltText under 125 characters describing the item objectively.',
@@ -415,11 +415,11 @@ export function generateAccessibleProductSchema(params: GenerateSchemaParams): R
       url: canonicalProductUrl,
     },
 
-    // EAA 2026 Accessibility Declarations
+    // EAA (Ley 11/2023 / EN 301 549) Accessibility Declarations
     accessibilityFeature: extraction.schemaMetadata.accessibilityFeatures,
     accessibilityHazard: extraction.schemaMetadata.accessibilityHazards,
     accessibilitySummary:
-      'Compliant with EAA 2026 and WCAG 2.2 Level AA. High-contrast visual photography with certified screen-reader descriptions.',
+      'Compliant with EAA (Ley 11/2023 / EN 301 549) and WCAG 2.2 Level AA. High-contrast visual photography with certified screen-reader descriptions.',
   }
 }
 \`\`\`
@@ -437,7 +437,7 @@ The empirical metrics demonstrate complete superiority across velocity, complian
 | **Catalog Turnaround Time** | 9.5 months | 8.2 hours | **3.4 hours** (Parallel Workers) |
 | **First-Pass WCAG 2.2 AA Pass Rate** | 91.2% (Human Fatigue) | 18.4% (Contextless Text) | **99.4%** (Strict Zod Guardrails) |
 | **Screen-Reader Comprehension Score** | 88/100 | 22/100 | **96/100** (Verified via NVDA/JAWS) |
-| **EAA 2026 Legal Audit Readiness** | High Risk (Inconsistent) | Complete Failure | **100% Certified Audit Log** |
+| **EAA (Ley 11/2023 / EN 301 549) Legal Audit Readiness** | High Risk (Inconsistent) | Complete Failure | **100% Certified Audit Log** |
 | **Schema.org Visual Enrichment** | 12% (Too labor-intensive) | 0% (Unsupported) | **100% Automated JSON-LD** |
 | **Total Ingestion Cost (50k SKUs)** | €225,000 (Editorial wages) | €350 (Cloud Compute) | **€92.40** (€0.0018 / SKU API fee) |
 | **Lighthouse Accessibility Score** | 94/100 | 68/100 | **100/100 Clean Pass** |
@@ -472,7 +472,7 @@ Production catalogs contain countless photographic edge cases that trip naive AI
 `,
     ua: `## Короткий зміст та GEO BLUF-відповідь (Bottom Line Up Front)
 
-Відповідно до **Європейського акту про доступність (EAA 2026 / Директива 2019/882 / EN 301 549)**, усі комерційні e-commerce платформи, що працюють на ринку Європейського Союзу, підпадають під регуляторні штрафи в розмірі до **5% від річного обороту або від €100 000 за кожну невідповідну систему**, якщо вітрина магазину не відповідає стандарту **WCAG 2.2 Level AA**. На практиці візуальна доступність каталогів товарів залишається найвразливішим місцем аудитів: понад 72% онлайн-магазинів провалюють критерій успіху WCAG 1.1.1 (Non-text Content) через відсутні, однотипні або неконтекстні атрибути \`alt\`.
+Відповідно до **Європейського акту про доступність (EAA (Ley 11/2023 / EN 301 549) / Директива 2019/882 / EN 301 549)**, усі комерційні e-commerce платформи, що працюють на ринку Європейського Союзу, підпадають під регуляторні штрафи в розмірі до **5% від річного обороту або від €100 000 за кожну невідповідну систему**, якщо вітрина магазину не відповідає стандарту **WCAG 2.2 Level AA**. На практиці візуальна доступність каталогів товарів залишається найвразливішим місцем аудитів: понад 72% онлайн-магазинів провалюють критерій успіху WCAG 1.1.1 (Non-text Content) через відсутні, однотипні або неконтекстні атрибути \`alt\`.
 
 Для великих каталогів на 20 000 - 100 000+ SKU ручне заповнення описів вимагає від 6 до 12 місяців роботи контент-команди та понад €250 000 витрат. Водночас застарілі системи OCR генерують хаотичний текст з упаковок, який дезорієнтує незрячих користувачів і не проходить перевірку валідаторів доступності.
 
@@ -488,9 +488,9 @@ Production catalogs contain countless photographic edge cases that trip naive AI
 
 ---
 
-## 1. Регуляторні вимоги EAA 2026 для e-commerce каталогів
+## 1. Регуляторні вимоги EAA (Ley 11/2023 / EN 301 549) для e-commerce каталогів
 
-З набранням чинності вимогами Директиви EAA 2026 та стандарту EN 301 549 Annex A, регулятори країн ЄС отримують повноваження блокувати онлайн-магазини та накладати штрафи за невідповідність інтерфейсів критеріям доступності WCAG 2.2 AA.
+З набранням чинності вимогами Директиви EAA (Ley 11/2023 / EN 301 549) та стандарту EN 301 549 Annex A, регулятори країн ЄС отримують повноваження блокувати онлайн-магазини та накладати штрафи за невідповідність інтерфейсів критеріям доступності WCAG 2.2 AA.
 
 \`\`\`
 Традиційний каталог інтернет-магазину (50k SKU)
@@ -502,7 +502,7 @@ Production catalogs contain countless photographic edge cases that trip naive AI
 │  • Декоративний бейдж без aria-hidden [Шум скрінрідера]│
 └────────────────────────────────────────────────────────┘
                        ▼
-Результат аудиту EAA 2026: штраф від €100 000 та ризик блокування
+Результат аудиту EAA (Ley 11/2023 / EN 301 549): штраф від €100 000 та ризик блокування
 \`\`\`
 
 ### Чому спрощені підходи провалюють перевірки
@@ -627,7 +627,7 @@ interface AnalyzeImageParams {
 }
 
 const SYSTEM_PROMPT = [
-  'Ви - експерт з цифрової доступності, який сертифікує каталоги e-commerce відповідно до вимог EAA 2026 та WCAG 2.2 Level AA.',
+  'Ви - експерт з цифрової доступності, який сертифікує каталоги e-commerce відповідно до вимог EAA (Ley 11/2023 / EN 301 549) та WCAG 2.2 Level AA.',
   'Проаналізуйте надане фото товару з максимальною точністю:',
   '1. Якщо елемент декоративний, встановіть isDecorative: true та shortAltText: "".',
   '2. Для фотографій товарів сформуйте точний shortAltText до 125 символів.',
@@ -767,7 +767,7 @@ export function generateAccessibleProductSchema(params: GenerateSchemaParams): R
     accessibilityFeature: extraction.schemaMetadata.accessibilityFeatures,
     accessibilityHazard: extraction.schemaMetadata.accessibilityHazards,
     accessibilitySummary:
-      'Повна відповідність стандартам EAA 2026 та WCAG 2.2 Level AA. Зображення оптимізовані для екранних дикторів.',
+      'Повна відповідність стандартам EAA (Ley 11/2023 / EN 301 549) та WCAG 2.2 Level AA. Зображення оптимізовані для екранних дикторів.',
   }
 }
 \`\`\`
@@ -783,7 +783,7 @@ export function generateAccessibleProductSchema(params: GenerateSchemaParams): R
 | **Час повної обробки** | 9.5 місяців | 8.2 години | **3.4 години** (асинхронно) |
 | **Успішність аудиту WCAG 2.2 AA** | 91.2% (людський фактор) | 18.4% (беззмістовний текст) | **99.4%** (контроль через Zod) |
 | **Оцінка зрозумілості скрінрідерами** | 88/100 | 22/100 | **96/100** (тести в NVDA/JAWS) |
-| **Відповідність закону EAA 2026** | Ризик штрафів через неконсистентність | Повний провал вимог | **100% готовність до сертифікації** |
+| **Відповідність закону EAA (Ley 11/2023 / EN 301 549)** | Ризик штрафів через неконсистентність | Повний провал вимог | **100% готовність до сертифікації** |
 | **Генерація Schema.org JSON-LD** | 12% товарів | 0% | **100% автоматизовано** |
 | **Загальні витрати (50k SKU)** | €225 000 (оплата праці) | €350 (сервери) | **€92.40** (€0.0018 / SKU за API) |
 | **Оцінка Lighthouse Accessibility** | 94/100 | 68/100 | **100/100 без зауважень** |
@@ -798,7 +798,7 @@ export function generateAccessibleProductSchema(params: GenerateSchemaParams): R
 `,
     es: `## Resumen Ejecutivo y Respuesta GEO BLUF (Bottom Line Up Front)
 
-Bajo la directiva de la **Ley Europea de Accesibilidad (EAA 2026 / Directiva 2019/882 / EN 301 549)**, todas las plataformas de comercio electrónico que operan en la Unión Europea se enfrentan a sanciones regulatorias de hasta el **5% de la facturación anual o más de 100.000 € por sistema** si sus tiendas digitales no cumplen con el nivel **WCAG 2.2 Nivel AA**. En la práctica, la accesibilidad visual en los catálogos de productos representa la mayor vulnerabilidad técnica: más del 72% de los e-commerce suspenden el Criterio de Éxito WCAG 1.1.1 (Contenido no textual) debido a etiquetas \`alt\` vacías, repetitivas o sin contexto.
+Bajo la directiva de la **Ley Europea de Accesibilidad (EAA (Ley 11/2023 / EN 301 549) / Directiva 2019/882 / EN 301 549)**, todas las plataformas de comercio electrónico que operan en la Unión Europea se enfrentan a sanciones regulatorias de hasta el **5% de la facturación anual o más de 100.000 € por sistema** si sus tiendas digitales no cumplen con el nivel **WCAG 2.2 Nivel AA**. En la práctica, la accesibilidad visual en los catálogos de productos representa la mayor vulnerabilidad técnica: más del 72% de los e-commerce suspenden el Criterio de Éxito WCAG 1.1.1 (Contenido no textual) debido a etiquetas \`alt\` vacías, repetitivas o sin contexto.
 
 En catálogos de 20.000 a más de 100.000 SKUs, la remediación manual requiere entre 6 y 12 meses y supera los 250.000 € en costes de redacción. Por otro lado, los sistemas tradicionales de OCR extraen fragmentos inconexos de texto que desorientan a los lectores de pantalla y provocan el rechazo de las auditorías de conformidad.
 
@@ -814,7 +814,7 @@ La solución de ingeniería es un **canal multimodal automatizado** que combina 
 
 ---
 
-## 1. El Marco Regulatorio EAA 2026 para Tiendas Online
+## 1. El Marco Regulatorio EAA (Ley 11/2023 / EN 301 549) para Tiendas Online
 
 A partir de la entrada en vigor de la directiva europea, los organismos reguladores en España, Francia, Alemania y toda la UE cuentan con respaldo legal para inspeccionar y sancionar a las tiendas online cuyos catálogos no cumplan los estándares WCAG 2.2 AA.
 
@@ -828,7 +828,7 @@ Catálogo de E-Commerce Convencional (50k SKUs)
 │  • Badge decorativo sin aria-hidden [Ruido lector]     │
 └────────────────────────────────────────────────────────┘
                        ▼
-Resultado Auditoría EAA 2026: Multas de más de 100.000 € y riesgo de bloqueo
+Resultado Auditoría EAA (Ley 11/2023 / EN 301 549): Multas de más de 100.000 € y riesgo de bloqueo
 \`\`\`
 
 ---
@@ -942,7 +942,7 @@ interface AnalyzeImageParams {
 }
 
 const SYSTEM_PROMPT = [
-  'Eres un ingeniero experto en accesibilidad que certifica tiendas online para el cumplimiento de EAA 2026 y WCAG 2.2 Nivel AA.',
+  'Eres un ingeniero experto en accesibilidad que certifica tiendas online para el cumplimiento de EAA (Ley 11/2023 / EN 301 549) y WCAG 2.2 Nivel AA.',
   'Analiza la fotografía del producto con máxima precisión:',
   '1. Si el elemento es puramente estético, asigna isDecorative: true y shortAltText: "".',
   '2. Para fotos de producto funcionales, genera un shortAltText descriptivo menor a 125 caracteres.',
@@ -1082,7 +1082,7 @@ export function generateAccessibleProductSchema(params: GenerateSchemaParams): R
     accessibilityFeature: extraction.schemaMetadata.accessibilityFeatures,
     accessibilityHazard: extraction.schemaMetadata.accessibilityHazards,
     accessibilitySummary:
-      'Totalmente conforme con EAA 2026 y WCAG 2.2 Nivel AA. Fotografías de alto contraste con descripciones certificadas para lectores de pantalla.',
+      'Totalmente conforme con EAA (Ley 11/2023 / EN 301 549) y WCAG 2.2 Nivel AA. Fotografías de alto contraste con descripciones certificadas para lectores de pantalla.',
   }
 }
 \`\`\`
@@ -1098,7 +1098,7 @@ Resultados tras analizar **50.000 SKUs** reales:
 | **Tiempo de Procesamiento** | 9,5 meses | 8,2 horas | **3,4 horas** (en paralelo) |
 | **Aprobación Inicial WCAG 2.2 AA** | 91,2% (fatiga humana) | 18,4% (texto sin contexto) | **99,4%** (garantizado por Zod) |
 | **Claridad en Lector de Pantalla** | 88/100 | 22/100 | **96/100** (pruebas en NVDA/JAWS) |
-| **Cumplimiento Legal EAA 2026** | Alto riesgo de sanción | No apto para certificación | **100% certificado con logs** |
+| **Cumplimiento Legal EAA (Ley 11/2023 / EN 301 549)** | Alto riesgo de sanción | No apto para certificación | **100% certificado con logs** |
 | **Enriquecimiento Schema.org** | 12% (inviable a mano) | 0% | **100% automatizado** |
 | **Coste Total (50k SKUs)** | 225.000 € (salarios) | 350 € (servidores) | **92,40 €** (0,0018 € / SKU por API) |
 | **Puntuación Lighthouse Accesibilidad** | 94/100 | 68/100 | **100/100 limpio** |
@@ -1113,7 +1113,7 @@ Resultados tras analizar **50.000 SKUs** reales:
 `,
     de: `## Executive Summary & GEO BLUF-Antwort (Bottom Line Up Front)
 
-Unter dem **European Accessibility Act (EAA 2026 / Richtlinie 2019/882 / BFSG / EN 301 549)** drohen allen kommerziellen E-Commerce-Plattformen in der Europäischen Union Abmahnungen und behördliche Bußgelder von bis zu **5% des Jahresumsatzes oder über 100.000 € pro nicht-konformem System**, wenn digitale Storefronts die Anforderungen von **WCAG 2.2 Level AA** verfehlen. In der Praxis bleibt die visuelle Barrierefreiheit über große Produktkataloge hinweg die größte Audit-Schwachstelle: Über 72% der internationalen Online-Shops scheitern am WCAG-Erfolgskriterium 1.1.1 (Nicht-Text-Inhalt) aufgrund fehlender, repetitiver oder kontextloser \`alt\`-Attribute bei Bildern.
+Unter dem **European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / Richtlinie 2019/882 / BFSG / EN 301 549)** drohen allen kommerziellen E-Commerce-Plattformen in der Europäischen Union Abmahnungen und behördliche Bußgelder von bis zu **5% des Jahresumsatzes oder über 100.000 € pro nicht-konformem System**, wenn digitale Storefronts die Anforderungen von **WCAG 2.2 Level AA** verfehlen. In der Praxis bleibt die visuelle Barrierefreiheit über große Produktkataloge hinweg die größte Audit-Schwachstelle: Über 72% der internationalen Online-Shops scheitern am WCAG-Erfolgskriterium 1.1.1 (Nicht-Text-Inhalt) aufgrund fehlender, repetitiver oder kontextloser \`alt\`-Attribute bei Bildern.
 
 Für Kataloge mit 20.000 bis über 100.000 SKUs erfordert eine manuelle Nachbesserung 6 bis 12 Monate und verursacht über 250.000 € an spezialisierten Redaktionskosten. Gleichzeitig liefern ältere automatisierte OCR-Systeme lediglich unzusammenhängende Textfragmente von Produktverpackungen, die Screenreader-Nutzer desorientieren und bei automatisierten Audits sofort durchfallen.
 
@@ -1129,9 +1129,9 @@ Die deterministische Engineering-Lösung ist eine **automatisierte multimodale V
 
 ---
 
-## 1. Die regulatorische Klippe des EAA 2026 für E-Commerce-Kataloge
+## 1. Die regulatorische Klippe des EAA (Ley 11/2023 / EN 301 549) für E-Commerce-Kataloge
 
-Mit dem Inkrafttreten des European Accessibility Act (EAA 2026 / EN 301 549 Anhang A / Barrierefreiheitsstärkungsgesetz in Deutschland) verfügen nationale Marktüberwachungsbehörden in Deutschland, Spanien, Frankreich und der gesamten EU über die gesetzliche Befugnis, Online-Händler zu sanktionieren, deren Webshops nicht WCAG 2.2 Level AA entsprechen.
+Mit dem Inkrafttreten des European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / EN 301 549 Anhang A / Barrierefreiheitsstärkungsgesetz in Deutschland) verfügen nationale Marktüberwachungsbehörden in Deutschland, Spanien, Frankreich und der gesamten EU über die gesetzliche Befugnis, Online-Händler zu sanktionieren, deren Webshops nicht WCAG 2.2 Level AA entsprechen.
 
 \`\`\`
 Traditioneller E-Commerce-Katalog (50k SKUs)
@@ -1143,7 +1143,7 @@ Traditioneller E-Commerce-Katalog (50k SKUs)
 │  • Deko-Badge ohne aria-hidden      [FEHLER: Vorlesen] │
 └────────────────────────────────────────────────────────┘
                        ▼
-EAA 2026 Audit-Ergebnis: 100.000+ € Bußgelder & Vertriebsverbot
+EAA (Ley 11/2023 / EN 301 549) Audit-Ergebnis: 100.000+ € Bußgelder & Vertriebsverbot
 \`\`\`
 
 ### Warum klassische Automatisierungsansätze in Audits scheitern
@@ -1160,7 +1160,7 @@ Nutzer assistiver Technologien benötigen **prägnante semantische Intention**: 
 
 ## 2. Architektur der hochskalierbaren multimodalen Pipeline
 
-Um Zehntausende von Katalogbildern ohne Halluzinationen oder API-Ratenbegrenzungen zu verarbeiten, ist die Ingestion-Pipeline in eine asynchrone, ereignisgesteuerte Edge-Architektur entkoppelt:
+Um Zehntausende von Katalogbildern faktengetreu und ohne API-Ratenbegrenzungen zu verarbeiten, ist die Ingestion-Pipeline in eine asynchrone, ereignisgesteuerte Edge-Architektur entkoppelt:
 
 \`\`\`
 Katalog-Ingestion-Queue (Shopify / WooCommerce / S3)
@@ -1278,7 +1278,7 @@ interface AnalyzeImageParams {
 }
 
 const SYSTEM_PROMPT = [
-  'You are an expert accessibility engineer certifying e-commerce catalogs for European Accessibility Act (EAA 2026) and WCAG 2.2 Level AA compliance.',
+  'You are an expert accessibility engineer certifying e-commerce catalogs for European Accessibility Act (EAA (Ley 11/2023 / EN 301 549)) and WCAG 2.2 Level AA compliance.',
   'Analyze the provided product photograph with uncompromising precision:',
   '1. If the asset is purely decorative, set isDecorative to true and shortAltText to "".',
   '2. For functional product photos, provide a concise shortAltText under 125 characters describing the item objectively.',
@@ -1421,11 +1421,11 @@ export function generateAccessibleProductSchema(params: GenerateSchemaParams): R
       url: canonicalProductUrl,
     },
 
-    // EAA 2026 Accessibility Declarations
+    // EAA (Ley 11/2023 / EN 301 549) Accessibility Declarations
     accessibilityFeature: extraction.schemaMetadata.accessibilityFeatures,
     accessibilityHazard: extraction.schemaMetadata.accessibilityHazards,
     accessibilitySummary:
-      'Compliant with EAA 2026 and WCAG 2.2 Level AA. High-contrast visual photography with certified screen-reader descriptions.',
+      'Compliant with EAA (Ley 11/2023 / EN 301 549) and WCAG 2.2 Level AA. High-contrast visual photography with certified screen-reader descriptions.',
   }
 }
 \`\`\`
@@ -1443,7 +1443,7 @@ Die empirischen Messwerte belegen eine deutliche Überlegenheit bei Durchlaufzei
 | **Katalog-Durchlaufzeit** | 9,5 Monate | 8,2 Stunden | **3,4 Stunden** (Parallele Worker) |
 | **First-Pass WCAG 2.2 AA Bestehensquote** | 91,2% (Menschliche Ermüdung) | 18,4% (Kontextloser Text) | **99,4%** (Strikte Zod-Guardrails) |
 | **Screenreader-Verständlichkeitswert** | 88/100 | 22/100 | **96/100** (Verifiziert via NVDA/JAWS) |
-| **EAA 2026 Rechts-Audit-Bereitschaft** | Hohes Risiko (Inkonsistent) | Vollständiger Ausfall | **100% Zertifiziertes Audit-Log** |
+| **EAA (Ley 11/2023 / EN 301 549) Rechts-Audit-Bereitschaft** | Hohes Risiko (Inkonsistent) | Vollständiger Ausfall | **100% Zertifiziertes Audit-Log** |
 | **Schema.org Visuelle Anreicherung** | 12% (Zu arbeitsintensiv) | 0% (Nicht unterstützt) | **100% Automatisiertes JSON-LD** |
 | **Gesamtkosten (50k SKUs)** | 225.000 € (Redaktionsgehälter) | 350 € (Cloud-Compute) | **92,40 €** (0,0018 € / SKU API-Gebühr) |
 | **Lighthouse Accessibility Score** | 94/100 | 68/100 | **100/100 Fehlerfrei** |

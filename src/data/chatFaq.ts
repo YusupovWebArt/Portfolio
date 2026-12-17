@@ -71,39 +71,39 @@ export const FAQ: FaqItem[] = [
     ],
     answer:
       'Artur Yusupov is a results-driven **Senior Full-Stack Web Engineer**, **WordPress / Headless CMS Architect**, **Technical SEO & GEO Specialist**, and **AI-Augmented Software Engineer** with **5+ years of commercial experience** and **71+ delivered projects**, currently based in **Seville, Spain**.\n\n' +
-      '- **AI-First Engineering Edge**: Integrates **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)**, and **Model Context Protocol (MCP)** into a strict **Spec-Driven Development (SDD) + Test-Driven Development (TDD)** lifecycle, increasing feature velocity by **35%+** (and up to **3x** on complex refactoring) with zero hallucinations.\n' +
+      '- **AI-First Engineering Edge**: Integrates **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)**, and **Model Context Protocol (MCP)** into a strict **Spec-Driven Development (SDD) + Test-Driven Development (TDD)** lifecycle, increasing feature velocity by **35%+** (and up to **3x** on complex refactoring) with context-grounded verification.\n' +
       '- **Commercial Career**: Solopreneur & Solo Product Engineer (`2025 - Present`), Fullstack Developer & Technical SEO Specialist at **Frontdeskhelpers** (`2021 - 2026`, US & EU clients), Frontend Developer at **Agenturro** (`2020 - 2021`), and 50+ freelance/e-commerce platforms delivered on Upwork & Freelancehunt (`2016 - 2024`).\n' +
       '- **Personal Flagship Products**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Interactive full-stack engineering platform built with Next.js 16, React 19, native Rust MDX-RS compilation (1,135+ lessons compiled in 78s), in-browser WASM WordPress Playground (PHP 8.4 + SQLite VFS), AI interview & outage simulators, Google NotebookLM audio synthesis, and Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Food composition calculator, meal builder & EU 1169/2011 / US FDA nutrition label studio built on Headless WordPress, Next.js 16 App Router, React 19, Supabase, local-first IndexedDB, and Express API (USDA/CIQUAL/OFF) across 11 dietary frameworks.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-locale enterprise platform pre-rendering 519 static SSG pages with this autonomous Hybrid RAG engine and strict WCAG 2.2 AA / EAA 2026 compliance.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-locale enterprise platform pre-rendering 536 static SSG pages with this autonomous Hybrid RAG engine and strict WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) compliance.\n' +
       '- **Education & Languages**: Bachelor\'s & Master\'s Degree in Computer Systems, Web Engineering & Information Security (**VNTU, Ukraine**). Languages: **English (B2 Upper-Intermediate)**, **Spanish (B1 Intermediate)**, **Ukrainian & Russian (Native/Fluent)**.',
     answerUa:
       'Артур Юсупов - орієнтований на результат **Senior Full-Stack веб-інженер**, **архітектор WordPress / Headless CMS**, **фахівець із технічного SEO та GEO** та **AI-Augmented Software Engineer** із **понад 5 роками комерційного досвіду** та **71+ реалізованим проєктом**, який проживає в **Севільї (Іспанія)**.\n\n' +
-      '- **AI-First інженерна перевага**: Системно інтегрує **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** та **Model Context Protocol (MCP)** у суворий цикл **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**, підвищуючи швидкість розробки фіч на **35%+** (і до **3x** при рефакторингу) без галюцинацій.\n' +
+      '- **AI-First інженерна перевага**: Системно інтегрує **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** та **Model Context Protocol (MCP)** у суворий цикл **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**, підвищуючи швидкість розробки фіч на **35%+** (і до **3x** при рефакторингу) із верифікацією за специфікацією.\n' +
       '- **Комерційна кар\'єра**: Solopreneur & Solo Product Engineer (`2025 - дотепер`), Fullstack Developer & Technical SEO Specialist у **Frontdeskhelpers** (`2021 - 2026`, клієнти зі США та ЄС), Frontend Developer в **Agenturro** (`2020 - 2021`) та 50+ проєктів під ключ на Upwork і Freelancehunt (`2016 - 2024`).\n' +
       '- **Власні флагманські продукти (Personal Projects)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Інтерактивна інженерна платформа на Next.js 16, React 19, нативному компіляторі Rust MDX-RS (1 135+ уроків за 78с), браузерній WASM WordPress-пісочниці (PHP 8.4 + SQLite VFS), AI-симуляторах співбесід і збоїв, Google NotebookLM та Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Калькулятор харчового складу, конструктор страв і студія харчових етикеток EU 1169/2011 та US FDA на Headless WordPress, Next.js 16 App Router, React 19, Supabase, локальному IndexedDB та Express API (USDA/CIQUAL/OFF) для 11 дієт.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-мовна enterprise-платформа (519 статичних SSG-сторінок) із цим автономним Hybrid RAG рушієм та стандартом WCAG 2.2 AA / EAA 2026.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-мовна enterprise-платформа (536 статичних SSG-сторінок) із цим автономним Hybrid RAG рушієм та стандартом WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549).\n' +
       '- **Освіта та мови**: Ступінь бакалавра та магістра з комп\'ютерних систем, веб-інженерії та інформаційної безпеки (**ВНТУ, Україна**). Мови: **англійська (B2 Upper-Intermediate)**, **іспанська (B1 Intermediate)**, **українська та російська (рідні/вільно)**.',
     answerEs:
       'Artur Yusupov es un **Ingeniero Web Full-Stack Senior**, **Arquitecto de WordPress / Headless CMS**, **Especialista en SEO Técnico y GEO** e **Ingeniero de Software potenciado por IA** con **más de 5 años de experiencia comercial** y **71+ proyectos entregados**, con sede en **Sevilla, España**.\n\n' +
-      '- **Ventaja competitiva AI-First**: Integra **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** y **Model Context Protocol (MCP)** en un ciclo estricto de **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**, aumentando la velocidad de entrega un **35%+** (y hasta **3x** en refactorización compleja) con cero alucinaciones.\n' +
+      '- **Ventaja competitiva AI-First**: Integra **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** y **Model Context Protocol (MCP)** en un ciclo estricto de **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**, aumentando la velocidad de entrega un **35%+** (y hasta **3x** en refactorización compleja) con verificación guiada por especificaciones.\n' +
       '- **Trayectoria profesional**: Solopreneur & Solo Product Engineer (`2025 - Presente`), Fullstack Developer & Technical SEO Specialist en **Frontdeskhelpers** (`2021 - 2026`, clientes de EE. UU. y Europa), Frontend Developer en **Agenturro** (`2020 - 2021`) y más de 50 proyectos en Upwork y Freelancehunt (`2016 - 2024`).\n' +
       '- **Proyectos Propios Destacados (Personal Projects)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Plataforma interactiva de ingeniería Full-Stack con Next.js 16, React 19, compilación nativa en Rust MDX-RS (1.135+ lecciones en 78s), sandbox WASM de WordPress en navegador (PHP 8.4 + SQLite VFS), simuladores de entrevistas y fallos con IA, Google NotebookLM y Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Calculadora de composición alimentaria, constructor de comidas y estudio de etiquetas UE 1169/2011 y US FDA con Headless WordPress, Next.js 16 App Router, React 19, Supabase, IndexedDB local-first y API Express (USDA/CIQUAL/OFF) para 11 marcos dietéticos.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Plataforma empresarial en 4 idiomas (519 páginas SSG) con este motor Hybrid RAG autónomo y cumplimiento WCAG 2.2 AA / EAA 2026.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Plataforma empresarial en 4 idiomas (536 páginas SSG) con este motor Hybrid RAG autónomo y cumplimiento WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549).\n' +
       '- **Educación e Idiomas**: Grado y Máster en Sistemas Informáticos, Ingeniería Web y Seguridad de la Información (**VNTU, Ucrania**). Idiomas: **Inglés (B2 Upper-Intermediate)**, **Español (B1 Intermedio)**, **Ucraniano y Ruso (Nativo/Fluido)**.',
     answerDe:
       'Artur Yusupov ist ein ergebnisorientierter **Senior Full-Stack Web Engineer**, **WordPress- / Headless-CMS-Architekt**, **Technical SEO & GEO Spezialist** sowie **AI-Augmented Software Engineer** mit **über 5 Jahren Berufserfahrung** und **71+ realisierten Projekten** mit Sitz in **Sevilla, Spanien**.\n\n' +
-      '- **AI-First Engineering-Vorsprung**: Integriert **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** und das **Model Context Protocol (MCP)** in einen strikten **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**-Zyklus und steigert die Entwicklungsgeschwindigkeit um **35%+** (bzw. bis zu **3x** bei komplexem Refactoring) ohne Halluzinationen.\n' +
+      '- **AI-First Engineering-Vorsprung**: Integriert **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** und das **Model Context Protocol (MCP)** in einen strikten **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**-Zyklus und steigert die Entwicklungsgeschwindigkeit um **35%+** (bzw. bis zu **3x** bei komplexem Refactoring) mit spezifikationsgestützter Verifikation.\n' +
       '- **Karriereverlauf**: Solopreneur & Solo Product Engineer (`2025 - Heute`), Fullstack Developer & Technical SEO Specialist bei **Frontdeskhelpers** (`2021 - 2026`, US- & EU-Kunden), Frontend Developer bei **Agenturro** (`2020 - 2021`) sowie 50+ Projekte auf Upwork & Freelancehunt (`2016 - 2024`).\n' +
       '- **Eigene Flagship-Produkte (Personal Projects)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Interaktive Full-Stack-Engineering-Plattform mit Next.js 16, React 19, nativer Rust MDX-RS-Kompilierung (1.135+ Lektionen in 78s), In-Browser WASM-WordPress-Sandbox (PHP 8.4 + SQLite VFS), KI-Interview- & Ausfall-Simulatoren, Google NotebookLM und Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Nährwertrechner, Mahlzeiten-Konfigurator und EU-1169/2011-/US-FDA-Etiketten-Studio auf Basis von Headless WordPress, Next.js 16 App Router, React 19, Supabase, Local-First-IndexedDB und Express-API (USDA/CIQUAL/OFF) für 11 Ernährungsmodelle.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-sprachige Enterprise-Plattform (519 statische SSG-Seiten) mit dieser autonomen Hybrid-RAG-Engine und WCAG 2.2 AA / EAA 2026-Konformität.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-sprachige Enterprise-Plattform (536 statische SSG-Seiten) mit dieser autonomen Hybrid-RAG-Engine und WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)-Konformität.\n' +
       '- **Ausbildung & Sprachen**: Bachelor- & Master-Abschluss in Computersystemen, Web-Engineering & Informationssicherheit (**VNTU, Ukraine**). Sprachen: **Englisch (B2 Upper-Intermediate)**, **Spanisch (B1 Mittelstufe)**, **Ukrainisch & Russisch (Muttersprache)**.',
   },
   {
@@ -138,11 +138,11 @@ export const FAQ: FaqItem[] = [
       '- **Modern Frontend & Full-Stack Engine**: **React 19**, **Next.js 16** (App Router, React Server Components, Server Actions, Turbopack, SSG/ISR), **TypeScript 5.9+** (strict zero-any), **JavaScript (ES6+)**, **Tailwind CSS v4**, **View Transitions API**, Bootstrap, semantic HTML5, and BEM.\n' +
       '- **AI Engineering, Hybrid RAG & Native Runtimes**: Custom **Hybrid RAG** pipelines (Okapi BM25 + Damerau-Levenshtein fuzzy search + TF-IDF cosine vector similarity), **Vercel AI SDK v7** (streaming & Generative UI tool calling), native **Rust MDX-RS** compilation, in-browser **WebAssembly (WASM)** sandboxes (PHP 8.4 + SQLite VFS), **Google NotebookLM / Gemini** research synthesis, and **Spec-Driven AI Development (SDD + TDD)** with **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)**, and **MCP**.\n' +
       '- **WordPress, Headless CMS & E-Commerce**: **OOP PHP 8.x** (PSR-12, WordPress Coding Standards / WPCS compliant), decoupled **Headless WordPress** with HMAC-SHA256 webhook revalidation (`revalidateTag`), **WPGraphQL**, **REST API**, custom **React Gutenberg blocks**, bespoke themes/plugins from scratch (zero bloated builders), **ACF Pro**, **WooCommerce** (Enterprise HPOS + Redis Object Cache), and **Shopify Liquid**.\n' +
-      '- **Backend, Cloud, SEO/GEO & Compliance**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, real-time gamification), **Node.js**, **MySQL query optimization**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, sub-second **Core Web Vitals** (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA 2026**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)**, and **Server-Side Tracking (`sGTM`)**.\n\n' +
+      '- **Backend, Cloud, SEO/GEO & Compliance**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, real-time gamification), **Node.js**, **MySQL query optimization**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, sub-second **Core Web Vitals** (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)**, and **Server-Side Tracking (`sGTM`)**.\n\n' +
       '### Cutting-Edge Stack in My Personal Flagship Products:\n' +
       '1. **Fullstack AI Lab** (`fullstackailab.com`) - Interactive full-stack engineering platform built with **Next.js 16**, **React 19**, native **Rust MDX-RS** compilation (1,135+ interactive lessons compiled in 78s), in-browser **WASM WordPress playground**, AI interview & outage simulators, **Google NotebookLM** audio prompt engine, and **Supabase RLS** gamification.\n' +
       '2. **Unitrition** (`unitrition.info`) - Full-stack food composition calculator, meal builder & EU 1169/2011 / US FDA nutrition label studio built with **Headless WordPress**, **Next.js 16 App Router**, **React 19**, **Supabase**, local-first **IndexedDB**, and **Express API** (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) across 11 balanced dietary frameworks.\n' +
-      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Enterprise 4-locale platform pre-rendering 519 static pages with an autonomous **Hybrid RAG AI assistant**, **Generative UI** cards, and strict **WCAG 2.2 AA** compliance.\n' +
+      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Enterprise 4-locale platform pre-rendering 536 static pages with an autonomous **Hybrid RAG AI assistant**, **Generative UI** cards, and strict **WCAG 2.2 AA** compliance.\n' +
       '4. **My React Portfolio Website** - High-performance SPA/PWA built with **React 19**, **TypeScript**, **Tailwind CSS v4**, **View Transitions API**, and a 29-spec **Vitest TDD** suite.\n\n' +
       'Explore the interactive case study cards for my personal flagship projects below:',
     answerUa:
@@ -150,11 +150,11 @@ export const FAQ: FaqItem[] = [
       '- **Сучасний Frontend та Full-Stack ядро**: **React 19**, **Next.js 16** (App Router, React Server Components, Server Actions, Turbopack, SSG/ISR), **TypeScript 5.9+** (strict zero-any), **JavaScript (ES6+)**, **Tailwind CSS v4**, **View Transitions API**, Bootstrap, семантичний HTML5 та BEM.\n' +
       '- **AI-інженерія, Hybrid RAG та нативні рантайми**: Кастомні пайплайни **Hybrid RAG** (Okapi BM25 + нечіткий пошук Дамерау-Левенштейна + косинусна векторна подібність TF-IDF), **Vercel AI SDK v7** (стримінг та Generative UI tool calling), нативна компіляція **Rust MDX-RS**, браузерні **WebAssembly (WASM)** пісочниці (PHP 8.4 + SQLite VFS), **Google NotebookLM / Gemini**, а також **Spec-Driven AI Development (SDD + TDD)** із **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** та **MCP**.\n' +
       '- **WordPress, Headless CMS та E-Commerce**: **OOP PHP 8.x** (стандарти PSR-12 та WordPress Coding Standards / WPCS), декаплена архітектура **Headless WordPress** із HMAC-SHA256 вебхуками (`revalidateTag`), **WPGraphQL**, **REST API**, кастомні **React Gutenberg-блоки**, розробка тем і плагінів з нуля (без важких конструкторів), **ACF Pro**, **WooCommerce** (Enterprise HPOS + Redis Object Cache) та **Shopify Liquid**.\n' +
-      '- **Backend, Cloud, SEO/GEO та стандарти**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, гейміфікація), **Node.js**, оптимізація запитів **MySQL**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, субсекундні **Core Web Vitals** (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA 2026**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)** та **Server-Side Tracking (`sGTM`)**.\n\n' +
+      '- **Backend, Cloud, SEO/GEO та стандарти**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, гейміфікація), **Node.js**, оптимізація запитів **MySQL**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, субсекундні **Core Web Vitals** (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)** та **Server-Side Tracking (`sGTM`)**.\n\n' +
       '### Передові технології у моїх власних флагманських проєктах (Personal Projects):\n' +
       '1. **Fullstack AI Lab** (`fullstackailab.com`) - Інтерактивна інженерна освітня платформа на **Next.js 16**, **React 19**, нативному компіляторі **Rust MDX-RS** (1 135+ інтерактивних уроків зі збіркою за 78 секунд), браузерній **WASM WordPress-пісочниці**, симуляторах відмов та AI-співбесід, інтеграції **Google NotebookLM** і гейміфікації на **Supabase RLS**.\n' +
       '2. **Unitrition** (`unitrition.info`) - Повнофункціональний калькулятор харчового складу, конструктор страв та студія етикеток EU 1169/2011 і US FDA на базі **Headless WordPress**, **Next.js 16 App Router**, **React 19**, **Supabase**, локального **IndexedDB** та **Express API** (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) для 11 дієтичних фреймворків.\n' +
-      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Enterprise-платформа на 4 мови (519 статичних SSG-сторінок) із автономним **Hybrid RAG AI-асистентом**, картками **Generative UI** та стандартом **WCAG 2.2 AA**.\n' +
+      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Enterprise-платформа на 4 мови (536 статичних SSG-сторінок) із автономним **Hybrid RAG AI-асистентом**, картками **Generative UI** та стандартом **WCAG 2.2 AA**.\n' +
       '4. **My React Portfolio Website** - Високопродуктивний SPA/PWA застосунок на **React 19**, **TypeScript**, **Tailwind CSS v4**, **View Transitions API** та **Vitest TDD**.\n\n' +
       'Нижче представлені інтерактивні картки моїх флагманських проєктів із переходом до детальних кейсів:',
     answerEs:
@@ -162,11 +162,11 @@ export const FAQ: FaqItem[] = [
       '- **Core Frontend y Full-Stack Moderno**: **React 19**, **Next.js 16** (App Router, React Server Components, Server Actions, Turbopack, SSG/ISR), **TypeScript 5.9+** (strict zero-any), **JavaScript (ES6+)**, **Tailwind CSS v4**, **View Transitions API**, Bootstrap, HTML5 semántico y BEM.\n' +
       '- **Ingeniería de IA, Hybrid RAG y Runtimes Nativos**: Pipelines propios de **Hybrid RAG** (Okapi BM25 + búsqueda difusa Damerau-Levenshtein + similitud vectorial de coseno TF-IDF), **Vercel AI SDK v7** (streaming y Generative UI tool calling), compilación nativa en **Rust MDX-RS**, sandboxes **WebAssembly (WASM)** en navegador (PHP 8.4 + SQLite VFS), **Google NotebookLM / Gemini** y **Spec-Driven AI Development (SDD + TDD)** con **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** y **MCP**.\n' +
       '- **WordPress Enterprise, Headless CMS y E-Commerce**: **OOP PHP 8.x** (PSR-12 y WordPress Coding Standards / WPCS), **Headless WordPress** con webhooks HMAC-SHA256 (`revalidateTag`), **WPGraphQL**, **REST API**, bloques **Gutenberg en React** a medida, temas y plugins desde cero (sin constructores pesados), **ACF Pro**, **WooCommerce** (Enterprise HPOS + Redis Object Cache) y **Shopify Liquid**.\n' +
-      '- **Backend, Cloud, SEO/GEO y Normativa**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, gamificación), **Node.js**, optimización **MySQL**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, **Core Web Vitals** subsegundo (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA 2026**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)** y **Server-Side Tracking (`sGTM`)**.\n\n' +
+      '- **Backend, Cloud, SEO/GEO y Normativa**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, gamificación), **Node.js**, optimización **MySQL**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, **Core Web Vitals** subsegundo (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)** y **Server-Side Tracking (`sGTM`)**.\n\n' +
       '### Tecnologías de Vanguardia en Mis Proyectos Propios (Personal Projects):\n' +
       '1. **Fullstack AI Lab** (`fullstackailab.com`) - Plataforma educativa interactiva de ingeniería Full-Stack con **Next.js 16**, **React 19**, compilador nativo **Rust MDX-RS** (1.135+ lecciones compiladas en 78s), sandbox **WASM de WordPress** en navegador, simuladores de fallos y entrevistas con IA, **Google NotebookLM** y gamificación en **Supabase RLS**.\n' +
       '2. **Unitrition** (`unitrition.info`) - Calculadora full-stack de composición alimentaria, constructor de comidas y estudio de etiquetas UE 1169/2011 y US FDA con **Headless WordPress**, **Next.js 16 App Router**, **React 19**, **Supabase**, **IndexedDB** local-first y **API Express** (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) para 11 marcos dietéticos.\n' +
-      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Plataforma empresarial en 4 idiomas (519 páginas SSG) con **asistente IA Hybrid RAG autónomo**, tarjetas **Generative UI** y accesibilidad **WCAG 2.2 AA**.\n' +
+      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Plataforma empresarial en 4 idiomas (536 páginas SSG) con **asistente IA Hybrid RAG autónomo**, tarjetas **Generative UI** y accesibilidad **WCAG 2.2 AA**.\n' +
       '4. **My React Portfolio Website** - Aplicación SPA/PWA de alto rendimiento con **React 19**, **TypeScript**, **Tailwind CSS v4**, **View Transitions API** y suite **Vitest TDD**.\n\n' +
       'Explora a continuación las tarjetas interactivas de mis proyectos propios destacados:',
     answerDe:
@@ -174,11 +174,11 @@ export const FAQ: FaqItem[] = [
       '- **Moderner Frontend- & Full-Stack-Kern**: **React 19**, **Next.js 16** (App Router, React Server Components, Server Actions, Turbopack, SSG/ISR), **TypeScript 5.9+** (strict zero-any), **JavaScript (ES6+)**, **Tailwind CSS v4**, **View Transitions API**, Bootstrap, semantisches HTML5 und BEM.\n' +
       '- **KI-Engineering, Hybrid RAG & Native Runtimes**: Maßgeschneiderte **Hybrid-RAG-Pipelines** (Okapi BM25 + fehlertolerante Damerau-Levenshtein-Suche + TF-IDF-Kosinus-Vektorähnlichkeit), **Vercel AI SDK v7** (Streaming & Generative UI Tool Calling), native **Rust MDX-RS**-Kompilierung, In-Browser **WebAssembly (WASM)**-Sandboxes (PHP 8.4 + SQLite VFS), **Google NotebookLM / Gemini** sowie **Spec-Driven AI Development (SDD + TDD)** mit **Claude Code**, **Google Antigravity**, **Cursor**, **Devin (Windsurf)** und **MCP**.\n' +
       '- **Enterprise WordPress, Headless CMS & E-Commerce**: **OOP PHP 8.x** (PSR-12 & WordPress Coding Standards / WPCS), entkoppeltes **Headless WordPress** mit HMAC-SHA256-Webhooks (`revalidateTag`), **WPGraphQL**, **REST API**, individuelle **React-Gutenberg-Blöcke**, Themes/Plugins von Grund auf (ohne schwere Page-Builder), **ACF Pro**, **WooCommerce** (Enterprise HPOS + Redis Object Cache) und **Shopify Liquid**.\n' +
-      '- **Backend, Cloud, SEO/GEO & Compliance**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, Echtzeit-Gamification), **Node.js**, **MySQL-Query-Optimierung**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, Sub-Sekunden **Core Web Vitals** (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA 2026**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)** und **Server-Side Tracking (`sGTM`)**.\n\n' +
+      '- **Backend, Cloud, SEO/GEO & Compliance**: **Supabase** (PostgreSQL, Row-Level Security / RLS, OAuth, Echtzeit-Gamification), **Node.js**, **MySQL-Query-Optimierung**, **USDA FoodData Central API**, **AWS Cloud** (EC2, S3, CloudFront, Route 53, WAFv2), **Cloudflare Workers**, **Docker**, Sub-Sekunden **Core Web Vitals** (`LCP < 1.2s`, `INP < 50ms`, `CLS < 0.02`), **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)**, **Generative Engine Optimization (GEO - `llms.txt`, `AI.json`, JSON-LD `@graph`)** und **Server-Side Tracking (`sGTM`)**.\n\n' +
       '### Spitzentechnologien in meinen eigenen Flagship-Projekten (Personal Projects):\n' +
       '1. **Fullstack AI Lab** (`fullstackailab.com`) - Interaktive Full-Stack-Engineering-Plattform auf Basis von **Next.js 16**, **React 19**, nativer **Rust MDX-RS**-Kompilierung (1.135+ interaktive Lektionen in 78s kompiliert), In-Browser **WASM-WordPress-Sandbox**, KI-Interview- & Ausfall-Simulatoren, **Google NotebookLM** und **Supabase RLS**-Gamification.\n' +
       '2. **Unitrition** (`unitrition.info`) - Fullstack-Nährwertrechner, Mahlzeiten-Konfigurator und EU-1169/2011-/US-FDA-Etiketten-Studio mit **Headless WordPress**, **Next.js 16 App Router**, **React 19**, **Supabase**, Local-First-**IndexedDB** und **Express-API** (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) für 11 Ernährungsmodelle.\n' +
-      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-sprachige Enterprise-Plattform (519 statische SSG-Seiten) mit autonomem **Hybrid-RAG-KI-Assistenten**, **Generative UI**-Karten und **WCAG 2.2 AA**-Konformität.\n' +
+      '3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-sprachige Enterprise-Plattform (536 statische SSG-Seiten) mit autonomem **Hybrid-RAG-KI-Assistenten**, **Generative UI**-Karten und **WCAG 2.2 AA**-Konformität.\n' +
       '4. **My React Portfolio Website** - Hochperformante SPA/PWA mit **React 19**, **TypeScript**, **Tailwind CSS v4**, **View Transitions API** und **Vitest TDD**-Testsuite.\n\n' +
       'Entdecken Sie nachfolgend die interaktiven Fallstudienkarten meiner eigenen Flagship-Projekte:',
   },
@@ -224,7 +224,7 @@ export const FAQ: FaqItem[] = [
       '2. **Spec-Driven Development (SDD) & EARS**: Every feature starts with written engineering specifications under `specs/<feature>/` (`spec.md`, `plan.md`, `tasks.md`, `analysis.md`) using **EARS (Easy Approach to Requirements Syntax)**. Defining constraints and boundary conditions upfront prevents AI hallucinations.\n' +
       '3. **AI-Harness & Context Engineering**: Agents operate inside strict repository guardrails (`.specify/memory/constitution.md`, `AGENTS.md`, `DESIGN_SYSTEM.md`, `SECURITY.md`, `ARCHITECTURE.md`) and modular skills (`tdd-react`, `a11y-wcag22`, `perf-cwv`, `i18n-locales`, `seo-pseo`).\n' +
       '4. **TDD & Hybrid Verification Gates**: Every AI-assisted change must pass a **Red-Green-Refactor** loop (**Vitest** 230+ specs, **React Testing Library**, **Playwright + axe-core WCAG 2.2 AA**), characterization tests for legacy migrations, and strict `tsc --noEmit` (zero-`any`) + `eslint` + `pnpm audit` checks.\n' +
-      '5. **Custom Hybrid RAG Engineering**: I build production RAG engines - including this portfolio assistant indexing 71 projects & 47 engineering articles with Okapi BM25, Damerau-Levenshtein typo tolerance, TF-IDF cosine vector scoring, and Vercel AI SDK v7 Generative UI.\n' +
+      '5. **Custom Hybrid RAG Engineering**: I build production RAG engines - including this portfolio assistant indexing 71 projects & 52 engineering articles with Okapi BM25, Damerau-Levenshtein typo tolerance, TF-IDF cosine vector scoring, and Vercel AI SDK v7 Generative UI.\n' +
       '6. **Measurable Business ROI**: Increased overall team feature velocity by **35%+** at Frontdeskhelpers and accelerated complex multi-file refactoring and prototyping by up to **3x** with zero regressions.',
     answerUa:
       'Замість поверхневого автодоповнення коду ("vibe coding"), я вибудував дисциплінований **AI-First процес розробки (SDLC)**, що поєднує мультиагентні AI-інструменти, **Spec-Driven Development (SDD)**, **Test-Driven Development (TDD)** та **Autonomous Hybrid RAG**:\n\n' +
@@ -248,7 +248,7 @@ export const FAQ: FaqItem[] = [
       '2. **Spec-Driven Development (SDD) & EARS**: Jedes Feature beginnt mit einer schriftlichen Spezifikation unter `specs/<feature>/` (`spec.md`, `plan.md`, `tasks.md`, `analysis.md`) nach **EARS (Easy Approach to Requirements Syntax)**, um KI-Halluzinationen vorab auszuschließen.\n' +
       '3. **AI-Harness & Context Engineering**: Agenten arbeiten innerhalb strikter Repository-Leitplanken (`.specify/memory/constitution.md`, `AGENTS.md`, `DESIGN_SYSTEM.md`, `SECURITY.md`, `ARCHITECTURE.md`) und modularer Skills (`tdd-react`, `a11y-wcag22`, `perf-cwv`, `i18n-locales`, `seo-pseo`).\n' +
       '4. **TDD & Hybride Verifikation**: Jede Änderung durchläuft einen **Red-Green-Refactor**-Zyklus (**Vitest** mit 230+ Tests, **React Testing Library**, **Playwright + axe-core WCAG 2.2 AA**), Charakterisierungstests bei Legacy-Migrationen sowie `tsc --noEmit` (zero-`any`), `eslint` und `pnpm audit`.\n' +
-      '5. **Maßgeschneidertes Hybrid RAG**: Ich entwickle produktive RAG-Systeme - inklusive dieses Portfolio-Assistenten über 71 Projekte & 47 Fachartikel mit Okapi BM25, Damerau-Levenshtein-Fehlertoleranz, TF-IDF-Kosinusähnlichkeit und Vercel AI SDK v7 Generative UI.\n' +
+      '5. **Maßgeschneidertes Hybrid RAG**: Ich entwickle produktive RAG-Systeme - inklusive dieses Portfolio-Assistenten über 71 Projekte & 52 Fachartikel mit Okapi BM25, Damerau-Levenshtein-Fehlertoleranz, TF-IDF-Kosinusähnlichkeit und Vercel AI SDK v7 Generative UI.\n' +
       '6. **Messbarer Business-Impact**: Steigerung der Feature-Velocity um **35%+** bei Frontdeskhelpers und bis zu **3x schnellere Umsetzung** bei komplexem Multi-File-Refactoring ohne Regressionen.',
   },
   {
@@ -373,7 +373,7 @@ export const FAQ: FaqItem[] = [
       '- **Personal Flagship Products (Solopreneur & Product Architect)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Interactive full-stack engineering academy with Next.js 16, React 19, native Rust MDX-RS compiler (1,135+ lessons compiled in 78s), in-browser WASM WordPress Playground (PHP 8.4 + SQLite VFS, 120ms cold boot), AI interview & outage simulators, Google NotebookLM audio synthesis, and Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Full-stack food composition calculator, meal builder & label studio built with Headless WordPress, Next.js 16 App Router, React 19, Supabase, local-first IndexedDB, and Express API (USDA/CIQUAL/OFF) across 11 dietary frameworks.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Enterprise 4-locale platform (519 SSG pages) with this autonomous Hybrid RAG engine, Generative UI cards, and WCAG 2.2 AA compliance.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Enterprise 4-locale platform (536 SSG pages) with this autonomous Hybrid RAG engine, Generative UI cards, and WCAG 2.2 AA compliance.\n' +
       '  4. **My React Portfolio Website** - High-performance SPA/PWA built with React 19, TypeScript, Tailwind CSS v4, View Transitions API, and 29 Vitest TDD specs.\n' +
       '- **Enterprise & Commercial Client Case Studies**:\n' +
       '  - **IT-Magic** - Corporate cloud consulting platform for an AWS Advanced Partner (95+ Lighthouse, custom PHP 8+ & Schema.org).\n' +
@@ -386,7 +386,7 @@ export const FAQ: FaqItem[] = [
       '- **Власні флагманські продукти (Solopreneur & Product Architect)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Інтерактивна інженерна платформа на Next.js 16, React 19, Rust MDX-RS (1 135+ уроків за 78с), браузерній WASM WordPress-пісочниці (PHP 8.4 + SQLite VFS, старт за 120мс), AI-симуляторах співбесід і збоїв, Google NotebookLM та Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Калькулятор харчового складу, конструктор страв та студія етикеток на Headless WordPress, Next.js 16 App Router, React 19, Supabase, локальному IndexedDB та Express API (USDA/CIQUAL/OFF) для 11 дієт.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-мовна enterprise-платформа (519 SSG-сторінок) із автономним Hybrid RAG рушієм, картками Generative UI та WCAG 2.2 AA.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-мовна enterprise-платформа (536 SSG-сторінок) із автономним Hybrid RAG рушієм, картками Generative UI та WCAG 2.2 AA.\n' +
       '  4. **My React Portfolio Website** - Високопродуктивний SPA/PWA на React 19, TypeScript, Tailwind CSS v4, View Transitions API та 29 Vitest TDD тестах.\n' +
       '- **Enterprise та E-Commerce клієнтські кейси**:\n' +
       '  - **IT-Magic** - Корпоративний портал для AWS Advanced Consulting Partner (95+ Lighthouse, кастомний PHP 8+ та Schema.org).\n' +
@@ -399,7 +399,7 @@ export const FAQ: FaqItem[] = [
       '- **Proyectos Propios Destacados (Solopreneur & Product Architect)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Plataforma interactiva de ingeniería con Next.js 16, React 19, Rust MDX-RS (1.135+ lecciones en 78s), sandbox WASM de WordPress en navegador (PHP 8.4 + SQLite VFS, arranque en 120ms), simuladores de entrevistas y fallos IA, Google NotebookLM y Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Calculadora de composición alimentaria, constructor de comidas y estudio de etiquetas con Headless WordPress, Next.js 16 App Router, React 19, Supabase, IndexedDB local-first y API Express (USDA/CIQUAL/OFF) para 11 marcos dietéticos.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Plataforma empresarial en 4 idiomas (519 páginas SSG) con motor Hybrid RAG autónomo, tarjetas Generative UI y WCAG 2.2 AA.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - Plataforma empresarial en 4 idiomas (536 páginas SSG) con motor Hybrid RAG autónomo, tarjetas Generative UI y WCAG 2.2 AA.\n' +
       '  4. **My React Portfolio Website** - Aplicación SPA/PWA de alto rendimiento con React 19, TypeScript, Tailwind CSS v4, View Transitions API y 29 pruebas Vitest TDD.\n' +
       '- **Casos de Estudio Enterprise y E-Commerce**:\n' +
       '  - **IT-Magic** - Portal corporativo para socio consultor AWS Advanced (95+ Lighthouse, PHP 8+ a medida y Schema.org).\n' +
@@ -412,7 +412,7 @@ export const FAQ: FaqItem[] = [
       '- **Eigene Flagship-Produkte (Solopreneur & Product Architect)**:\n' +
       '  1. **Fullstack AI Lab** (`fullstackailab.com`) - Interaktive Engineering-Plattform mit Next.js 16, React 19, Rust MDX-RS (1.135+ Lektionen in 78s), In-Browser WASM-WordPress-Sandbox (PHP 8.4 + SQLite VFS, 120ms Kaltstart), KI-Interview- & Ausfall-Simulatoren, Google NotebookLM und Supabase RLS.\n' +
       '  2. **Unitrition** (`unitrition.info`) - Nährwertrechner, Mahlzeiten-Konfigurator und Etiketten-Studio mit Headless WordPress, Next.js 16 App Router, React 19, Supabase, Local-First-IndexedDB und Express-API (USDA/CIQUAL/OFF) für 11 Ernährungsmodelle.\n' +
-      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-sprachige Enterprise-Plattform (519 SSG-Seiten) mit autonomer Hybrid-RAG-Engine, Generative-UI-Karten und WCAG 2.2 AA.\n' +
+      '  3. **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`) - 4-sprachige Enterprise-Plattform (536 SSG-Seiten) mit autonomer Hybrid-RAG-Engine, Generative-UI-Karten und WCAG 2.2 AA.\n' +
       '  4. **My React Portfolio Website** - Performante SPA/PWA mit React 19, TypeScript, Tailwind CSS v4, View Transitions API und 29 Vitest-TDD-Specs.\n' +
       '- **Enterprise- & E-Commerce-Fallstudien**:\n' +
       '  - **IT-Magic** - Unternehmensplattform für einen AWS Advanced Consulting Partner (95+ Lighthouse, individuelles PHP 8+ & Schema.org).\n' +
@@ -460,7 +460,7 @@ export const FAQ: FaqItem[] = [
       '- **2025 - Present | Solopreneur & Solo Product Engineer (Independent Products & AI Lab)**:\n' +
       '  End-to-end architecture, development, and deployment of production platforms: **Fullstack AI Lab** (`fullstackailab.com` - Next.js 16, Rust MDX-RS, WASM PHP 8.4), **Unitrition** (`unitrition.info` - Headless WP, Next.js 16, Supabase RLS, USDA API), and **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`).\n' +
       '- **2021 - 2026 | Fullstack Developer & Technical SEO Specialist at Frontdeskhelpers (Remote, US & Spain/EU Clients)**:\n' +
-      '  Architected and managed high-load WordPress, Wix, and e-commerce platforms in Agile/Scrum teams; led UI/UX re-engineering and **WCAG 2.2 AA / EAA 2026 & US ADA** compliance; optimized **Core Web Vitals** (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); integrated **Spec-Driven AI workflows** (Google Antigravity, Claude Code, Cursor) to increase feature velocity by **35%**.\n' +
+      '  Architected and managed high-load WordPress, Wix, and e-commerce platforms in Agile/Scrum teams; led UI/UX re-engineering and **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) & US ADA** compliance; optimized **Core Web Vitals** (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); integrated **Spec-Driven AI workflows** (Google Antigravity, Claude Code, Cursor) to increase feature velocity by **35%**.\n' +
       '- **2020 - 2021 | Frontend Developer at Agenturro (Part-Time Remote)**:\n' +
       '  Translated complex Figma and Adobe XD prototypes into pixel-perfect responsive interfaces, optimized custom WordPress and Shopify checkouts, and implemented `JSON-LD` (`FAQPage`, `Product`, `Article`) schemas.\n' +
       '- **2016 - 2024 | Web Developer, E-Commerce & Technical SEO/GEO Consultant (Upwork & Freelancehunt)**:\n' +
@@ -470,7 +470,7 @@ export const FAQ: FaqItem[] = [
       '- **2025 - дотепер | Solopreneur & Solo Product Engineer (Independent Products & AI Lab)**:\n' +
       '  Повний цикл архітектури, розробки та запуску власних продуктових платформ: **Fullstack AI Lab** (`fullstackailab.com` - Next.js 16, Rust MDX-RS, WASM PHP 8.4), **Unitrition** (`unitrition.info` - Headless WP, Next.js 16, Supabase RLS, USDA API) та **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`).\n' +
       '- **2021 - 2026 | Fullstack Developer & Technical SEO Specialist у Frontdeskhelpers (Remote, клієнти зі США та Іспанії/ЄС)**:\n' +
-      '  Проєктування та підтримка високонавантажених платформ WordPress, Wix та e-commerce у Scrum-командах; реінжиніринг UI/UX та аудит доступності **WCAG 2.2 AA / EAA 2026 і US ADA**; оптимізація **Core Web Vitals** (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); інтеграція **SDD + AI-процесів** (Google Antigravity, Claude Code, Cursor), що підвищила швидкість розробки фіч на **35%**.\n' +
+      '  Проєктування та підтримка високонавантажених платформ WordPress, Wix та e-commerce у Scrum-командах; реінжиніринг UI/UX та аудит доступності **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) і US ADA**; оптимізація **Core Web Vitals** (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); інтеграція **SDD + AI-процесів** (Google Antigravity, Claude Code, Cursor), що підвищила швидкість розробки фіч на **35%**.\n' +
       '- **2020 - 2021 | Frontend Developer в Agenturro (Part-Time Remote)**:\n' +
       '  Верстка складних макетів Figma та Adobe XD у pixel-perfect адаптивні інтерфейси, оптимізація чекаутів Shopify і WordPress, впровадження мікророзмітки `JSON-LD` (`FAQPage`, `Product`, `Article`).\n' +
       '- **2016 - 2024 | Web Developer, E-Commerce & Technical SEO/GEO Consultant (Upwork & Freelancehunt)**:\n' +
@@ -480,7 +480,7 @@ export const FAQ: FaqItem[] = [
       '- **2025 - Presente | Solopreneur & Solo Product Engineer (Independent Products & AI Lab)**:\n' +
       '  Arquitectura, desarrollo y despliegue integral de productos propios: **Fullstack AI Lab** (`fullstackailab.com` - Next.js 16, Rust MDX-RS, WASM PHP 8.4), **Unitrition** (`unitrition.info` - Headless WP, Next.js 16, Supabase RLS, API USDA) y **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`).\n' +
       '- **2021 - 2026 | Fullstack Developer & Technical SEO Specialist en Frontdeskhelpers (Remoto, Clientes de EE. UU. y España/UE)**:\n' +
-      '  Arquitectura y gestión de plataformas WordPress, Wix y e-commerce de alto tráfico en equipos Agile/Scrum; cumplimiento de accesibilidad **WCAG 2.2 AA / EAA 2026 y US ADA**; optimización de **Core Web Vitals** (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); integración de flujos **SDD con IA** (Google Antigravity, Claude Code, Cursor) aumentando la velocidad de entrega un **35%**.\n' +
+      '  Arquitectura y gestión de plataformas WordPress, Wix y e-commerce de alto tráfico en equipos Agile/Scrum; cumplimiento de accesibilidad **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) y US ADA**; optimización de **Core Web Vitals** (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); integración de flujos **SDD con IA** (Google Antigravity, Claude Code, Cursor) aumentando la velocidad de entrega un **35%**.\n' +
       '- **2020 - 2021 | Frontend Developer en Agenturro (Remoto Parcial)**:\n' +
       '  Conversión de prototipos complejos de Figma y Adobe XD en interfaces responsivas pixel-perfect, optimización de checkouts en Shopify y WordPress e implementación de esquemas `JSON-LD` (`FAQPage`, `Product`, `Article`).\n' +
       '- **2016 - 2024 | Web Developer, E-Commerce & Technical SEO/GEO Consultant (Upwork y Freelancehunt)**:\n' +
@@ -490,7 +490,7 @@ export const FAQ: FaqItem[] = [
       '- **2025 - Heute | Solopreneur & Solo Product Engineer (Independent Products & AI Lab)**:\n' +
       '  End-to-End-Architektur, Entwicklung und Betrieb eigener Plattformen: **Fullstack AI Lab** (`fullstackailab.com` - Next.js 16, Rust MDX-RS, WASM PHP 8.4), **Unitrition** (`unitrition.info` - Headless WP, Next.js 16, Supabase RLS, USDA API) und **Next.js 16 & Hybrid RAG Portfolio Platform** (`yusupovartur.com`).\n' +
       '- **2021 - 2026 | Fullstack Developer & Technical SEO Specialist bei Frontdeskhelpers (Remote, US- & Spanien/EU-Kunden)**:\n' +
-      '  Architektur und Betreuung performanter WordPress-, Wix- und E-Commerce-Plattformen in Agile/Scrum-Teams; Umsetzung von **WCAG 2.2 AA / EAA 2026 & US ADA** Barrierefreiheit; **Core Web Vitals**-Optimierung (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); Einführung von **Spec-Driven AI Workflows** (Google Antigravity, Claude Code, Cursor) mit **+35% Feature-Velocity**.\n' +
+      '  Architektur und Betreuung performanter WordPress-, Wix- und E-Commerce-Plattformen in Agile/Scrum-Teams; Umsetzung von **WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) & US ADA** Barrierefreiheit; **Core Web Vitals**-Optimierung (`LCP < 2.5s`, `INP < 200ms`, 95+ Lighthouse); Einführung von **Spec-Driven AI Workflows** (Google Antigravity, Claude Code, Cursor) mit **+35% Feature-Velocity**.\n' +
       '- **2020 - 2021 | Frontend Developer bei Agenturro (Part-Time Remote)**:\n' +
       '  Umsetzung komplexer Figma- und Adobe-XD-Designs in pixelgenaue, barrierefreie Interfaces, Checkout-Optimierung für Shopify & WordPress sowie strukturierte `JSON-LD`-Daten (`FAQPage`, `Product`, `Article`).\n' +
       '- **2016 - 2024 | Web Developer, E-Commerce & Technical SEO/GEO Consultant (Upwork & Freelancehunt)**:\n' +
@@ -537,32 +537,32 @@ export const FAQ: FaqItem[] = [
       '1. **Custom React 19 & Next.js 16 Full-Stack Engineering**: High-speed SaaS applications, corporate portals, and PWAs with Server Components, TypeScript, and Supabase.\n' +
       '2. **Headless WordPress & Monolith Migrations to Next.js 16**: Zero-downtime transitions preserving 100% SEO rankings with HMAC-SHA256 webhook `revalidateTag` (<50ms edge TTFB).\n' +
       '3. **Enterprise Custom WordPress & WooCommerce Architecture**: Bespoke OOP PHP 8.x themes/plugins from scratch (WPCS compliant), custom React Gutenberg blocks, and WooCommerce HPOS + Redis tuning.\n' +
-      '4. **Custom Autonomous RAG AI Assistants & Generative UI**: 24/7 AI business assistants grounded in your documentation and catalog with interactive tool cards and zero hallucinations.\n' +
-      '5. **Core Web Vitals (95+ Lighthouse), Technical SEO/GEO & EAA 2026 / WCAG 2.2 AA Audits**: Sub-second speed tuning, `llms.txt` / JSON-LD `@graph` schemas, Server-Side Tracking (`sGTM`), and accessibility compliance.\n\n' +
+      '4. **Custom Autonomous RAG AI Assistants & Generative UI**: 24/7 AI business assistants grounded in your verified documentation and catalog with source citations, interactive tool cards, and deterministic fallback.\n' +
+      '5. **Core Web Vitals (95+ Lighthouse), Technical SEO/GEO & EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA Audits**: Sub-second speed tuning, `llms.txt` / JSON-LD `@graph` schemas, Server-Side Tracking (`sGTM`), and accessibility compliance.\n\n' +
       'Use the contact card below to reach out directly via Email, WhatsApp, Telegram, or LinkedIn, or download my CV!',
     answerUa:
       'Я повністю відкритий до дистанційної роботи (Full-time, Part-time, B2B-контракт) та White-Label партнерства для digital-агенцій під суворим NDA. Мої послуги включають:\n\n' +
       '1. **Кастомна розробка на React 19 та Next.js 16**: Надшвидкі SaaS-платформи, корпоративні портали та PWA на Server Components, TypeScript і Supabase.\n' +
       '2. **Headless WordPress та міграція монолітів на Next.js 16**: Безшовний перехід зі 100% збереженням SEO-позицій та миттєвою інвалідацією кешу через HMAC-SHA256 вебхуки (`revalidateTag`).\n' +
       '3. **Enterprise-архітектура WordPress та WooCommerce з нуля**: Чисті кастомні теми й плагіни на OOP PHP 8.x (WPCS), кастомні React Gutenberg-блоки та оптимізація WooCommerce HPOS + Redis.\n' +
-      '4. **Автономні RAG AI-асистенти та Generative UI**: Інтелектуальні бізнес-асистенти 24/7 на базі даних вашої компанії з інтерактивними картками (калькулятори, порівняння, лід-форми) без галюцинацій.\n' +
-      '5. **Оптимізація Core Web Vitals (95+ Lighthouse), технічне SEO/GEO та аудит EAA 2026 / WCAG 2.2 AA**: Прискорення до субсекундних показників, `llms.txt` і графи JSON-LD для AI-пошуку, `sGTM` та відповідність європейським стандартам доступності.\n\n' +
+      '4. **Автономні RAG AI-асистенти та Generative UI**: Інтелектуальні бізнес-асистенти 24/7 на базі документації вашої компанії з інтерактивними картками (калькулятори, порівняння, лід-форми), посиланнями на джерела та детермінованим фолбеком.\n' +
+      '5. **Оптимізація Core Web Vitals (95+ Lighthouse), технічне SEO/GEO та аудит EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA**: Прискорення до субсекундних показників, `llms.txt` і графи JSON-LD для AI-пошуку, `sGTM` та відповідність європейським стандартам доступності.\n\n' +
       'Скористайтеся карткою контактів нижче для прямого зв\'язку в Email, WhatsApp, Telegram чи LinkedIn або завантажте моє резюме (CV)!',
     answerEs:
       'Estoy completamente abierto a roles remotos (tiempo completo, parcial, contrato B2B) y colaboraciones Marca Blanca (White-Label) para agencias bajo estricto NDA. Mis servicios incluyen:\n\n' +
       '1. **Ingeniería Full-Stack en React 19 y Next.js 16**: Aplicaciones SaaS, portales corporativos y PWAs ultrarrápidas con Server Components, TypeScript y Supabase.\n' +
       '2. **Headless WordPress y Migración de Monolitos a Next.js 16**: Transiciones sin tiempo de inactividad conservando el 100% del SEO con webhooks HMAC-SHA256 (`revalidateTag`).\n' +
       '3. **Arquitectura WordPress y WooCommerce a Medida**: Temas y plugins desde cero en OOP PHP 8.x (WPCS), bloques Gutenberg en React y optimización WooCommerce HPOS + Redis.\n' +
-      '4. **Asistentes IA con Hybrid RAG y Generative UI**: Asistentes virtuales 24/7 conectados a los datos de tu negocio con tarjetas interactivas y cero alucinaciones.\n' +
-      '5. **Optimización Core Web Vitals (95+ Lighthouse), SEO/GEO y Auditoría EAA 2026 / WCAG 2.2 AA**: Velocidad subsegundo, `llms.txt` y grafos JSON-LD para buscadores IA, Server-Side Tracking (`sGTM`) y accesibilidad europea.\n\n' +
+      '4. **Asistentes IA con Hybrid RAG y Generative UI**: Asistentes virtuales 24/7 anclados en la documentación de tu negocio, con tarjetas interactivas, citas verificables y fallback determinista.\n' +
+      '5. **Optimización Core Web Vitals (95+ Lighthouse), SEO/GEO y Auditoría EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA**: Velocidad subsegundo, `llms.txt` y grafos JSON-LD para buscadores IA, Server-Side Tracking (`sGTM`) y accesibilidad europea.\n\n' +
       '¡Utiliza la tarjeta de contacto a continuación para escribirme por Email, WhatsApp, Telegram o LinkedIn, o descargar mi CV!',
     answerDe:
       'Ich stehe vollständig für Remote-Positionen (Vollzeit, Teilzeit, B2B-Projektvertrag) sowie White-Label-Partnerschaften für Agenturen unter strikter NDA zur Verfügung. Meine Leistungen umfassen:\n\n' +
       '1. **Individuelles React 19 & Next.js 16 Full-Stack-Engineering**: Hochperformante SaaS-Plattformen, Unternehmensportale und PWAs mit Server Components, TypeScript und Supabase.\n' +
       '2. **Headless WordPress & Monolith-Migrationen auf Next.js 16**: Zero-Downtime-Migrationen bei 100% SEO-Erhalt und HMAC-SHA256-Webhook-Invalidierung (`revalidateTag`).\n' +
       '3. **Enterprise WordPress- & WooCommerce-Architektur**: Maßgeschneiderte OOP PHP 8.x Themes/Plugins von Grund auf (WPCS), eigene React-Gutenberg-Blöcke und WooCommerce HPOS + Redis-Tuning.\n' +
-      '4. **Autonome Hybrid-RAG-KI-Assistenten & Generative UI**: 24/7 KI-Berater auf Basis Ihrer Unternehmensdaten mit interaktiven Tool-Karten und null Halluzinationen.\n' +
-      '5. **Core Web Vitals (95+ Lighthouse), Technical SEO/GEO & EAA 2026 / WCAG 2.2 AA Audits**: Sub-Sekunden-Ladezeiten, `llms.txt` & JSON-LD `@graph` für KI-Suchmaschinen, Server-Side Tracking (`sGTM`) und Barrierefreiheit.\n\n' +
+      '4. **Autonome Hybrid-RAG-KI-Assistenten & Generative UI**: 24/7 KI-Berater strikt auf Basis Ihrer Unternehmensdokumentation mit interaktiven Tool-Karten, Quellenbelegen und deterministischem Fallback.\n' +
+      '5. **Core Web Vitals (95+ Lighthouse), Technical SEO/GEO & EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA Audits**: Sub-Sekunden-Ladezeiten, `llms.txt` & JSON-LD `@graph` für KI-Suchmaschinen, Server-Side Tracking (`sGTM`) und Barrierefreiheit.\n\n' +
       'Nutzen Sie die Kontaktkarte unten für den direkten Kontakt per E-Mail, WhatsApp, Telegram oder LinkedIn oder laden Sie meinen Lebenslauf (CV) herunter!',
   },
   {
@@ -594,31 +594,31 @@ export const FAQ: FaqItem[] = [
     answer:
       'I combine deep **Technical SEO** with **Generative Engine Optimization (GEO)** so web platforms rank at the top of both traditional Google SERPs and AI search engines (**ChatGPT Search, Claude, Google AI Overviews, Perplexity, Bing Deep Search**):\n\n' +
       '- **Generative Engine Optimization (GEO)**: Structuring pages using the **"Inverted Pyramid"** format and high **"Fact Density"**, alongside dedicated **`llms.txt`, `robots.txt`, and `AI.json`** crawler endpoints so LLMs cite your brand accurately.\n' +
-      '- **Programmatic SEO (pSEO) & Linked Schema.org `@graph`**: Engineering interconnected JSON-LD entity graphs (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) across 519+ static SSG routes to capture rich snippets and maximize organic CTR.\n' +
+      '- **Programmatic SEO (pSEO) & Linked Schema.org `@graph`**: Engineering interconnected JSON-LD entity graphs (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) across 536+ static SSG routes to capture rich snippets and maximize organic CTR.\n' +
       '- **Sub-Second Core Web Vitals (95-100 Lighthouse)**: Optimizing `LCP < 1.2s - 2.5s`, `INP < 50ms - 200ms`, and `CLS < 0.02` via WebP/AVIF pipelines, code splitting, Redis Object Cache, and Edge CDN delivery.\n' +
       '- **Privacy-First Analytics & Server-Side Tracking (`sGTM`)**: Deploying Server-Side Google Tag Manager (`sGTM`) and GDPR-compliant Consent Mode v2 Basic cookieless telemetry.\n' +
-      '- **Semantic Accessibility (`WCAG 2.2 AA / EAA 2026`)**: Enforcing clean HTML5 landmark hierarchy and ARIA semantics that boost both screen reader usability and search crawler indexing.',
+      '- **Semantic Accessibility (`WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)`)**: Enforcing clean HTML5 landmark hierarchy and ARIA semantics that boost both screen reader usability and search crawler indexing.',
     answerUa:
       'Я поєдную глибоке **технічне SEO** із **Generative Engine Optimization (GEO)**, щоб платформи займали топові позиції як у класичній видачі Google, так і у відповідях AI-пошуковиків (**ChatGPT Search, Claude, Google AI Overviews, Perplexity, Bing Deep Search**):\n\n' +
       '- **Generative Engine Optimization (GEO)**: Структурування контенту за принципом **"Перевернутої піраміди"** та високої **"Щільності фактів" (Fact Density)**, налаштування **`llms.txt`, `robots.txt` та `AI.json`** для точного цитування бренду нейромережами.\n' +
-      '- **Програмне SEO (pSEO) та зв\'язані графи Schema.org `@graph`**: Генерація взаємопов\'язаних JSON-LD сутностей (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) на 519+ статичних SSG-сторінках для розширених сніпетів і високого CTR.\n' +
+      '- **Програмне SEO (pSEO) та зв\'язані графи Schema.org `@graph`**: Генерація взаємопов\'язаних JSON-LD сутностей (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) на 536+ статичних SSG-сторінках для розширених сніпетів і високого CTR.\n' +
       '- **Субсекундні Core Web Vitals (95-100 Lighthouse)**: Оптимізація `LCP < 1.2s - 2.5s`, `INP < 50ms - 200ms` та `CLS < 0.02` завдяки пайплайнам WebP/AVIF, code splitting, Redis Object Cache та Edge CDN.\n' +
       '- **Server-Side Tracking (`sGTM`) та приватність**: Налаштування серверного Google Tag Manager (`sGTM`) і GDPR Consent Mode v2 Basic без втрати аналітики.\n' +
-      '- **Семантична доступність (`WCAG 2.2 AA / EAA 2026`)**: Чиста ієрархія HTML5-орієнтирів та ARIA-атрибутів, що одночасно покращує індексацію пошуковими роботами.',
+      '- **Семантична доступність (`WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)`)**: Чиста ієрархія HTML5-орієнтирів та ARIA-атрибутів, що одночасно покращує індексацію пошуковими роботами.',
     answerEs:
       'Combino **SEO Técnico avanzado** con **Generative Engine Optimization (GEO)** para posicionar plataformas tanto en Google tradicional como en motores de respuesta de IA (**ChatGPT Search, Claude, Google AI Overviews, Perplexity, Bing Deep Search**):\n\n' +
       '- **Generative Engine Optimization (GEO)**: Estructuración de contenido bajo el formato de **"Pirámide Invertida"** y alta **"Densidad de Datos" (Fact Density)**, junto con endpoints **`llms.txt`, `robots.txt` y `AI.json`** para asegurar citaciones orgánicas en LLMs.\n' +
-      '- **SEO Programático (pSEO) y Grafos Schema.org `@graph`**: Implementación de grafos JSON-LD interconectados (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) en más de 519 rutas SSG para fragmentos enriquecidos y mayor CTR.\n' +
+      '- **SEO Programático (pSEO) y Grafos Schema.org `@graph`**: Implementación de grafos JSON-LD interconectados (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) en más de 536 rutas SSG para fragmentos enriquecidos y mayor CTR.\n' +
       '- **Core Web Vitals Subsegundo (95-100 Lighthouse)**: Optimización de `LCP < 1.2s - 2.5s`, `INP < 50ms - 200ms` y `CLS < 0.02` mediante imágenes WebP/AVIF, división de código, Redis Object Cache y entrega en el Edge.\n' +
       '- **Analítica Privada y Server-Side Tracking (`sGTM`)**: Despliegue de Google Tag Manager en servidor (`sGTM`) y telemetría sin cookies compatible con GDPR Consent Mode v2.\n' +
-      '- **Accesibilidad Semántica (`WCAG 2.2 AA / EAA 2026`)**: Jerarquía HTML5 limpia y navegación accesible que refuerzan la lectura de los rastreadores.',
+      '- **Accesibilidad Semántica (`WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)`)**: Jerarquía HTML5 limpia y navegación accesible que refuerzan la lectura de los rastreadores.',
     answerDe:
       'Ich verbinde tiefgehendes **Technical SEO** mit **Generative Engine Optimization (GEO)**, damit Plattformen sowohl in klassischen Google-SERPs als auch in KI-Suchmaschinen (**ChatGPT Search, Claude, Google AI Overviews, Perplexity, Bing Deep Search**) ganz oben ranken:\n\n' +
       '- **Generative Engine Optimization (GEO)**: Strukturierung nach dem **"Inverted Pyramid"**-Prinzip mit hoher **"Fact Density"** sowie Konfiguration von **`llms.txt`, `robots.txt` und `AI.json`** für präzise Marken-Zitationen in LLMs.\n' +
-      '- **Programmatic SEO (pSEO) & verknüpfte Schema.org `@graph`-Daten**: Aufbau vernetzter JSON-LD-Graphen (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) über 519+ statische SSG-Routen für Rich Snippets und hohe organische CTR.\n' +
+      '- **Programmatic SEO (pSEO) & verknüpfte Schema.org `@graph`-Daten**: Aufbau vernetzter JSON-LD-Graphen (`Person`, `WebSite`, `TechArticle`, `SoftwareSourceCode`, `Product`, `Service`, `FAQPage`, `BreadcrumbList`) über 536+ statische SSG-Routen für Rich Snippets und hohe organische CTR.\n' +
       '- **Sub-Sekunden Core Web Vitals (95-100 Lighthouse)**: Optimierung auf `LCP < 1.2s - 2.5s`, `INP < 50ms - 200ms` und `CLS < 0.02` durch WebP/AVIF-Pipelines, Code-Splitting, Redis Object Cache und Edge-CDN.\n' +
       '- **Datenschutzkonformes Server-Side Tracking (`sGTM`)**: Einsatz von Server-Side Google Tag Manager (`sGTM`) und DSGVO-konformem Consent Mode v2 Basic.\n' +
-      '- **Semantische Barrierefreiheit (`WCAG 2.2 AA / EAA 2026`)**: Saubere HTML5-Landmarks und ARIA-Strukturen als Ranking- und Usability-Multiplikator.',
+      '- **Semantische Barrierefreiheit (`WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549)`)**: Saubere HTML5-Landmarks und ARIA-Strukturen als Ranking- und Usability-Multiplikator.',
   },
   {
     question: 'Where are you located & what work formats do you support?',
@@ -655,22 +655,22 @@ export const FAQ: FaqItem[] = [
       'I am based in **Seville, Spain (EU, CET/CEST timezone)** and support flexible international collaboration:\n\n' +
       '- **Work Formats**: **100% Remote** (Full-Time, Part-Time, B2B Contract, or White-Label agency partner under NDA), **Hybrid**, or **Relocation**.\n' +
       '- **Time Zone Alignment**: Seamless daily overlap with **European (EU/UK)** business hours and **US East/West Coast** Agile/Scrum teams.\n' +
-      '- **EU Regulatory Readiness**: Native familiarity with European digital standards, including **GDPR / Consent Mode v2** privacy compliance and the **European Accessibility Act (EAA 2026 / WCAG 2.2 AA)**.',
+      '- **EU Regulatory Readiness**: Native familiarity with European digital standards, including **GDPR / Consent Mode v2** privacy compliance and the **European Accessibility Act (EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA)**.',
     answerUa:
       'Я проживаю в **Севільї, Іспанія (ЄС, часовий пояс CET/CEST)** і підтримую гнучкі формати міжнародної співпраці:\n\n' +
       '- **Формати роботи**: **100% Remote** (Full-Time, Part-Time, B2B-контракт або White-Label партнерство під NDA), **гібридний формат** або **релокація**.\n' +
       '- **Часові пояси**: Повна синхронізація з робочими годинами **Європи (ЄС / Велика Британія)** та комфортне перетинання зі Scrum-командами **США (US East / West Coast)**.\n' +
-      '- **Відповідність стандартам ЄС**: Глибока експертиза у впровадженні європейських вимог **GDPR / Consent Mode v2** та **European Accessibility Act (EAA 2026 / WCAG 2.2 AA)**.',
+      '- **Відповідність стандартам ЄС**: Глибока експертиза у впровадженні європейських вимог **GDPR / Consent Mode v2** та **European Accessibility Act (EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA)**.',
     answerEs:
       'Resido en **Sevilla, España (UE, zona horaria CET/CEST)** y ofrezco total flexibilidad para colaboraciones locales e internacionales:\n\n' +
       '- **Modalidades de Trabajo**: **100% Remoto** (Tiempo completo, parcial, contrato B2B o socio Marca Blanca bajo NDA), **Híbrido** en Sevilla/España o **Reubicación**.\n' +
       '- **Cobertura de Zonas Horarias**: Solapamiento completo con equipos de **España, la Unión Europea y Reino Unido**, así como sincronización fluida con equipos Agile/Scrum de **Estados Unidos**.\n' +
-      '- **Normativa Europea**: Implementación nativa de normativas europeas **RGPD / Consent Mode v2** y **Acta Europea de Accesibilidad (EAA 2026 / WCAG 2.2 AA)**.',
+      '- **Normativa Europea**: Implementación nativa de normativas europeas **RGPD / Consent Mode v2** y **Acta Europea de Accesibilidad (EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA)**.',
     answerDe:
       'Ich habe meinen Standort in **Sevilla, Spanien (EU, Zeitzone CET/CEST)** und unterstütze flexible internationale Arbeitsmodelle:\n\n' +
       '- **Arbeitsformate**: **100% Remote** (Vollzeit, Teilzeit, B2B-Vertrag oder White-Label-Agenturpartner unter NDA), **Hybrid** oder **Relocation**.\n' +
       '- **Zeitzonen-Kompatibilität**: Gleiche Zeitzone wie **DACH (Deutschland, Österreich, Schweiz)** und die gesamte EU sowie nahtlose Überschneidung mit **US-Teams**.\n' +
-      '- **EU-Compliance**: Sichere Umsetzung europäischer Standards wie **DSGVO / Consent Mode v2** und **European Accessibility Act (EAA 2026 / WCAG 2.2 AA)**.',
+      '- **EU-Compliance**: Sichere Umsetzung europäischer Standards wie **DSGVO / Consent Mode v2** und **European Accessibility Act (EAA (Ley 11/2023, EN 301 549) / WCAG 2.2 AA)**.',
   },
   {
     question: 'What languages do you speak & what is your English level?',
@@ -702,25 +702,25 @@ export const FAQ: FaqItem[] = [
       '- **English - Upper-Intermediate (B2)**: Fully comfortable participating in daily Scrum standups, client video calls, architectural reviews, and authoring comprehensive technical specifications (`spec.md`, EARS, API docs).\n' +
       '- **Spanish - Intermediate (B1)**: Active day-to-day communication while living and working in Seville, Spain.\n' +
       '- **Ukrainian & Russian - Native / Fluent (C2)**: Full native proficiency.\n' +
-      '- **Multilingual Engineering**: This entire portfolio platform (519 static pages, 71 case studies, 47 engineering articles, and this Hybrid RAG assistant) is engineered with 100% key parity across **English, Ukrainian, Spanish, and German (EN/UA/ES/DE)**.',
+      '- **Multilingual Engineering**: This entire portfolio platform (536 static pages, 71 case studies, 52 engineering articles, and this Hybrid RAG assistant) is engineered with 100% key parity across **English, Ukrainian, Spanish, and German (EN/UA/ES/DE)**.',
     answerUa:
       'Я використовую **4 мови** у інженерній роботі та комунікації з клієнтами:\n\n' +
       '- **Англійська - Upper-Intermediate (B2)**: Вільно беру участь у щоденних Scrum-мітингах, відеодзвінках із клієнтами зі США та ЄС, архітектурних рев\'ю та написанні технічної документації (`spec.md`, EARS, ТЗ).\n' +
       '- **Іспанська - Intermediate (B1)**: Практичне спілкування у повсякденному житті та локальних проєктах у Севільї (Іспанія).\n' +
       '- **Українська та російська - Рідні / Вільно (C2)**: Повне вільне володіння.\n' +
-      '- **Мультимовна інженерія**: Уся ця платформа-портфоліо (519 статичних сторінок, 71 кейс, 47 статей блогу та цей Hybrid RAG асистент) спроєктована зі 100% паритетом локалізації на **4 мови (EN/UA/ES/DE)**.',
+      '- **Мультимовна інженерія**: Уся ця платформа-портфоліо (536 статичних сторінок, 71 кейс, 52 статей блогу та цей Hybrid RAG асистент) спроєктована зі 100% паритетом локалізації на **4 мови (EN/UA/ES/DE)**.',
     answerEs:
       'Me comunico en **4 idiomas** en entornos técnicos y comerciales:\n\n' +
       '- **Inglés - Upper-Intermediate (B2)**: Total fluidez para participar en reuniones diarias Scrum, videollamadas con clientes, revisiones de arquitectura y redacción de especificaciones técnicas (`spec.md`, EARS, documentación API).\n' +
       '- **Español - Intermedio (B1)**: Comunicación activa residiendo y colaborando con empresas en Sevilla y España.\n' +
       '- **Ucraniano y Ruso - Nativo / Fluido (C2)**: Dominio nativo completo.\n' +
-      '- **Ingeniería Multilingüe**: Toda esta plataforma (519 páginas estáticas, 71 casos de estudio, 47 artículos técnicos y este asistente Hybrid RAG) está desarrollada en **4 idiomas completos (EN/UA/ES/DE)**.',
+      '- **Ingeniería Multilingüe**: Toda esta plataforma (536 páginas estáticas, 71 casos de estudio, 52 artículos técnicos y este asistente Hybrid RAG) está desarrollada en **4 idiomas completos (EN/UA/ES/DE)**.',
     answerDe:
       'Ich kommuniziere in **4 Sprachen** im Engineering- und Kundenalltag:\n\n' +
       '- **Englisch - Upper-Intermediate (B2)**: Sichere Teilnahme an täglichen Scrum-Standups, Video-Calls mit internationalen Kunden, Architektur-Reviews sowie Erstellung technischer Spezifikationen (`spec.md`, EARS, API-Dokumentation).\n' +
       '- **Spanisch - Mittelstufe (B1)**: Aktive Kommunikation vor Ort in Sevilla, Spanien.\n' +
       '- **Ukrainisch & Russisch - Muttersprache (C2)**: Verhandlungssicher auf muttersprachlichem Niveau.\n' +
-      '- **Mehrsprachiges Engineering**: Diese gesamte Plattform (519 statische Seiten, 71 Fallstudien, 47 Fachartikel und dieser Hybrid-RAG-Assistent) ist mit 100% Parität in **4 Sprachen (EN/UA/ES/DE)** umgesetzt.',
+      '- **Mehrsprachiges Engineering**: Diese gesamte Plattform (536 statische Seiten, 71 Fallstudien, 52 Fachartikel und dieser Hybrid-RAG-Assistent) ist mit 100% Parität in **4 Sprachen (EN/UA/ES/DE)** umgesetzt.',
   },
   {
     question: 'What is your education, R&D approach & developer motivation?',
@@ -1024,13 +1024,15 @@ export const FAQ: FaqItem[] = [
       'Ich verhindere Race Conditions im Omnichannel-Betrieb mittels verteilter Sperren über Redis Redlock, optimistischer Warenkorb-Reservierungen (10 Min. TTL) und entprellter BullMQ-Webhook-Queues mit exponentiellem Backoff. Dadurch werden Überverkäufe zwischen Shopify, WooCommerce und ERP-Systemen auch bei Flash-Sales verhindert (Checkout-Latenz unter 45ms). Vollständiger Artikel: /de/blog/realtime-omnichannel-inventory-sync-redlock',
   },
   {
-    question: 'How do you automate visual accessibility and Schema.org metadata for EAA 2026 compliance?',
-    questionUa: 'Як ви автоматизуєте візуальну доступність та Schema.org метадані для відповідності EAA 2026?',
-    questionEs: '¿Cómo automatizas la accesibilidad visual y los metadatos Schema.org para cumplir con EAA 2026?',
-    questionDe: 'Wie automatisierst du visuelle Barrierefreiheit und Schema.org-Metadaten für die EAA-2026-Konformität?',
+    question: 'How do you automate visual accessibility and Schema.org metadata for EAA (Ley 11/2023) compliance?',
+    questionUa: 'Як ви автоматизуєте візуальну доступність та Schema.org метадані для відповідності EAA (Ley 11/2023)?',
+    questionEs: '¿Cómo automatizas la accesibilidad visual y los metadatos Schema.org para cumplir con la EAA (Ley 11/2023)?',
+    questionDe: 'Wie automatisierst du visuelle Barrierefreiheit und Schema.org-Metadaten für die EAA-Konformität (EN 301 549)?',
     keywords: [
       'visual accessibility',
       'eaa 2026',
+      'ley 11/2023',
+      'en 301 549',
       'wcag 2.2',
       'alt text',
       'multimodal',

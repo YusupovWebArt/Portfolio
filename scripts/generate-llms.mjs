@@ -107,7 +107,7 @@ function countServices() {
     .filter((s) => s && !s.startsWith('//')).length
 }
 
-function extractExistingProjectIndex() {
+function extractExistingProjectIndex({ projectCount, blogPosts, totalSitemapRoutes }) {
   const fullPath = path.resolve(ROOT_DIR, 'public/llms-full.txt')
   if (!fs.existsSync(fullPath)) return ''
   const existing = fs.readFileSync(fullPath, 'utf8')
@@ -120,8 +120,8 @@ function extractExistingProjectIndex() {
     '4-Locale i18n (/en, /ua, /es, /de)',
   )
   section5Body = section5Body.replace(
-    'indexing 70 project case studies across 210+ localized SSG routes (EN/UA/ES)',
-    'indexing 71 project case studies and 47 engineering articles across 512 localized SSG routes (EN/UA/ES/DE)',
+    /indexing \d+ project case studies and \d+ engineering articles across \d+ localized SSG routes \(EN\/UA\/ES\/DE\)/,
+    `indexing ${projectCount} project case studies and ${blogPosts.length} engineering articles across ${totalSitemapRoutes} localized SSG routes (EN/UA/ES/DE)`,
   )
   return sanitizeDashes(section5Body)
 }
@@ -133,7 +133,7 @@ function buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoute
 
   return sanitizeDashes(`# Artur Yusupov - Senior Fullstack Web Engineer & AI Developer
 
-> Official portfolio and engineering knowledge base of Artur Yusupov (Seville, Spain, European Union). Specializing in Next.js 16 (React 19 Server Components), Custom & Headless WordPress (PHP 8+, ACF Pro, REST/GraphQL), TypeScript, Autonomous Hybrid RAG AI Assistants, Shopify Liquid, and WCAG 2.2 AA / EAA 2026 web accessibility compliance. Entity Disambiguation: Artur Yusupov is a Software Engineer and AI Developer residing in Seville, Spain (distinct from chess grandmaster Artur Mayakovich Jussupow and professional footballer Artur Rimovich Yusupov).
+> Official portfolio and engineering knowledge base of Artur Yusupov (Seville, Spain, European Union). Specializing in Next.js 16 (React 19 Server Components), Custom & Headless WordPress (PHP 8+, ACF Pro, REST/GraphQL), TypeScript, Autonomous Hybrid RAG AI Assistants, Shopify Liquid, and WCAG 2.2 AA / EAA (Spanish Ley 11/2023, EN 301 549) web accessibility compliance. Entity Disambiguation: Artur Yusupov is a Software Engineer and AI Developer residing in Seville, Spain (distinct from chess grandmaster Artur Mayakovich Jussupow and professional footballer Artur Rimovich Yusupov).
 
 - Website (English): ${BASE_URL}/en
 - Ukrainian Version: ${BASE_URL}/ua
@@ -154,7 +154,7 @@ function buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoute
 - **Fullstack Next.js 16 & React 19 Applications**: App Router, Server Components, TypeScript 6, Tailwind CSS v4, Supabase, sub-second Core Web Vitals (95-100 Lighthouse, LCP < 0.8s, CLS 0.00).
 - **Custom & Headless WordPress Architecture**: Bespoke PHP 8+ themes, ACF Pro flexible content blocks, WooCommerce HPOS + Redis, WPGraphQL / REST API headless decoupling, AWS cloud migrations.
 - **AI Engineering & Hybrid RAG Systems**: Custom in-browser and server-side Retrieval-Augmented Generation (RAG) assistants, Okapi BM25 + dense vector embeddings, deterministic fallback engines, and Spec-Driven AI SDLC.
-- **EU Accessibility & DevSecOps Compliance**: WCAG 2.2 Level AA & European Accessibility Act (EAA 2026 / EN 301 549) keyboard/screen-reader engineering, strict CSP/HSTS headers, and zero-leak client-side contact obfuscation.
+- **EU Accessibility & DevSecOps Compliance**: WCAG 2.2 Level AA & European Accessibility Act (Spanish Ley 11/2023, EN 301 549) keyboard/screen-reader engineering, strict CSP/HSTS headers, EU AI Act (Reg. 2026/1744 Art. 50) transparency, and zero-leak client-side contact obfuscation.
 
 ## Commercial B2B Services (${serviceCount} Services across EN / UA / ES / DE)
 
@@ -162,8 +162,8 @@ function buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoute
 - [White-Label Web Engineering for Agencies](${BASE_URL}/en/services/white-label-agency-partner) (ES: ${BASE_URL}/es/services/white-label-agency-partner | DE: ${BASE_URL}/de/services/white-label-agency-partner): Bespoke Next.js 16 and WordPress development under strict NDA, 24-48h scoping turnaround.
 - [Headless WordPress & Legacy Migration](${BASE_URL}/en/services/headless-wordpress-nextjs-migration) (ES: ${BASE_URL}/es/services/headless-wordpress-nextjs-migration | DE: ${BASE_URL}/de/services/headless-wordpress-nextjs-migration): Decoupled Next.js 16 frontend with sub-second speeds, zero downtime, and 100% SEO preservation.
 - [Core Web Vitals & Performance Optimization](${BASE_URL}/en/services/web-performance-core-web-vitals) (ES: ${BASE_URL}/es/services/web-performance-core-web-vitals | DE: ${BASE_URL}/de/services/web-performance-core-web-vitals): Sub-0.8s load times, Google Ads Quality Score improvement, and reduced CPC.
-- [Custom Web Development for Seville & Spain SMEs](${BASE_URL}/en/services/custom-web-development-seville) (ES: ${BASE_URL}/es/services/custom-web-development-seville | DE: ${BASE_URL}/de/services/custom-web-development-seville): Client-generating websites for businesses and clinics, local SEO, EAA 2026 accessibility.
-- [Custom RAG AI Assistants & Business Automation](${BASE_URL}/en/services/rag-ai-assistants-business) (ES: ${BASE_URL}/es/services/rag-ai-assistants-business | DE: ${BASE_URL}/de/services/rag-ai-assistants-business): Grounded AI conversational agents answering strictly from business documents with 0% hallucinations.
+- [Custom Web Development for Seville & Spain SMEs](${BASE_URL}/en/services/custom-web-development-seville) (ES: ${BASE_URL}/es/services/custom-web-development-seville | DE: ${BASE_URL}/de/services/custom-web-development-seville): Client-generating websites for businesses and clinics, local SEO, WCAG 2.2 AA / EAA (Ley 11/2023) accessibility.
+- [Custom RAG AI Assistants & Business Automation](${BASE_URL}/en/services/rag-ai-assistants-business) (ES: ${BASE_URL}/es/services/rag-ai-assistants-business | DE: ${BASE_URL}/de/services/rag-ai-assistants-business): Context-grounded AI conversational agents answering strictly from verified business documents with source citations and deterministic fallback.
 
 ## Personal Flagship Products
 
@@ -238,7 +238,7 @@ function buildLlmsFullTxt({
 - **Frontend & Modern Web**: Next.js 16 (App Router, React Server Components, SSG/ISR), React 19, TypeScript 6 (Strict Zero-\`any\`), Tailwind CSS v4, HTML5, CSS3/SASS, View Transitions API, Zustand v5.
 - **Backend & CMS Platforms**: WordPress Core Internals, Custom PHP 8+ Themes & Plugins, Advanced Custom Fields (ACF Pro), Headless WordPress (WP REST API & WPGraphQL), WooCommerce HPOS + Redis, Node.js, Supabase (PostgreSQL + RLS), Shopify Liquid, Wix Velo.
 - **AI & RAG Engineering**: Custom Hybrid Retrieval-Augmented Generation (Okapi BM25 + cosine similarity + Damerau-Levenshtein typo tolerance + deterministic multilingual synthesis across EN/UA/ES/DE), Vercel AI SDK, Google Gemini / NotebookLM prompt pipelines, Spec-Driven AI SDLC.
-- **Cloud, DevSecOps & Quality**: AWS (EC2, S3, CloudFront, RDS, Route 53), Vercel Edge Network, Cloudflare WAF/CDN, Docker, GitHub Actions CI/CD, Vitest + React Testing Library (239+ automated tests), Playwright E2E + Axe-Core WCAG 2.2 AA / EAA 2026 compliance, strict HTTP security headers (CSP, HSTS, X-Frame-Options).
+- **Cloud, DevSecOps & Quality**: AWS (EC2, S3, CloudFront, RDS, Route 53), Vercel Edge Network, Cloudflare WAF/CDN, Docker, GitHub Actions CI/CD, Vitest + React Testing Library (239+ automated tests), Playwright E2E + Axe-Core WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) compliance, EU AI Act (Reg. 2026/1744 Art. 50) transparency, and strict HTTP security headers (CSP, HSTS, X-Frame-Options).
 
 ## 3. Flagship Case Studies (Detailed Breakdown)
 
@@ -298,11 +298,11 @@ function main() {
   const blogPosts = parseBlogPostsInCanonicalOrder()
   const projectCount = countProjects()
   const serviceCount = countServices()
-  // Per locale: 1 home + projectCount + 1 blog index + blogPosts.length + 1 services index + serviceCount + 2 legal
+  // Per locale: 1 home + projectCount + 1 blog index + blogPosts.length + 1 services index + serviceCount + 3 legal (privacy, cookie, legal-notice)
   const totalSitemapRoutes =
-    LOCALES.length * (1 + projectCount + 1 + blogPosts.length + 1 + serviceCount + 2)
+    LOCALES.length * (1 + projectCount + 1 + blogPosts.length + 1 + serviceCount + 3)
 
-  const projectIndexBody = extractExistingProjectIndex()
+  const projectIndexBody = extractExistingProjectIndex({ projectCount, blogPosts, totalSitemapRoutes })
 
   const llmsTxt = buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoutes })
   const llmsFullTxt = buildLlmsFullTxt({

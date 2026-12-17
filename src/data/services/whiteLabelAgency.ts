@@ -37,7 +37,7 @@ export const whiteLabelAgencyService: ServiceItem = {
           items: [
             'Aplicaciones Next.js 16 con App Router, React 19 Server Components y TypeScript estricto.',
             'Maquetación píxel-perfect desde Figma con Tailwind CSS v4, animaciones fluidas y diseño responsive.',
-            'Cumplimiento nativo de la Ley Europea de Accesibilidad (EAA 2026 / WCAG 2.2 AA).',
+            'Cumplimiento nativo de la Ley Europea de Accesibilidad (EAA / Ley 11/2023, EN 301 549, WCAG 2.2 AA).',
           ],
         },
         {
@@ -132,7 +132,7 @@ export const whiteLabelAgencyService: ServiceItem = {
           items: [
             'Next.js 16 applications with App Router, React 19 Server Components, and strict TypeScript.',
             'Pixel-perfect Figma conversion using Tailwind CSS v4, smooth micro-interactions, and responsive layouts.',
-            'Native compliance with the European Accessibility Act (EAA 2026 / WCAG 2.2 AA).',
+            'Native compliance with the European Accessibility Act (EAA / Ley 11/2023, EN 301 549, WCAG 2.2 AA).',
           ],
         },
         {
@@ -227,7 +227,7 @@ export const whiteLabelAgencyService: ServiceItem = {
           items: [
             'Додатки Next.js 16 з App Router, React 19 Server Components та суворою типізацією TypeScript.',
             'Піксель-перфект верстка з Figma на Tailwind CSS v4, адаптивні інтерфейси та плавні анімації.',
-            'Повна відповідність Європейському акту доступності (EAA 2026 / WCAG 2.2 AA).',
+            'Повна відповідність Європейському акту доступності (EAA / Ley 11/2023, EN 301 549, WCAG 2.2 AA).',
           ],
         },
         {
@@ -322,7 +322,7 @@ export const whiteLabelAgencyService: ServiceItem = {
           items: [
             'Next.js 16 Anwendungen mit App Router, React 19 Server Components und striktem TypeScript.',
             'Pixelgenaue Umsetzung von Figma-Designs mit Tailwind CSS v4, flüssigen Mikro-Interaktionen und responsiven Layouts.',
-            'Native Konformität mit dem European Accessibility Act (EAA 2026 / WCAG 2.2 AA).',
+            'Native Konformität mit dem European Accessibility Act (EAA / EN 301 549, WCAG 2.2 AA).',
           ],
         },
         {

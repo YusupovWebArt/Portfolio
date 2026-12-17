@@ -221,7 +221,7 @@ const TOOLS_CONFIG = [
         },
         requiresEaaCompliance: {
           type: 'boolean',
-          description: 'Whether European Accessibility Act (EAA 2026 / WCAG 2.2 AA) certification is required.',
+          description: 'Whether European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA) certification is required.',
         },
       },
       required: ['techStack'],
@@ -386,7 +386,7 @@ export function TimelineQuoteCard({ deliveryWeeks, estimatedCostRange, architect
       </div>
       {wcagAuditIncluded && (
         <div className="text-xs text-emerald-300/90 flex items-center gap-1.5 mt-2">
-          <span>✓</span> Includes complete EAA 2026 / WCAG 2.2 AA certification audit.
+          <span>✓</span> Includes complete EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA certification audit.
         </div>
       )}
     </div>
@@ -551,7 +551,7 @@ const TOOLS_CONFIG = [
         },
         requiresEaaCompliance: {
           type: 'boolean',
-          description: 'Чи потрібна сертифікація за вимогами EAA 2026 / WCAG 2.2 AA.',
+          description: 'Чи потрібна сертифікація за вимогами EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA.',
         },
       },
       required: ['techStack'],
@@ -691,7 +691,7 @@ export function TimelineQuoteCard({ deliveryWeeks, estimatedCostRange, architect
       </div>
       {wcagAuditIncluded && (
         <div className="text-xs text-emerald-300/90 flex items-center gap-1.5 mt-2">
-          <span>✓</span> Включає повний аудит доступності за стандартом EAA 2026 / WCAG 2.2 AA.
+          <span>✓</span> Включає повний аудит доступності за стандартом EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA.
         </div>
       )}
     </div>
@@ -836,7 +836,7 @@ const TOOLS_CONFIG = [
         },
         requiresEaaCompliance: {
           type: 'boolean',
-          description: 'Indica si se requiere certificación EAA 2026 / WCAG 2.2 AA.',
+          description: 'Indica si se requiere certificación EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA.',
         },
       },
       required: ['techStack'],
@@ -976,7 +976,7 @@ export function TimelineQuoteCard({ deliveryWeeks, estimatedCostRange, architect
       </div>
       {wcagAuditIncluded && (
         <div className="text-xs text-emerald-300/90 flex items-center gap-1.5 mt-2">
-          <span>✓</span> Incluye auditoría completa de certificación EAA 2026 / WCAG 2.2 AA.
+          <span>✓</span> Incluye auditoría completa de certificación EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA.
         </div>
       )}
     </div>
@@ -1133,7 +1133,7 @@ const TOOLS_CONFIG = [
         },
         requiresEaaCompliance: {
           type: 'boolean',
-          description: 'Whether European Accessibility Act (EAA 2026 / WCAG 2.2 AA) certification is required.',
+          description: 'Whether European Accessibility Act (EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA) certification is required.',
         },
       },
       required: ['techStack'],
@@ -1298,7 +1298,7 @@ export function TimelineQuoteCard({ deliveryWeeks, estimatedCostRange, architect
       </div>
       {wcagAuditIncluded && (
         <div className="text-xs text-emerald-300/90 flex items-center gap-1.5 mt-2">
-          <span>+</span> Beinhaltet vollständiges EAA 2026 / WCAG 2.2 AA Zertifizierungsaudit.
+          <span>+</span> Beinhaltet vollständiges EAA (Ley 11/2023 / EN 301 549) / WCAG 2.2 AA Zertifizierungsaudit.
         </div>
       )}
     </div>

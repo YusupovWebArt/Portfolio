@@ -3,16 +3,16 @@ import type { BlogPost } from '../types'
 export const wcag22Eaa2026Post: BlogPost = {
   slug: 'wcag-22-aa-european-accessibility-act-2026',
   title: {
-    en: 'WCAG 2.2 AA & European Accessibility Act 2026: Practical Engineering Compliance Guide',
-    ua: 'WCAG 2.2 AA та European Accessibility Act 2026: практичний інженерний посібник із відповідності',
-    es: 'WCAG 2.2 AA y European Accessibility Act 2026: Guía práctica de cumplimiento normativo para ingenieros',
-    de: 'WCAG 2.2 AA & European Accessibility Act 2026: Praktischer technischer Leitfaden zur Barrierefreiheit',
+    en: 'WCAG 2.2 AA & European Accessibility Act (Ley 11/2023 / EN 301 549): Practical Engineering Compliance Guide',
+    ua: 'WCAG 2.2 AA та European Accessibility Act (Ley 11/2023 / EN 301 549): практичний інженерний посібник із відповідності',
+    es: 'WCAG 2.2 AA y European Accessibility Act (Ley 11/2023 / EN 301 549): Guía práctica de cumplimiento normativo para ingenieros',
+    de: 'WCAG 2.2 AA & European Accessibility Act (Ley 11/2023 / EN 301 549): Praktischer technischer Leitfaden zur Barrierefreiheit',
   },
   description: {
-    en: 'A pragmatic developer guide for EU companies and agencies on complying with the European Accessibility Act (EAA 2026 / EN 301 549), covering focus management, color contrast, semantic DOM, and automated CI/CD audits.',
-    ua: 'Практичний посібник для компаній та агентств у ЄС щодо відповідності вимогам European Accessibility Act (EAA 2026 / EN 301 549): керування фокусом, контрастність, семантичний DOM та CI/CD тести.',
-    es: 'Guía práctica para empresas y agencias europeas sobre el cumplimiento de la Ley Europea de Accesibilidad (EAA 2026 / EN 301 549): gestión de foco, contraste de color, DOM semántico y auditorías CI/CD.',
-    de: 'Ein pragmatischer Entwickler-Leitfaden für europäische Unternehmen zur Einhaltung des European Accessibility Act (EAA 2026 / EN 301 549): Fokusverwaltung, Farbkontraste, semantisches DOM und automatisierte CI/CD-Audits.',
+    en: 'A pragmatic developer guide for EU companies and agencies on complying with the European Accessibility Act (EAA (Ley 11/2023) / EN 301 549), covering focus management, color contrast, semantic DOM, and automated CI/CD audits.',
+    ua: 'Практичний посібник для компаній та агентств у ЄС щодо відповідності вимогам European Accessibility Act (EAA (Ley 11/2023) / EN 301 549): керування фокусом, контрастність, семантичний DOM та CI/CD тести.',
+    es: 'Guía práctica para empresas y agencias europeas sobre el cumplimiento de la Ley Europea de Accesibilidad (EAA (Ley 11/2023) / EN 301 549): gestión de foco, contraste de color, DOM semántico y auditorías CI/CD.',
+    de: 'Ein pragmatischer Entwickler-Leitfaden für europäische Unternehmen zur Einhaltung des European Accessibility Act (EAA (Ley 11/2023) / EN 301 549): Fokusverwaltung, Farbkontraste, semantisches DOM und automatisierte CI/CD-Audits.',
   },
   date: '2026-10-18',
   readTime: {
@@ -28,7 +28,7 @@ export const wcag22Eaa2026Post: BlogPost = {
     es: 'Accesibilidad y Normativa',
     de: 'Barrierefreiheit & Standards',
   },
-  tags: ['WCAG 2.2 AA', 'EAA 2026', 'EN 301 549', 'A11y', 'Compliance', 'Compliance Audit', 'React 19', 'Playwright', 'DevSecOps'],
+  tags: ['WCAG 2.2 AA', 'EAA (Ley 11/2023)', 'EN 301 549', 'A11y', 'Compliance', 'Compliance Audit', 'React 19', 'Playwright', 'DevSecOps'],
   author: {
     name: 'Artur Yusupov',
     role: {
@@ -104,7 +104,7 @@ Accessibility must be engineered directly into the foundational codebase.
 
 | Compliance Vector | Third-Party Overlay Widgets | Native Codebase Engineering (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
-| **EAA 2026 & EN 301 549 Mandate** | **Fails legal compliance** (Explicitly rejected by EU courts) | **100% Legally Compliant** |
+| **EAA (Ley 11/2023) & EN 301 549 Mandate** | **Fails legal compliance** (Explicitly rejected by EU courts) | **100% Legally Compliant** |
 | **Screen Reader Interoperability** | Triggers phantom DOM focus loops & aria desync | Full native NVDA, JAWS & VoiceOver compatibility |
 | **Keyboard Focus Trapping** | Inconsistent or non-existent in SPAs | Strict focus confinement & Return-to-Trigger |
 | **Color Contrast Ratios** | Overrides user CSS arbitrarily | Verified 4.5:1 text & 3:1 graphical objects |
@@ -214,7 +214,7 @@ test('home page must have zero critical or serious WCAG 2.2 AA violations', asyn
 
 | Критерій відповідності | Сторонні JavaScript-віджети (Overlays) | Нативна інженерна розробка (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
-| **Вимоги EAA 2026 та EN 301 549** | **Порушує закон** (Офіційно відхиляється судами ЄС) | **100% Повна юридична відповідність** |
+| **Вимоги EAA (Ley 11/2023) та EN 301 549** | **Порушує закон** (Офіційно відхиляється судами ЄС) | **100% Повна юридична відповідність** |
 | **Сумісність зі скрінрідерами** | Створює фантомні цикли фокусу в DOM | Повна сумісність з NVDA, JAWS та VoiceOver |
 | **Захоплення фокусу клавіатури** | Ненадійне або відсутнє в SPA-додатках | Суворе утримання фокусу та повернення тригеру |
 | **Коефіцієнт контрастності** | Довільно ламає користувацькі CSS-стилі | Гарантовані 4.5:1 для тексту та 3:1 для графіки |
@@ -263,7 +263,7 @@ La accesibilidad debe construirse desde los cimientos del código.
 
 | Criterio de cumplimiento | Widgets superpuestos de terceros (Overlays) | Ingeniería nativa de código (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
-| **Exigencia EAA 2026 y EN 301 549** | **Incumple la ley** (Rechazado por tribunales de la UE) | **100% Conforme a la legislación europea** |
+| **Exigencia EAA (Ley 11/2023) y EN 301 549** | **Incumple la ley** (Rechazado por tribunales de la UE) | **100% Conforme a la legislación europea** |
 | **Compatibilidad con lectores de pantalla** | Provoca bucles fantasma de foco en el DOM | Compatibilidad nativa total con NVDA, JAWS y VoiceOver |
 | **Captura de foco por teclado** | Deficiente o inexistente en SPAs modernas | Confinamiento estricto y retorno al elemento activador |
 | **Ratios de contraste cromático** | Altera CSS arbitrariamente | Verificado 4.5:1 en texto y 3:1 en componentes visuales |
@@ -311,7 +311,7 @@ Barrierefreiheit muss direkt im Fundament der Codebasis verankert werden.
 
 | Compliance-Kriterium | Externe JavaScript-Overlays | Native Codebasis-Entwicklung (WCAG 2.2 AA) |
 | :--- | :--- | :--- |
-| **EAA 2026 & EN 301 549 Mandat** | **Gesetzeswidrig** (Von EU-Gerichten ausdrücklich verworfen) | **100% Rechtskonform** |
+| **EAA (Ley 11/2023) & EN 301 549 Mandat** | **Gesetzeswidrig** (Von EU-Gerichten ausdrücklich verworfen) | **100% Rechtskonform** |
 | **Screenreader-Interoperabilität** | Erzeugt Phantom-Fokus-Schleifen im DOM | Vollständige native NVDA-, JAWS- & VoiceOver-Unterstützung |
 | **Tastatur-Fokus-Trapping** | Unzuverlässig oder fehlend in SPAs | Strikte Fokus-Eindämmung & Return-to-Trigger |
 | **Farbkontrast-Verhältnisse** | Überschreibt Nutzer-CSS unkontrolliert | Geprüft 4,5:1 bei Fließtext & 3:1 bei Grafikelementen |
