@@ -377,7 +377,7 @@ const Contact = () => {
           
           {/* Left Column: Apple Liquid Glass Contacts */}
           <div className="lg:col-span-6 space-y-4">
-            <h3 className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4 px-1">
+            <h3 className="text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider mb-4 px-1">
               {ct.directChannels}
             </h3>
             <div className="space-y-3">
@@ -464,7 +464,7 @@ const Contact = () => {
 
             {/* Social Links Row */}
             <div className="pt-6 border-t border-slate-200/60 dark:border-white/5">
-              <h4 className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4 px-1">
+              <h4 className="text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider mb-4 px-1">
                 {ct.followCredentials}
               </h4>
               <div className="flex space-x-3">
@@ -488,7 +488,7 @@ const Contact = () => {
 
           {/* Right Column: AI Console directly on page (Option 3) */}
           <div className="lg:col-span-6 flex flex-col h-full">
-            <h3 className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4 px-1">
+            <h3 className="text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider mb-4 px-1">
               {ct.chatbot.title}
             </h3>
             
@@ -511,7 +511,7 @@ const Contact = () => {
                     </div>
                     <div className="flex items-center space-x-1.5 mt-1">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                      <span className="text-[9px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+                      <span className="text-[9px] font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider">
                         {ct.chatbot.liveConsole}
                       </span>
                     </div>
@@ -665,7 +665,7 @@ const Contact = () => {
                 {/* Local FAQ list inside chat log when only welcome message exists */}
                 {messages.length === 1 && !isTyping && (
                   <div className="mt-3 ml-8 space-y-2 animate-fade-in">
-                    <div className="text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-1.5 px-1">
+                    <div className="text-[11px] font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider mb-1.5 px-1">
                       {ct.chatbot.faqHeader}
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">

@@ -570,7 +570,7 @@ const AiWorkflow = () => {
 
                 {/* Step Breakdown Cards */}
                 <div>
-                  <h4 className="text-xs font-bold tracking-widest text-slate-500 dark:text-slate-400 uppercase mb-3.5">
+                  <h4 className="text-xs font-bold tracking-widest text-slate-600 dark:text-slate-400 uppercase mb-3.5">
                     {aw.tabs.stepBreakdown}
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -596,7 +596,7 @@ const AiWorkflow = () => {
 
                 {/* Technologies & AI Tools */}
                 <div>
-                  <h4 className="text-xs font-bold tracking-widest text-slate-500 dark:text-slate-400 uppercase mb-3">
+                  <h4 className="text-xs font-bold tracking-widest text-slate-600 dark:text-slate-400 uppercase mb-3">
                     {aw.tabs.techTools}
                   </h4>
                   <div className="flex flex-wrap gap-2">

@@ -307,7 +307,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
               </button>
             )}
           </div>
-          <div className="mt-2 text-center text-xs font-medium text-slate-500 dark:text-slate-400">
+          <div className="mt-2 text-center text-xs font-medium text-slate-600 dark:text-slate-400">
             {countLabel}
           </div>
         </div>
@@ -534,7 +534,7 @@ const Projects: React.FC<ProjectsProps> = ({ onProjectSelect }) => {
                       href={project.liveUrl}
                       target="_blank"
                       rel="nofollow noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition cursor-pointer"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-purple-600 dark:hover:text-lime-400 transition cursor-pointer"
                       title={pr.liveSite}
                     >
                       <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />

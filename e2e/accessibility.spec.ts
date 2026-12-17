@@ -36,6 +36,21 @@ test.describe("WCAG 2.2 AA Accessibility Audits (EAA 2026 / EN 301 549)", () => 
     // Toggle theme to light
     const themeButton = page.getByRole("button", { name: /switch to (light|dark) mode/i });
     await themeButton.click();
+    await expect(page.locator("html")).not.toHaveClass(/dark/);
+    await page.evaluate(async () => {
+      // Allow React/CSS style recalculation to enqueue theme transitions before awaiting completion
+      await new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve()))
+      );
+      const transitions = document
+        .getAnimations()
+        .filter(
+          (animation) =>
+            animation instanceof CSSTransition ||
+            animation.effect?.getComputedTiming().iterations !== Infinity
+        );
+      await Promise.all(transitions.map((animation) => animation.finished.catch(() => undefined)));
+    });
 
     const accessibilityScanResults = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
