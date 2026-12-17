@@ -1,40 +1,67 @@
-# Hi there! I'm Artur Yusupov 
+# Artur Yusupov
 
-I am a results-driven **Full-Stack Web Engineer** with **5+ years of experience** engineering, scaling, and technically optimizing high-load platforms, with a deep architectural specialization in WordPress. 
+**Senior Fullstack Web Engineer | React 19, Next.js 16 & Enterprise / Headless WordPress | AI & Hybrid RAG**
 
-My expertise lies at the sharp intersection of modern frontend ecosystems (**React, Next.js, TypeScript**) and enterprise-grade WordPress engineering—ranging from custom PHP 8+ architectures and secure plugin development to high-performance Headless CMS configurations and deep performance engineering.
+Spain (CET) · **EU Work Permit / NIE (No Visa Sponsorship Required)** · Open to Senior Roles (Remote Spain/EU) & Technical Consulting
 
----
-
-### My Core Engineering Philosophy
-
-I follow a sophisticated, **AI-first engineering philosophy**. Rather than treating AI as a simple autocomplete tool, I systematically integrate next-generation agentic systems (Claude Code, Cursor, Google Antigravity) directly into the Software Development Life Cycle (SDLC) using a **Spec-Driven AI Harness Architecture (SDD)**:
-1. **Define Specifications First:** I draft the technical specification and architectural contracts before writing code.
-2. **AI Harnessing & Verification:** I use agentic AI tools to build, refactor, and verify implementations bounded by strict constraints and automated static checks (`tsc --noEmit`, `eslint`).
-3. **Rigorous Quality Control & DevSecOps:** Every commit is validated via automated CI/CD security pipelines (SAST, SCA 0-vulnerability gating).
-
-This workflow accelerates development velocity by **3x**, minimizes technical debt, and drastically compresses time-to-market while enforcing absolute code quality, security, and architectural integrity.
+[![Portfolio](https://img.shields.io/badge/Portfolio-yusupovartur.com-0f172a?style=flat-square)](https://www.yusupovartur.com/en)
+[![Resume PDF](https://img.shields.io/badge/Resume-ATS%20PDF-1d4ed8?style=flat-square)](https://www.yusupovartur.com/resume/Artur_Yusupov_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-artur--iusupov-0a66c2?style=flat-square)](https://www.linkedin.com/in/artur-iusupov/)
+[![Engineering Blog](https://img.shields.io/badge/Blog-52%20Deep--Dives-15803d?style=flat-square)](https://www.yusupovartur.com/en/blog)
 
 ---
 
-### Technical Toolkit
+## About Me
 
-- **Frontend & App Engineering:** React 19, Next.js 15, TypeScript 6.x, Tailwind CSS v4, Trilingual i18n (English, Ukrainian, Spanish), JavaScript (ES6+), HTML5/CSS3
-- **Backend & CMS Architecture:** PHP 8.x (OOP, WPCS, PSR-12), WordPress Core, Custom Plugins & Themes from scratch, Headless WordPress REST/GraphQL APIs
-- **DevSecOps & CI/CD:** GitHub Actions (Automated SAST/SCA security gates, minutes-optimized workflows), Nginx, Apache, Cloudflare DNS/WAF, SSL/TLS, Git version control
-- **SEO & Marketing Tech:** Technical SEO, Generative Engine Optimization (GEO), Schema.org Microdata, Server-Side Google Tag Manager (sGTM), RGPD / LOPDGDD compliance
-- **AI Tooling & Agent Harnessing:** Claude Code, Cursor, Google Antigravity, Gemini Notebook, Prompt/Context Engineering, Model Context Protocol (MCP)
+Senior Fullstack Engineer with **5+ years of commercial experience** architecting, scaling, and optimizing production web platforms across US and European markets.
+
+My engineering focus bridges two complementary tracks:
+- **Modern Fullstack React / Next.js:** React 19 (Server Components), Next.js 16 LTS (App Router, SSG/SSR/ISR, Turbopack), TypeScript 6.0 (strict zero-`any`), Tailwind CSS v4, Zustand v5, Supabase (PostgreSQL + RLS), and Cloudflare Workers + Static Assets.
+- **Enterprise & Headless WordPress:** Bespoke OOP PHP 8.x themes and plugins built from scratch without bloated page builders, ACF Pro, WooCommerce HPOS + Redis, WP REST / WPGraphQL decoupling, and sub-second Core Web Vitals.
+
+I work as a solo product engineer backed by a disciplined **Spec-Driven Development (SDD)** and **Test-Driven Development (TDD)** AI workflow, combining automated regression suites (`Vitest`, `Playwright + @axe-core`) with strict EU regulatory compliance (**WCAG 2.2 AA / EAA Ley 11/2023**, **GDPR/LOPDGDD**, and **EU AI Act Reg. 2026/1744 Art. 50**).
 
 ---
 
-### Connect with Me
+## Independent Production Systems
 
-- **Portfolio Website (Live):** [yusupovwebart.github.io/Portfolio](https://yusupovwebart.github.io/Portfolio/)
+| Product | Architecture & Highlights | Live |
+| :--- | :--- | :--- |
+| **Fullstack AI Lab** | Interactive EdTech platform on **Next.js 16, React 19 & Supabase** (PostgreSQL RLS + dual-tier PRO entitlements) with an in-browser **WASM WordPress / PHP 8.4 Playground (SQLite VFS)**, rubric-driven AI Technical Interview Simulator, NotebookLM audio prompt engine, and native **Rust MDX-RS** builds across **1,135+ lessons**. | [fullstackailab.com](https://www.fullstackailab.com) |
+| **Unitrition** | Full-stack food composition calculator, meal builder, and **EU 1169/2011 & US FDA 21 CFR 101.9** nutrition label studio built with **Headless WordPress, Next.js 16 App Router, React 19 RSC, Supabase, local-first IndexedDB**, and an Express API normalizing USDA FoodData Central, ANSES CIQUAL, and Open Food Facts across 11 dietary frameworks. | [unitrition.info](https://unitrition.info) |
+| **Portfolio & Hybrid RAG Platform** | **Next.js 16.4 LTS + Cloudflare Workers** platform pre-rendering **536 localized static routes** (EN/UA/ES/DE) across **71 projects** and **52 technical deep-dives**, featuring a build-time precomputed **Hybrid RAG assistant** (`Okapi BM25 + Damerau-Levenshtein + Cosine`, `1.22ms` median Edge CPU), HMAC-SHA256 rate limiting, and a 9-gate GitHub Actions DevSecOps pipeline. | [yusupovartur.com](https://www.yusupovartur.com/en) |
+
+---
+
+## Core Engineering Stack
+
+- **Frontend & Fullstack:** React 19, Next.js 16 LTS, TypeScript 6.0 (strict zero-`any`), JavaScript (ES6+), Zustand v5, Tailwind CSS v4, Vite 8 / Rolldown, Semantic HTML5, Vitest, React Testing Library, Playwright + `@axe-core`
+- **WordPress & Backend:** OOP PHP 8.x (PSR-12, WPCS), WordPress Core Internals, Custom Gutenberg Blocks, ACF Pro, WooCommerce HPOS, Headless WP (`WP REST` / `WPGraphQL`), Supabase (PostgreSQL, RLS, Auth, PostgREST), Node.js, Express, MySQL, Redis
+- **AI Engineering & Hybrid RAG:** Okapi BM25 + Semantic Retrieval, Context-Grounded Generation, Zod Structured Outputs, OpenAI & Gemini APIs, Spec-Driven Development (SDD), TDD AI Harness, MCP, Claude Code, Cursor, Antigravity
+- **GEO, Accessibility & DevSecOps:** `llms.txt`, Schema.org JSON-LD, WCAG 2.2 AA / EAA (`Ley 11/2023`, `EN 301 549`), EU AI Act (`Reg. (EU) 2026/1744 Art. 50`), GDPR Consent Mode v2, Cloudflare Workers & WAF, GitHub Actions CI/CD (Gitleaks, SAST/SCA, LHCI)
+
+---
+
+## Recent Engineering Writing (52 Articles)
+
+- [Upgrading Next.js 15 to 16 LTS & Preparing for TypeScript 6 / 7 (tsgo): Production Migration Checklist](https://www.yusupovartur.com/en/blog/migrating-nextjs-15-to-16-lts-typescript-6-7-guide)
+- [Migrating Next.js 16 from Vercel to Cloudflare Workers: $0/Month Unlimited Static Assets & 1.22ms Hybrid RAG](https://www.yusupovartur.com/en/blog/migrating-nextjs-16-vercel-to-cloudflare-workers-zero-cost-rag)
+- [Fullstack AI Lab Architecture: Compiling 1,135+ MDX Lessons in 90s with Next.js 16 & Rust MDX-RS](https://www.yusupovartur.com/en/blog/fullstack-ai-lab-interactive-edtech-architecture)
+- [Unitrition Architecture: Food Composition Calculator & Label Studio with Next.js 16 & Headless WordPress](https://www.yusupovartur.com/en/blog/unitrition-headless-food-composition-architecture)
+- [Autonomous Hybrid RAG Architecture: In-Browser Retrieval, Generative UI & Next.js 16 SSG](https://www.yusupovartur.com/en/blog/autonomous-hybrid-rag-architecture-browser)
+
+Browse all 52 articles or inspect [llms.txt](https://www.yusupovartur.com/llms.txt) and [RSS Feed](https://www.yusupovartur.com/feed.xml).
+
+---
+
+## Connect
+
+- **Website & Case Studies (71 Projects):** [yusupovartur.com/en](https://www.yusupovartur.com/en)
+- **ATS Resume (PDF):** [Artur_Yusupov_Resume.pdf](https://www.yusupovartur.com/resume/Artur_Yusupov_Resume.pdf)
 - **LinkedIn:** [linkedin.com/in/artur-iusupov](https://www.linkedin.com/in/artur-iusupov/)
-- **X (Twitter):** [x.com/yusupovwebart](https://x.com/yusupovwebart)
-- **GitHub:** [github.com/YusupovWebArt](https://github.com/YusupovWebArt)
-- **Direct Contact:** Available via the interactive AI Chatbot and secure contact forms on my portfolio!
+- **X / Twitter:** [@yusupovwebart](https://x.com/yusupovwebart)
+- **Direct Contact:** [yusupovartur.com/en#contact](https://www.yusupovartur.com/en#contact)
 
 ---
 
-*Note: To use this as your GitHub profile README, copy this file into a public repository named `YusupovWebArt/YusupovWebArt`.*
+*Note: To display this as your GitHub Profile README on `github.com/YusupovWebArt`, create a public repository named `YusupovWebArt/YusupovWebArt` and place this content in its `README.md`.*
