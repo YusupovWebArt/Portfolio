@@ -6,10 +6,10 @@
 - Ukrainian Version: https://www.yusupovartur.com/ua
 - Spanish Version: https://www.yusupovartur.com/es
 - German Version (DACH): https://www.yusupovartur.com/de
-- Engineering Blog (53 Articles): https://www.yusupovartur.com/en/blog
+- Engineering Blog (54 Articles): https://www.yusupovartur.com/en/blog
 - RSS / Atom Feed: https://www.yusupovartur.com/feed.xml
 - Extended Context: https://www.yusupovartur.com/llms-full.txt
-- Sitemap (540 Localized URLs): https://www.yusupovartur.com/sitemap.xml
+- Sitemap (544 Localized URLs): https://www.yusupovartur.com/sitemap.xml
 - LinkedIn: https://www.linkedin.com/in/artur-iusupov/
 - Twitter / X: https://x.com/yusupovwebart
 - GitHub: https://github.com/YusupovWebArt
@@ -34,7 +34,7 @@
 
 ## Personal Flagship Products
 
-- [Next.js 16 & Hybrid RAG Portfolio Platform](https://www.yusupovartur.com/en/projects/yusupovartur-nextjs-portfolio): Enterprise fullstack platform with React 19 Server Components, autonomous Hybrid RAG engine indexing 71 case studies and 53 engineering articles across 540 localized SSG routes (EN/UA/ES/DE), and WCAG 2.2 AA compliance.
+- [Next.js 16 & Hybrid RAG Portfolio Platform](https://www.yusupovartur.com/en/projects/yusupovartur-nextjs-portfolio): Enterprise fullstack platform with React 19 Server Components, autonomous Hybrid RAG engine indexing 71 case studies and 54 engineering articles across 544 localized SSG routes (EN/UA/ES/DE), and WCAG 2.2 AA compliance.
 - [Fullstack AI Lab](https://www.yusupovartur.com/en/projects/fullstack-ai-lab): Interactive EdTech platform for Fullstack mastery (React 19, Next.js 16, WordPress core internals, TypeScript) powered by native Rust MDX-RS compilation across 1,135+ lessons, in-browser WASM WordPress 7.0 / PHP 8.4 Playground, AI Technical Interview Engine, Google NotebookLM Audio Overview prompt generator, and Supabase personal cloud progress synchronization. Live: https://www.fullstackailab.com
 - [Unitrition](https://www.yusupovartur.com/en/projects/unitrition): Full-stack food composition calculator, meal builder, and EU 1169/2011 / US FDA nutrition label studio built with Next.js 16 App Router, Headless WordPress, Supabase, local-first IndexedDB, and Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) across 11 balanced dietary frameworks. Live: https://www.unitrition.info
 - [My React Portfolio Website](https://www.yusupovartur.com/en/projects/webart-react-portfolio): High-performance SPA/PWA built with React 19, TypeScript, Tailwind CSS v4, View Transitions API, and Vitest test suite.
@@ -49,7 +49,7 @@
 - [Organic Bed RTL WooCommerce](https://www.yusupovartur.com/en/projects/organic-bed): Bidirectional RTL WooCommerce storefront with automated WebP pipeline and sub-second checkout.
 - [Kidzely Shopify Store](https://www.yusupovartur.com/en/projects/kidzely): International Shopify Liquid e-commerce storefront with optimized checkout conversion and mobile UX.
 
-## Engineering Blog & Architectural Deep Dives (53 Articles)
+## Engineering Blog & Architectural Deep Dives (54 Articles)
 
 - [In-Memory Content Cache, Automated Tree Generators & MDX-RS Validator for 1,135+ Lessons in Fullstack AI Lab](https://www.yusupovartur.com/en/blog/fullstack-ai-lab-in-memory-content-cache-tree-generators): Why I built an in-memory content cache (lib/content.ts), automated AST tree generators, and a Rust MDX-RS syntax pre-validator (scripts/validate-content.mjs) to compile 1,135+ MDX lessons and 1,700+ static pages in 1.5 minutes instead of 21.6 minutes.
 - [Zustand v5, Base UI & Tailwind CSS v4: Engineering Interactive Architecture Simulators in Fullstack AI Lab](https://www.yusupovartur.com/en/blog/fullstack-ai-lab-zustand-v5-base-ui-interactive-simulators): Why I paired Zustand v5 with Base UI, Lucide React, Tailwind CSS v4, and React 19.2 instead of Redux Toolkit or heavy component suites for <ArchitectureFlow>, outage simulators, and Leitner flashcards in Fullstack AI Lab.
@@ -104,3 +104,4 @@
 - [Automated Accessibility Testing in CI/CD: Building a Zero-Regression Pipeline with Axe-Core, Playwright & GitHub Actions](https://www.yusupovartur.com/en/blog/automated-accessibility-testing-cicd-axe-playwright): A deep architectural guide to integrating automated accessibility testing into modern CI/CD pipelines. Using @axe-core/playwright, custom rule sets, color contrast matrix validation across light/dark modes, and automated PR quality gates to enforce WCAG 2.2 AA compliance before deployment.
 - [Context Caching in Gemini 2.5 & Claude 3.7: Slashing LLM API Costs by 80% in Production AI Systems](https://www.yusupovartur.com/en/blog/context-caching-llm-api-cost-optimization): A production engineering guide to implementing context caching with Google Gemini 2.5 and Anthropic Claude 3.7. Prefix token reuse, KV-cache lifetime management, Time-to-First-Token (TTFT) reduction from 3.2s to 420ms, and architectural benchmarks in real-world Next.js 16 RAG systems.
 - [Local-First In-Browser LLMs via WebGPU: Zero-Server Privacy-Preserving Inference in Modern Web Apps](https://www.yusupovartur.com/en/blog/in-browser-llm-webgpu-zero-server-inference): An architectural deep-dive on running quantized 1B-3B parameter Large Language Models (Llama 3.2, Gemma 2, SmolLM2) directly inside client web browsers using WebGPU, Transformers.js v3, and ONNX Runtime Web. Zero hosting costs, 100% offline capability, zero data exfiltration, and sub-second token streaming.
+- [HSTS (HTTP Strict Transport Security): Preventing Public Wi-Fi Downgrades, Securing PWAs & Meeting GDPR Article 32](https://www.yusupovartur.com/en/blog/hsts-strict-transport-security-https-pwa-gdpr): Why HTTPS redirects alone leave the first request exposed on public Wi-Fi, how Strict-Transport-Security enforces browser-side HTTPS before any network packet leaves the device, why Service Workers (sw.js) and GDPR Art. 32 depend on it, and how I roll it out safely once SSL is Active.

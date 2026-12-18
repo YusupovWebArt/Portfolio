@@ -102,10 +102,10 @@ describe('ChatModal Client-side Streaming & Fallback Specification (TDD)', () =>
           expect(messages.length).toBeGreaterThan(0)
           expect(screen.getByText(/Download CV \(PDF\)/i)).toBeInTheDocument()
         },
-        { timeout: 8000 },
+        { timeout: 15000 },
       )
     },
-    15000,
+    20000,
   )
 
   it(

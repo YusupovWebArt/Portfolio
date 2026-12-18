@@ -52,6 +52,7 @@ import { eaa2026EcommerceCompliancePost } from './posts/eaa-2026-compliance-ecom
 import { automatedAccessibilityTestingCicdPost } from './posts/automated-accessibility-testing-cicd-axe-playwright'
 import { contextCachingLlmApiCostsPost } from './posts/context-caching-llm-api-cost-optimization'
 import { inBrowserLlmWebGpuPost } from './posts/in-browser-llm-webgpu-zero-server-inference'
+import { hstsStrictTransportSecurityPost } from './posts/hsts-strict-transport-security-https-pwa-gdpr'
 
 export * from './types'
 
@@ -109,6 +110,7 @@ export const allBlogPosts: BlogPost[] = [
   automatedAccessibilityTestingCicdPost,
   contextCachingLlmApiCostsPost,
   inBrowserLlmWebGpuPost,
+  hstsStrictTransportSecurityPost,
 ]
 
 export function getAllBlogPosts(): BlogPost[] {
