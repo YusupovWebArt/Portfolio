@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="hstsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07131f" />
+      <stop offset="50%" stop-color="#030712" />
+      <stop offset="100%" stop-color="#0b1526" />
+    </linearGradient>
+    <linearGradient id="emeraldShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="lockStroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <pattern id="hstsGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#hstsBg)" />
+  <rect width="1200" height="630" fill="url(#hstsGrid)" />
+
+  <circle cx="290" cy="240" r="220" fill="#10b981" opacity="0.08" />
+  <circle cx="900" cy="340" r="240" fill="#06b6d4" opacity="0.08" />
+
+  <rect x="70" y="64" width="1060" height="502" rx="24" fill="#0f172a" stroke="#1e293b" stroke-width="2" opacity="0.96" />
+  <rect x="70" y="64" width="1060" height="502" rx="24" fill="none" stroke="#10b981" stroke-width="1" stroke-opacity="0.35" />
+
+  <circle cx="110" cy="100" r="6" fill="#f43f5e" />
+  <circle cx="132" cy="100" r="6" fill="#eab308" />
+  <circle cx="154" cy="100" r="6" fill="#10b981" />
+  <text x="184" y="105" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600">HTTP/2 200 OK - Strict-Transport-Security: max-age=63072000; includeSubDomains</text>
+
+  <!-- Left Shield & Lock Emblem -->
+  <g transform="translate(120, 175)">
+    <path d="M120 10 L220 48 V126 C220 192 176 244 120 268 C64 244 20 192 20 126 V48 Z" fill="#064e3b" fill-opacity="0.45" stroke="url(#emeraldShield)" stroke-width="3" />
+    <rect x="88" y="122" width="64" height="52" rx="10" fill="#0f172a" stroke="url(#lockStroke)" stroke-width="3" />
+    <path d="M100 122 V102 C100 90 108 82 120 82 C132 82 140 90 140 102 V122" fill="none" stroke="url(#lockStroke)" stroke-width="3" stroke-linecap="round" />
+    <circle cx="120" cy="146" r="6" fill="#34d399" />
+    <text x="120" y="218" text-anchor="middle" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700">HTTPS ONLY</text>
+  </g>
+
+  <!-- Right Title & Pillars -->
+  <g transform="translate(405, 170)">
+    <rect x="0" y="0" width="225" height="32" rx="16" fill="#064e3b" stroke="#10b981" stroke-width="1" />
+    <text x="112" y="21" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">TRANSPORT SECURITY + GDPR</text>
+
+    <text x="0" y="82" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-size="44" font-weight="800">HSTS: Zero-HTTP</text>
+    <text x="0" y="134" fill="#38bdf8" font-family="'Plus Jakarta Sans', sans-serif" font-size="40" font-weight="800">Browser Enforcement</text>
+
+    <text x="0" y="180" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="500">Public Wi-Fi MITM Defense, PWA Service Workers &amp; GDPR Art. 32</text>
+
+    <!-- 3 Feature Cards -->
+    <g transform="translate(0, 215)">
+      <rect x="0" y="0" width="208" height="92" rx="12" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
+      <text x="16" y="30" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700">PRE-NETWORK</text>
+      <text x="16" y="54" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600">Local http -&gt; https</text>
+      <text x="16" y="76" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="13">Stops Wi-Fi downgrade</text>
+
+      <rect x="224" y="0" width="208" height="92" rx="12" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
+      <text x="240" y="30" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700">PWA + SW.JS</text>
+      <text x="240" y="54" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600">Offline Reliability</text>
+      <text x="240" y="76" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="13">Secure context enforced</text>
+
+      <rect x="448" y="0" width="208" height="92" rx="12" fill="#020617" stroke="#1e293b" stroke-width="1.5" />
+      <text x="464" y="30" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700">GDPR ART. 32</text>
+      <text x="464" y="54" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600">Audit Compliant</text>
+      <text x="464" y="76" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="13">Active SSL prerequisite</text>
+    </g>
+  </g>
+</svg>
