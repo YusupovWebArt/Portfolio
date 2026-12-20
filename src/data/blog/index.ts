@@ -1,4 +1,5 @@
 import type { BlogPost, BlogLocale } from './types'
+import { fullstackAiLabNextjsRouteHandlersBlueprintApiPost } from './posts/fullstack-ai-lab-nextjs-route-handlers-blueprint-api'
 import { migratingNextjs15To16LtsTypescript67Post } from './posts/migrating-nextjs-15-to-16-lts-typescript-6-7-guide'
 import { fullstackAiLabInMemoryContentCacheTreeGeneratorsPost } from './posts/fullstack-ai-lab-in-memory-content-cache-tree-generators'
 import { fullstackAiLabZustandBaseUiSimulatorsPost } from './posts/fullstack-ai-lab-zustand-v5-base-ui-interactive-simulators'
@@ -57,6 +58,7 @@ import { hstsStrictTransportSecurityPost } from './posts/hsts-strict-transport-s
 export * from './types'
 
 export const allBlogPosts: BlogPost[] = [
+  fullstackAiLabNextjsRouteHandlersBlueprintApiPost,
   fullstackAiLabInMemoryContentCacheTreeGeneratorsPost,
   fullstackAiLabZustandBaseUiSimulatorsPost,
   fullstackAiLabSupabaseAuthPostgrestXpPost,

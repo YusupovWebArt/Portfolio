@@ -25,13 +25,13 @@ describe('BlogCatalogView Specification (TDD)', () => {
     // Shopify article should appear
     expect(screen.getByText(/Shopify Liquid vs Custom WooCommerce/i)).toBeDefined()
     // Unrelated page 1 article should NOT be visible while searching 'Liquid'
-    expect(screen.queryByText(/Autonomous Hybrid RAG/i)).toBeNull()
+    expect(screen.queryByText(allBlogPosts[1].title.en)).toBeNull()
 
     // Clear search
     const clearBtn = screen.getByLabelText(/Clear search/i)
     fireEvent.click(clearBtn)
     expect(screen.getByText(allBlogPosts[0].title.en)).toBeDefined()
-    expect(screen.getAllByText(/Autonomous Hybrid RAG/i).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(allBlogPosts[1].title.en).length).toBeGreaterThan(0)
   })
 
   it('filters articles by clicking category pills in the sidebar', () => {
