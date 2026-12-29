@@ -1,4 +1,5 @@
 import type { BlogPost, BlogLocale } from './types'
+import { unitritionRecharts3CodeSplittingNutritionChartsPost } from './posts/unitrition-recharts-3-code-splitting-nutrition-charts'
 import { unitritionHeadlessWordpressWpRestApiNextjs16Post } from './posts/unitrition-headless-wordpress-wp-rest-api-nextjs-16'
 import { fullstackAiLabNextjsRouteHandlersBlueprintApiPost } from './posts/fullstack-ai-lab-nextjs-route-handlers-blueprint-api'
 import { migratingNextjs15To16LtsTypescript67Post } from './posts/migrating-nextjs-15-to-16-lts-typescript-6-7-guide'
@@ -59,6 +60,7 @@ import { hstsStrictTransportSecurityPost } from './posts/hsts-strict-transport-s
 export * from './types'
 
 export const allBlogPosts: BlogPost[] = [
+  unitritionRecharts3CodeSplittingNutritionChartsPost,
   unitritionHeadlessWordpressWpRestApiNextjs16Post,
   fullstackAiLabNextjsRouteHandlersBlueprintApiPost,
   fullstackAiLabInMemoryContentCacheTreeGeneratorsPost,
