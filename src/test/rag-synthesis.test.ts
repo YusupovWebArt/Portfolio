@@ -147,7 +147,7 @@ describe('RAG Synthesis & Multilingual Routing Specification (TDD)', () => {
       const showcaseDe = resolveCategoryOrTechShowcase('Zeig mir Next.js Projekte', 'de')
       expect(showcaseDe).toBeDefined()
       expect(showcaseDe?.projectSlugs).toContain('fullstack-ai-lab')
-      expect(showcaseDe?.answer).toContain('Next.js 16 Portfolio Platform')
+      expect(showcaseDe?.answer).toContain('Next.js 16 & Hybrid RAG Portfolio Platform')
     })
 
     it('should synthesize German RAG answers for blog and stack comparison queries', () => {

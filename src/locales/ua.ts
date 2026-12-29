@@ -1,3 +1,4 @@
+import { SITE_STATS } from '../lib/ai/generated/site-stats.generated'
 import type { Translation } from './types'
 
 export const ua: Translation = {
@@ -152,7 +153,7 @@ export const ua: Translation = {
           },
           portfolioPlatform: {
             label: 'Платформа-портфоліо (yusupovartur.com):',
-            text: 'Next.js 16 SSG-платформа з генерацією 536+ маршрутів для 71 проєкту та 52 статей, автономним Hybrid RAG та доступністю WCAG 2.2 AA.',
+            text: `Next.js 16 SSG-платформа з генерацією ${SITE_STATS.staticPagesCount} статичних сторінок (${SITE_STATS.localizedUrlsCount} локалізованих URL) для ${SITE_STATS.projectsCount} проєктів та ${SITE_STATS.blogPostsCount} статей, автономним Hybrid RAG та доступністю WCAG 2.2 AA.`,
           },
         },
       },
@@ -790,7 +791,7 @@ export const ua: Translation = {
       highlight: 'видатне',
     },
     description:
-      'Готові втілити ваш проєкт у життя? Оберіть прямий канал зв\'язку в один клік нижче або запитайте мого Hybrid RAG AI-асистента, навченого на всіх 71 проєктах і 52 статтях портфоліо.',
+      `Готові втілити ваш проєкт у життя? Оберіть прямий канал зв'язку в один клік нижче або запитайте мого Hybrid RAG AI-асистента, навченого на всіх ${SITE_STATS.projectsCount} проєктах і ${SITE_STATS.blogPostsCount} статтях портфоліо.`,
     directChannels: "Прямі канали зв'язку",
     followCredentials: 'Соціальні мережі та профілі',
     reveal: {
@@ -816,7 +817,7 @@ export const ua: Translation = {
       placeholder: 'Напишіть своє запитання...',
       clearButton: 'Очистити',
       sendButton: 'Надіслати',
-      welcomeMessage: 'Повідомлення про ШІ (ст. 50 EU AI Act): Привіт! Я автоматизований Hybrid RAG AI-асистент Артура - ви спілкуєтеся із системою штучного інтелекту, а не з людиною. У моїй базі проіндексовано всі 71 кейс та 52 інженерні статті портфоліо. Запитуйте про архітектуру, стек або оцінку проєкту!',
+      welcomeMessage: `Повідомлення про ШІ (ст. 50 EU AI Act): Привіт! Я автоматизований Hybrid RAG AI-асистент Артура - ви спілкуєтеся із системою штучного інтелекту, а не з людиною. У моїй базі проіндексовано всі ${SITE_STATS.projectsCount} кейсів та ${SITE_STATS.blogPostsCount} інженерних статей портфоліо. Запитуйте про архітектуру, стек або оцінку проєкту!`,
       aiDisclosureShort: 'Повідомлення ст. 50 EU AI Act: Ви взаємодієте з автоматизованим ШІ-асистентом (Hybrid RAG), а не з людиною.',
       aiDisclosure: 'Прозорість ШІ (ст. 50 EU AI Act): Відповіді в цій консолі генеруються автоматично системою штучного інтелекту на основі документації портфоліо і не є юридично зобов\'язуючою комерційною офертою.',
       aiPrivacyLink: 'Приватність та ШІ',

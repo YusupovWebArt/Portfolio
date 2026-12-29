@@ -1,3 +1,4 @@
+import { SITE_STATS } from '../lib/ai/generated/site-stats.generated'
 import type { Translation } from './types'
 
 export const de: Translation = {
@@ -152,7 +153,7 @@ export const de: Translation = {
           },
           portfolioPlatform: {
             label: 'Portfolio-Plattform (yusupovartur.com):',
-            text: 'Next.js 16 SSG-Plattform mit 536+ vorgerenderten lokalisierten Routen über 71 Projekte und 52 Artikel mit autonomem Hybrid-RAG und WCAG 2.2 AA.',
+            text: `Next.js 16 SSG-Plattform mit ${SITE_STATS.staticPagesCount} vorgerenderten statischen Seiten (${SITE_STATS.localizedUrlsCount} lokalisierte URLs) über ${SITE_STATS.projectsCount} Projekte und ${SITE_STATS.blogPostsCount} Artikel mit autonomem Hybrid-RAG und WCAG 2.2 AA.`,
           },
         },
       },
@@ -790,7 +791,7 @@ export const de: Translation = {
       highlight: 'Außergewöhnliches',
     },
     description:
-      'Bereit für Ihr nächstes Projekt? Wählen Sie unten einen direkten 1-Klick-Kanal oder fragen Sie meinen hybriden RAG-KI-Assistenten, trainiert auf allen 71 Projekten und 52 Fachartikeln.',
+      `Bereit für Ihr nächstes Projekt? Wählen Sie unten einen direkten 1-Klick-Kanal oder fragen Sie meinen hybriden RAG-KI-Assistenten, trainiert auf allen ${SITE_STATS.projectsCount} Projekten und ${SITE_STATS.blogPostsCount} Fachartikeln.`,
     directChannels: 'Direkte Kanäle',
     followCredentials: 'Profile & Nachweise',
     reveal: {
@@ -816,7 +817,7 @@ export const de: Translation = {
       placeholder: 'Frage eingeben...',
       clearButton: 'Löschen',
       sendButton: 'Senden',
-      welcomeMessage: 'KI-Hinweis (Art. 50 EU AI Act): Hallo! Ich bin Arturs automatisierter Hybrid-RAG-KI-Assistent - Sie interagieren mit einem System künstlicher Intelligenz, nicht mit einem Menschen. Ich habe alle 71 Fallstudien und 52 Fachartikel indexiert. Fragen Sie mich gerne zu Architektur, Tech-Stack oder Projektumfang!',
+      welcomeMessage: `KI-Hinweis (Art. 50 EU AI Act): Hallo! Ich bin Arturs automatisierter Hybrid-RAG-KI-Assistent - Sie interagieren mit einem System künstlicher Intelligenz, nicht mit einem Menschen. Ich habe alle ${SITE_STATS.projectsCount} Fallstudien und ${SITE_STATS.blogPostsCount} Fachartikel indexiert. Fragen Sie mich gerne zu Architektur, Tech-Stack oder Projektumfang!`,
       aiDisclosureShort: 'Hinweis gem. Art. 50 EU AI Act: Sie interagieren mit einem automatisierten KI-Assistenten (Hybrid RAG), nicht mit einem Menschen.',
       aiDisclosure: 'Transparenzhinweis (Art. 50 EU AI Act): Antworten in dieser Konsole werden automatisch durch ein KI-System auf Basis der Portfolio-Dokumentation erzeugt und stellen kein verbindliches Vertragsangebot dar.',
       aiPrivacyLink: 'Datenschutz & KI',

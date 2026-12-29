@@ -1,3 +1,4 @@
+import { SITE_STATS } from '../lib/ai/generated/site-stats.generated'
 import type { Translation } from './types'
 
 export const en: Translation = {
@@ -153,7 +154,7 @@ export const en: Translation = {
           },
           portfolioPlatform: {
             label: 'Portfolio Platform (yusupovartur.com):',
-            text: 'Next.js 16 SSG platform pre-rendering 536+ localized routes across 71 projects and 52 articles with autonomous Hybrid RAG and WCAG 2.2 AA.',
+            text: `Next.js 16 SSG platform pre-rendering ${SITE_STATS.staticPagesCount} static pages (${SITE_STATS.localizedUrlsCount} localized URLs) across ${SITE_STATS.projectsCount} projects and ${SITE_STATS.blogPostsCount} articles with autonomous Hybrid RAG and WCAG 2.2 AA.`,
           },
         },
       },
@@ -791,7 +792,7 @@ export const en: Translation = {
       highlight: 'extraordinary',
     },
     description:
-      'Ready to bring your project to life? Choose a direct 1-click channel below or ask my Hybrid RAG AI assistant trained on all 71 portfolio projects and 52 engineering articles.',
+      `Ready to bring your project to life? Choose a direct 1-click channel below or ask my Hybrid RAG AI assistant trained on all ${SITE_STATS.projectsCount} portfolio projects and ${SITE_STATS.blogPostsCount} engineering articles.`,
     directChannels: 'Direct Channels',
     followCredentials: 'Follow Credentials',
     reveal: {
@@ -817,7 +818,7 @@ export const en: Translation = {
       placeholder: 'Type a question...',
       clearButton: 'Clear',
       sendButton: 'Send',
-      welcomeMessage: "Automated AI Assistant (EU AI Act Art. 50): Hi! I am Artur's automated Hybrid RAG AI assistant - you are interacting with an artificial intelligence system, not a human. I have indexed all 71 portfolio case studies and 52 engineering articles. Ask me about architectures, tech stacks, or project scoping!",
+      welcomeMessage: `Automated AI Assistant (EU AI Act Art. 50): Hi! I am Artur's automated Hybrid RAG AI assistant - you are interacting with an artificial intelligence system, not a human. I have indexed all ${SITE_STATS.projectsCount} portfolio case studies and ${SITE_STATS.blogPostsCount} engineering articles. Ask me about architectures, tech stacks, or project scoping!`,
       aiDisclosureShort: 'EU AI Act Art. 50 Notice: You are interacting with an automated Hybrid RAG AI assistant, not a human.',
       aiDisclosure: 'Transparency Notice (EU AI Act Art. 50): Responses in this console are generated automatically by an artificial intelligence system grounded in portfolio documentation and do not constitute binding legal or commercial offers.',
       aiPrivacyLink: 'AI & Privacy Policy',

@@ -1,3 +1,4 @@
+import { SITE_STATS } from '../lib/ai/generated/site-stats.generated'
 import type { Translation } from './types'
 
 export const es: Translation = {
@@ -152,7 +153,7 @@ export const es: Translation = {
           },
           portfolioPlatform: {
             label: 'Plataforma de portafolio (yusupovartur.com):',
-            text: 'Plataforma SSG Next.js 16 con más de 536 rutas localizadas para 71 proyectos y 52 artículos, motor autónomo Hybrid RAG y accesibilidad WCAG 2.2 AA.',
+            text: `Plataforma SSG Next.js 16 con ${SITE_STATS.staticPagesCount} páginas estáticas (${SITE_STATS.localizedUrlsCount} URLs localizadas) para ${SITE_STATS.projectsCount} proyectos y ${SITE_STATS.blogPostsCount} artículos, motor autónomo Hybrid RAG y accesibilidad WCAG 2.2 AA.`,
           },
         },
       },
@@ -790,7 +791,7 @@ export const es: Translation = {
       highlight: 'extraordinario',
     },
     description:
-      '¿Listo para dar vida a su proyecto? Elija un canal directo en un clic a continuación o consulte a mi asistente Hybrid RAG IA entrenado con los 71 proyectos y 52 artículos técnicos del portfolio.',
+      `¿Listo para dar vida a su proyecto? Elija un canal directo en un clic a continuación o consulte a mi asistente Hybrid RAG IA entrenado con los ${SITE_STATS.projectsCount} proyectos y ${SITE_STATS.blogPostsCount} artículos técnicos del portfolio.`,
     directChannels: 'Canales directos',
     followCredentials: 'Redes sociales y perfiles',
     reveal: {
@@ -816,7 +817,7 @@ export const es: Translation = {
       placeholder: 'Escriba su pregunta...',
       clearButton: 'Limpiar',
       sendButton: 'Enviar',
-      welcomeMessage: 'Aviso de IA (Art. 50 Reglamento Europeo de IA): ¡Hola! Soy el asistente automatizado Hybrid RAG de Artur - está interactuando con un sistema de inteligencia artificial, no con una persona. He indexado los 71 casos de estudio y 52 artículos de ingeniería. ¡Pregúnteme sobre arquitecturas, stacks o estimación de alcance!',
+      welcomeMessage: `Aviso de IA (Art. 50 Reglamento Europeo de IA): ¡Hola! Soy el asistente automatizado Hybrid RAG de Artur - está interactuando con un sistema de inteligencia artificial, no con una persona. He indexado los ${SITE_STATS.projectsCount} casos de estudio y ${SITE_STATS.blogPostsCount} artículos de ingeniería. ¡Pregúnteme sobre arquitecturas, stacks o estimación de alcance!`,
       aiDisclosureShort: 'Aviso Art. 50 EU AI Act: Está interactuando con un asistente automatizado de IA (Hybrid RAG), no con una persona.',
       aiDisclosure: 'Nota de transparencia (Art. 50 EU AI Act): Las respuestas de esta consola son generadas automáticamente por un sistema de inteligencia artificial basado en la documentación del portfolio y no constituyen una oferta contractual vinculante.',
       aiPrivacyLink: 'Privacidad e IA',
