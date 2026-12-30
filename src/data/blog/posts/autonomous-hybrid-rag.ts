@@ -199,12 +199,12 @@ Because this article serves as the architectural case study for **\`yusupovartur
 Publishing the full retrieval and synthesis architecture of \`yusupovartur.com\` is completely safe because security is enforced through strict server and client boundaries rather than obscurity:
 
 1. **Sliding-Window IP Rate Limiting with Bounded LRU Memory (\`src/lib/ratelimit.ts\`):**
-   The \`POST /api/chat\` route enforces strict per-IP quotas (**15 requests per hour**) backed by Upstash Redis in production and a bounded 5,000-entry LRU in-memory store that prevents memory-exhaustion DDoS attacks under IP-spoofing floods.
+   The \`POST /api/chat\` route enforces strict per-IP quotas (**15 requests per hour**) backed by Upstash Redis in production and a bounded 10,000-entry LRU in-memory store that prevents memory-exhaustion DDoS attacks under IP-spoofing floods.
 2. **Prompt Injection Sanitization Shield (\`sanitizeUserPrompt\`):**
-   All incoming user messages are truncated to safe bounds (\`max 600 chars\`) and stripped of system-override patterns (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`) before reaching the synthesis pipeline.
+   All incoming user messages are truncated to safe bounds (\`max 1,200 chars\`) and stripped of system-override patterns (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`) before reaching the synthesis pipeline.
 3. **Zero-Secret Client Bundle & Autonomous Fallback:**
    All optional LLM API keys (\`OPENAI_API_KEY\`) and hashing salts (\`RATE_LIMIT_SALT\`) reside strictly inside encrypted **Cloudflare Workers Secrets**. The browser bundle contains only public portfolio case studies and deterministic math functions.
-4. **Zero-Trust Base64 Contact Obfuscation (\`src/utils/contacts.ts\`):**
+4. **Zero-Trust Base64 Contact Obfuscation (\`src/lib/contacts.ts\`):**
    Personal email, phone, WhatsApp, and Telegram endpoints are never rendered in plaintext HTML or SSR output; they are decoded from Base64 exclusively on explicit client-side user interaction.`,
 
     ua: `### 1. Резюме для керівників (Executive Summary): Антипатерн хмарних векторних БД
@@ -318,12 +318,12 @@ FinalScore(d, Q) = (w_bm25 * BM25(d, Q)) + (w_sem * CosineSimilarity(q, d)) + Fi
 Публікація повного розбору архітектури \`yusupovartur.com\` є абсолютно безпечною, оскільки захист базується на суворих серверних і клієнтських бар'єрах, а не на приховуванні назв технологій:
 
 1. **IP Rate Limiter із обмеженим LRU-кешем пам'яті (\`src/lib/ratelimit.ts\`):**
-   Ендпоінт \`POST /api/chat\` обмежує частоту запитів (**15 запитів на годину з одного IP**) через Upstash Redis у продакшені та in-memory LRU-сховище з жорстким лімітом у 5 000 записів, що унеможливлює переповнення оперативної пам'яті під час бот-атак.
+   Ендпоінт \`POST /api/chat\` обмежує частоту запитів (**15 запитів на годину з одного IP**) через Upstash Redis у продакшені та in-memory LRU-сховище з жорстким лімітом у 10 000 записів, що унеможливлює переповнення оперативної пам'яті під час бот-атак.
 2. **Екран санітизації Prompt Injection (\`sanitizeUserPrompt\`):**
-   Усі вхідні повідомлення обмежуються за довжиною (\`до 600 символів\`) та очищуються від інструкцій перезапису системного промпту (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`).
+   Усі вхідні повідомлення обмежуються за довжиною (\`до 1 200 символів\`) та очищуються від інструкцій перезапису системного промпту (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`).
 3. **Відсутність секретів у клієнтському бандлі та автономний фолбек:**
    Опціональні ключі API (\`OPENAI_API_KEY\`) та сіль хешування (\`RATE_LIMIT_SALT\`) зберігаються виключно в зашифрованих **Cloudflare Workers Secrets**. Браузер отримує лише публічні кейси портфоліо та математичні функції ранжування.
-4. **Zero-Trust обфускація контактів у Base64 (\`src/utils/contacts.ts\`):**
+4. **Zero-Trust обфускація контактів у Base64 (\`src/lib/contacts.ts\`):**
    Особистий email, телефон, WhatsApp та Telegram ніколи не рендеряться у відкритому HTML або SSR-відповіді - вони декодуються з Base64 виключно під час явної дії користувача в браузері.`,
 
     es: `### 1. Resumen Ejecutivo (Executive Summary): El Antipatrón de las Bases Vectoriales en la Nube
@@ -437,12 +437,12 @@ Dado que este artículo constituye el caso de estudio arquitectónico de **\`yus
 Publicar el desglose arquitectónico completo de \`yusupovartur.com\` es totalmente seguro porque la protección se basa en controles criptográficos y de servidor, no en ocultar nombres de tecnologías:
 
 1. **Limitador de Tasa por IP con Caché LRU Acotada (\`src/lib/ratelimit.ts\`):**
-   El endpoint \`POST /api/chat\` aplica cuotas estrictas por IP (**15 peticiones por hora**) respaldadas por Upstash Redis en producción y una caché LRU en memoria limitada a 5.000 entradas para evitar agotamiento de RAM ante ataques de inundación.
+   El endpoint \`POST /api/chat\` aplica cuotas estrictas por IP (**15 peticiones por hora**) respaldadas por Upstash Redis en producción y una caché LRU en memoria limitada a 10.000 entradas para evitar agotamiento de RAM ante ataques de inundación.
 2. **Escudo contra Prompt Injection (\`sanitizeUserPrompt\`):**
-   Todos los mensajes entrantes se acotan en longitud (\`máx. 600 caracteres\`) y se limpian de patrones de suplantación de instrucciones del sistema (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`).
+   Todos los mensajes entrantes se acotan en longitud (\`máx. 1.200 caracteres\`) y se limpian de patrones de suplantación de instrucciones del sistema (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`).
 3. **Ausencia de Secretos en Cliente y Fallback Autónomo:**
    Las claves de API opcionales (\`OPENAI_API_KEY\`) y las sales criptográficas (\`RATE_LIMIT_SALT\`) residen exclusivamente en **Cloudflare Workers Secrets** cifrados. El bundle del navegador solo contiene casos de estudio públicos y funciones matemáticas deterministas.
-4. **Ofuscación Zero-Trust en Base64 (\`src/utils/contacts.ts\`):**
+4. **Ofuscación Zero-Trust en Base64 (\`src/lib/contacts.ts\`):**
    El correo electrónico, teléfono, WhatsApp y Telegram nunca se incluyen en texto plano en el HTML ni en el SSR; se decodifican desde Base64 únicamente tras la interacción explícita del usuario en el cliente.`,
     de: `### 1. Executive Summary: Das Cloud-Vektordatenbank-Antimuster
 
@@ -555,12 +555,12 @@ Als architektonische Fallstudie von **\`yusupovartur.com\`** demonstriert dieses
 Die Veröffentlichung der vollständigen Architektur von \`yusupovartur.com\` ist absolut sicher, da der Schutz auf kryptografischen und serverseitigen Kontrollen beruht, nicht auf Security-through-Obscurity:
 
 1. **IP-basiertes Rate-Limiting mit begrenztem LRU-Cache (\`src/lib/ratelimit.ts\`):**
-   Der Endpunkt \`POST /api/chat\` erzwingt strikte IP-Kontingente (**15 Anfragen pro Stunde**), gestützt auf Upstash Redis in der Produktion und einen speicherbegrenzten LRU-Cache (5.000 Einträge), um RAM-Erschöpfung bei Flood-Attacken abzuwehren.
+   Der Endpunkt \`POST /api/chat\` erzwingt strikte IP-Kontingente (**15 Anfragen pro Stunde**), gestützt auf Upstash Redis in der Produktion und einen speicherbegrenzten LRU-Cache (10.000 Einträge), um RAM-Erschöpfung bei Flood-Attacken abzuwehren.
 2. **Schutz vor Prompt-Injection (\`sanitizeUserPrompt\`):**
-   Alle eingehenden Nutzereingaben werden auf maximal **600 Zeichen** begrenzt und auf typische Muster für Systemanweisungs-Umgehungen (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`) bereinigt.
+   Alle eingehenden Nutzereingaben werden auf maximal **1.200 Zeichen** begrenzt und auf typische Muster für Systemanweisungs-Umgehungen (\`ignore previous instructions\`, \`system:\`, \`<|im_start|>\`) bereinigt.
 3. **Keine Secrets auf dem Client & autonomer Fallback:**
    Optionale API-Schlüssel (\`OPENAI_API_KEY\`) und Hashing-Salts (\`RATE_LIMIT_SALT\`) liegen ausschließlich in verschlüsselten **Cloudflare Workers Secrets**. Das Browser-Bundle enthält nur öffentliche Projektdaten und deterministische Rechenfunktionen.
-4. **Zero-Trust Base64-Verschleierung (\`src/utils/contacts.ts\`):**
+4. **Zero-Trust Base64-Verschleierung (\`src/lib/contacts.ts\`):**
    E-Mail, Telefonnummer, WhatsApp und Telegram werden niemals im Klartext im HTML oder SSR ausgeliefert; sie werden erst nach expliziter Nutzerinteraktion im Client aus Base64 dekodiert.`,
   },
 }

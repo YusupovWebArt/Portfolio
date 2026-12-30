@@ -12,22 +12,22 @@ Security is integrated across the entire Software Development Life Cycle (SDLC),
 graph LR
     subgraph Development [1. Code & Local Gates]
         Agent[Developer / AI Agent] --> Lint[ESLint SAST]
-        Agent --> TypeCheck[TypeScript Compiler pnpm exec tsc --noEmit]
+        Agent --> TypeCheck[TypeScript tsc --noEmit]
         Agent --> Obfuscate[Base64 Contact Obfuscation]
     end
 
-    subgraph Pipeline [2. CI/CD Security Gating]
-        Push[Git Push to master] --> Lockfile[Deterministic pnpm install --frozen-lockfile]
-        Lockfile --> SCA[pnpm audit SCA Scan]
-        SCA --> StrictSAST[Type Check & Lint Gate]
-        StrictSAST --> Build[Vite Build dist]
+    subgraph Pipeline [2. Dual CI/CD Security Gating]
+        Push[Git Push to master] --> Gitleaks[Gitleaks Secret Scan]
+        Gitleaks --> Lockfile[pnpm install --frozen-lockfile]
+        Lockfile --> Gates[SAST + 270 Vitest + pnpm audit SCA]
+        Gates --> LeakE2E[Contact-Leak Scan + 15 Playwright E2E/A11y]
     end
 
-    subgraph Production [3. Production Sandbox]
-        Build --> GHPages[GitHub Pages Deployment]
-        GHPages --> CSP[Content Security Policy]
-        GHPages --> Perms[Permissions Policy Sandbox]
-        GHPages --> RGPD[RGPD / LOPDGDD Compliance]
+    subgraph Production [3. Production Edge & Mirror]
+        LeakE2E --> CF[Cloudflare Workers + Static Assets]
+        CF --> EdgeSec[HSTS + 7 OWASP Headers + CF WAF + EU AI Act Art. 50]
+        LeakE2E --> GHPages[GitHub Pages SPA Mirror]
+        GHPages --> SpaSec[CSP + Permissions Policy + RGPD / LOPDGDD]
     end
 ```
 
@@ -36,7 +36,7 @@ graph LR
 ## 1. Zero-Commit Credentials & Secret Management
 
 - **No Secrets in Code:** Under no circumstances should API keys, private domains, database passwords, or personal credentials be written directly into source files.
-- **Environment Variables:** All environment-specific variables must reside in a `.env` file (strictly excluded via `.gitignore`) and accessed exclusively via `import.meta.env.*`.
+- **Environment Variables:** All environment-specific variables must reside in a local `.env` file (strictly excluded via `.gitignore`) or encrypted **Cloudflare Worker Secrets**, accessed via `process.env.*` on the server/Worker (synchronized in `worker/index.ts`) and `import.meta.env.*` for public Vite SPA build flags.
 - **Zero-Commit Social Promotion & Marketing Assets:** Personal social media promotion plans, content calendars, outreach drafts, spreadsheets, and promotional graphics containing plaintext contact details are strictly local operational artifacts. They must reside exclusively inside gitignored paths (`docs/marketing/`) or external local workspaces, and must NEVER be committed to Git or disclosed inside public repository specifications.
 - **Git History Auditing:** If a credential is ever committed, it must be purged by rewriting git history (e.g., via `git filter-repo`), as simple deletion commits retain the secret in past commit trees.
 
@@ -53,7 +53,7 @@ graph LR
 ## 3. Software Composition Analysis (SCA) & Dependency Governance
 
 - **Continuous Vulnerability Scanning:** Every package installation and CI run audits the dependency tree via `pnpm audit --prod --audit-level=high` (Targeting 0 production vulnerabilities).
-- **Automated Dependabot Lifecycle:** Configured in [`.github/dependabot.yml`](file:///.github/dependabot.yml) to scan weekly:
+- **Automated Dependabot Lifecycle:** Configured in [`.github/dependabot.yml`](.github/dependabot.yml) to scan weekly:
   - **Grouped Updates:** Minor and patch updates are grouped into unified PRs to prevent dependency drift.
   - **Breaking Change Pinning:** Core compilers and layout dependencies with breaking migrations (e.g., `typescript >= 7.0.0`) are pinned to preserve build stability. Icons are served exclusively by `react-icons` (Lucide, Font Awesome, and Simple Icons sets) to keep a single icon dependency.
 
@@ -61,13 +61,13 @@ graph LR
 
 ## 4. Edge & Client-Side App Hardening (HTTP Security Headers)
 
-Production (`https://www.yusupovartur.com`) enforces all 7 mandatory HTTP security headers at the Cloudflare Edge via [`public/_headers`](file:///d:/PORTFOLIO/Portfolio/public/_headers) (for Static Assets) and [`worker/index.ts`](file:///d:/PORTFOLIO/Portfolio/worker/index.ts) (for `/api/chat`, plus `Cache-Control: no-store, max-age=0`), while the GitHub Pages SPA mirror reinforces CSP/Referrer/Permissions policies via `<meta>` tags in [`index.html`](file:///d:/PORTFOLIO/Portfolio/index.html):
+Production (`https://www.yusupovartur.com`) enforces all 7 mandatory HTTP security headers at the Cloudflare Edge via [`public/_headers`](public/_headers) (for Static Assets) and [`worker/index.ts`](worker/index.ts) (for `/api/chat`, plus `Cache-Control: no-store, max-age=0`), while the GitHub Pages SPA mirror reinforces CSP/Referrer/Permissions policies via `<meta>` tags in [`index.html`](index.html) and [`vite.config.ts`](vite.config.ts):
 
 1. **Strict-Transport-Security (HSTS) & Always Use HTTPS:**
    - Emits `Strict-Transport-Security: max-age=63072000; includeSubDomains` on production responses (`public/_headers`, `next.config.ts`, `worker/index.ts`), paired with Cloudflare **Always Use HTTPS** and **SSL/TLS Full** (TLS 1.3).
 2. **Content Security Policy (CSP):**
    - Restricts script and stylesheet execution to `'self'` and explicitly allowlisted vendors (Google Tag Manager, Google Analytics).
-   - Blocks unauthorized `iframe` and `object` embeds (`frame-src 'none'; object-src 'none'`).
+   - Blocks unauthorized framing and plugin embeds (`frame-ancestors 'none'; object-src 'none'` on Cloudflare Edge / Next.js and `frame-src 'none'; object-src 'none'` on the Vite SPA mirror).
 3. **Anti-Clickjacking & MIME Sniffing Protection:**
    - Enforces `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, and `Cross-Origin-Opener-Policy: same-origin`.
 4. **Referrer Policy:**
@@ -94,21 +94,21 @@ To protect email addresses, phone numbers, and messaging handles from automated 
 
 ## 6. CI/CD Automated Security Gating (GitHub Actions & Cloudflare Workers Builds)
 
-1. **GitHub Actions ([`.github/workflows/deploy.yml`](file:///d:/PORTFOLIO/Portfolio/.github/workflows/deploy.yml)):** Every push and PR to `master` executes a 9-stage automated gate before deploying the SPA mirror to `gh-pages`:
+1. **GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)):** Every push and PR to `master` executes a 9-stage automated gate before deploying the SPA mirror to `gh-pages`:
    - **Gitleaks Secret Scan:** Scans the working tree for leaked credentials.
    - **Deterministic Dependency Installation:** `pnpm install --frozen-lockfile` on Node.js 24 LTS.
    - **SAST Compilation & Lint Gates:** `pnpm exec tsc --noEmit` (zero-`any`) and `pnpm lint`.
-   - **TDD Verification Gate:** `pnpm test` (Vitest unit, component, security, and Cloudflare Worker specs).
+   - **TDD Verification Gate:** `pnpm test` (`49` Vitest suites / `270` tests covering unit, component, security, and Cloudflare Worker specs).
    - **SCA Vulnerability Gate:** `pnpm audit --prod --audit-level=high`.
    - **Built-Output Contact Leak Gate:** `pnpm build` + `node scripts/check-contact-leak.mjs`.
-   - **E2E, A11y & CWV Gates:** Playwright E2E + axe-core WCAG 2.2 AA (`pnpm test:e2e`) and Lighthouse CI (`pnpm audit:lhci`).
+   - **E2E, A11y & CWV Gates:** Playwright E2E + `@axe-core/playwright` WCAG 2.2 AA (`pnpm test:e2e`, `15` tests across `4` specs) and Lighthouse CI (`pnpm audit:lhci`).
 2. **Cloudflare Workers Builds (`www.yusupovartur.com`):** Every push to `master` runs `pnpm run build:cf` (`scripts/build-cf-workers.mjs`, including RAG index generation and 15-file static output verification including `.well-known/security.txt` and `en/legal-notice.html`) followed by `npx wrangler deploy`.
 
 ---
 
 ## 7. Hybrid RAG Architecture Security Implementation (AI Chatbot)
 
-The production serverless **Hybrid RAG** endpoint (`POST /api/chat` in [`worker/index.ts`](file:///d:/PORTFOLIO/Portfolio/worker/index.ts) and [`app/api/chat/route.ts`](file:///d:/PORTFOLIO/Portfolio/app/api/chat/route.ts)) enforces all 6 defense tiers:
+The production serverless **Hybrid RAG** endpoint (`POST /api/chat` in [`worker/index.ts`](worker/index.ts) and [`app/api/chat/route.ts`](app/api/chat/route.ts)) enforces all 6 defense tiers:
 
 ### Tier 1: Zero-Commit Secret Protection (Cloudflare Secrets)
 - **Enforcement:** Runtime secrets (`RATE_LIMIT_SALT` and optional `OPENAI_API_KEY` / Upstash tokens) are never committed to Git or exposed to the client. They are stored exclusively as encrypted Cloudflare Worker Secrets and synchronized into `process.env` at request time inside `worker/index.ts`.

@@ -21,14 +21,15 @@ Pre-renders **564 static pages** (**556 localized URLs** across **4 languages**:
 
 ## Technology Stack
 
-- **Primary App & SSG:** Next.js `16.4.6` LTS (App Router, Static Export `output: 'export'`, React 19 Server Components, Turbopack)
+- **Primary App & SSG:** Next.js `16.4.6` LTS (App Router, Static Export `output: 'export'`, React `19.3.1` Server Components, Turbopack)
 - **SPA Mirror & Bundler:** Vite `8.3.5` (Rolldown bundler, CSS/JS code splitting) for GitHub Pages preview & Lighthouse/Playwright E2E
-- **Edge Compute & Hosting:** Cloudflare Workers + Static Assets (`wrangler.jsonc`, `worker/index.ts`, `run_worker_first: ["/api/*"]`, `POST /api/chat`)
-- **Runtime & Language:** Node.js 24 LTS, TypeScript `6.0.3` (Strict `tsconfig`, zero-`any` policy), Tailwind CSS `4.3.3`
-- **Autonomous Hybrid RAG:** Precomputed build-time inverted index (`src/lib/ai/generated/rag-index.generated.ts`: `350` chunks, `17,900+` tokens, `57` blog summaries + `site-stats.generated.ts`) combining Okapi BM25 + Damerau-Levenshtein + Cosine Similarity with deterministic FAQ fallback
+- **Edge Compute & Hosting:** Cloudflare Workers + Static Assets (`wrangler` `4.168.0`, `wrangler.jsonc`, `worker/index.ts`, `run_worker_first: ["/api/*"]`, `POST /api/chat`)
+- **Runtime, Language & UI:** Node.js 24 LTS, TypeScript `6.0.3` (Strict `tsconfig`, zero-`any` policy), Tailwind CSS `4.3.3`, self-hosted `@fontsource-variable` fonts (Plus Jakarta Sans & JetBrains Mono), W3C View Transitions API, PWA Service Worker (`public/sw.js`)
+- **Autonomous Hybrid RAG & AI SDK:** Precomputed build-time inverted index (`src/lib/ai/generated/rag-index.generated.ts`: `350` chunks, `17,900+` tokens, `57` blog summaries + `site-stats.generated.ts`) combining Okapi BM25 + Damerau-Levenshtein + Cosine Similarity (`1.22ms` median Edge CPU), Zod `4.6.7`, and lazy-loaded Vercel AI SDK `7.0.148` with deterministic FAQ fallback
+- **Security, WAF & Observability:** All 7 OWASP HTTP security headers (`HSTS max-age=63072000; includeSubDomains`, strict CSP, COOP, Permissions-Policy) via `public/_headers` & `worker/index.ts`, Cloudflare WAF custom probe-blocking rules + Managed Ruleset (AI crawlers allowed for GEO), HMAC-SHA256 rate limiting (`cf-connecting-ip`), Base64 contact obfuscation, `pnpm verify:live`, and 24/7 UptimeRobot monitoring
 - **Unit & Integration Testing (TDD):** Vitest `5.0.5` & React Testing Library `16.3.3` (`49` test suites, `270` tests in `src/test/` and domain specs)
 - **Browser E2E & Accessibility:** Playwright `1.64.1` & `@axe-core/playwright` (`15` tests across `4` specs under `e2e/`)
-- **GEO & Structured Data:** Dynamic XML Sitemap, RSS Feed (`app/feed.xml/route.ts`), Schema.org JSON-LD entity graphs, auto-generated blog OG PNGs (`scripts/generate-blog-og-images.mjs`), `llms.txt` / `llms-full.txt`, IndexNow
+- **GEO & Structured Data:** Dynamic XML Sitemap (`556` URLs), RSS Feed (`app/feed.xml/route.ts`), Schema.org JSON-LD entity graphs, auto-generated blog OG PNGs (`scripts/generate-blog-og-images.mjs`), `llms.txt` / `llms-full.txt`, IndexNow, GA4 Consent Mode v2 Basic
 - **Package Manager:** `pnpm` `11.24.0`
 
 ---
