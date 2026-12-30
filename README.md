@@ -10,10 +10,10 @@
 
 A production fullstack portfolio, technical blog, B2B consulting directory, and autonomous **Hybrid RAG AI platform** built with **Next.js 16 LTS**, **React 19**, **TypeScript 6.0**, and **Tailwind CSS v4**, engineered using a solo **Spec-Driven Development (SDD) + Test-Driven Development (TDD) AI Harness** workflow.
 
-Pre-renders **564 static pages** (**556 localized URLs** across **4 languages**: English `en`, Ukrainian `ua`, Spanish `es`, German `de`) indexing **71 project case studies**, **5 B2B service pages**, and **57 architectural deep-dive blog posts**, served via **Cloudflare Workers + Static Assets** (`yusupovartur.com`) alongside a Vite 8 SPA mirror for GitHub Pages CI verification.
+Pre-renders **572 static pages** (**564 localized URLs** across **4 languages**: English `en`, Ukrainian `ua`, Spanish `es`, German `de`) indexing **72 project case studies**, **5 B2B service pages**, and **58 architectural deep-dive blog posts**, served via **Cloudflare Workers + Static Assets** (`yusupovartur.com`) alongside a Vite 8 SPA mirror for GitHub Pages CI verification.
 
 - **Primary Production Website:** [https://www.yusupovartur.com/en](https://www.yusupovartur.com/en)
-- **Engineering Blog (57 Articles):** [https://www.yusupovartur.com/en/blog](https://www.yusupovartur.com/en/blog)
+- **Engineering Blog (58 Articles):** [https://www.yusupovartur.com/en/blog](https://www.yusupovartur.com/en/blog)
 - **LLM Context Index:** [llms.txt](https://www.yusupovartur.com/llms.txt) | [llms-full.txt](https://www.yusupovartur.com/llms-full.txt) | [feed.xml](https://www.yusupovartur.com/feed.xml)
 - **ATS Resume PDF:** [Artur_Yusupov_Resume.pdf](https://www.yusupovartur.com/resume/Artur_Yusupov_Resume.pdf)
 
@@ -25,11 +25,11 @@ Pre-renders **564 static pages** (**556 localized URLs** across **4 languages**:
 - **SPA Mirror & Bundler:** Vite `8.3.5` (Rolldown bundler, CSS/JS code splitting) for GitHub Pages preview & Lighthouse/Playwright E2E
 - **Edge Compute & Hosting:** Cloudflare Workers + Static Assets (`wrangler` `4.168.0`, `wrangler.jsonc`, `worker/index.ts`, `run_worker_first: ["/api/*"]`, `POST /api/chat`)
 - **Runtime, Language & UI:** Node.js 24 LTS, TypeScript `6.0.3` (Strict `tsconfig`, zero-`any` policy), Tailwind CSS `4.3.3`, self-hosted `@fontsource-variable` fonts (Plus Jakarta Sans & JetBrains Mono), W3C View Transitions API, PWA Service Worker (`public/sw.js`)
-- **Autonomous Hybrid RAG & AI SDK:** Precomputed build-time inverted index (`src/lib/ai/generated/rag-index.generated.ts`: `350` chunks, `17,900+` tokens, `57` blog summaries + `site-stats.generated.ts`) combining Okapi BM25 + Damerau-Levenshtein + Cosine Similarity (`1.22ms` median Edge CPU), Zod `4.6.7`, and lazy-loaded Vercel AI SDK `7.0.148` with deterministic FAQ fallback
+- **Autonomous Hybrid RAG & AI SDK:** Precomputed build-time inverted index (`src/lib/ai/generated/rag-index.generated.ts`: `355` chunks, `18,000+` tokens, `58` blog summaries + `site-stats.generated.ts`) combining Okapi BM25 + Damerau-Levenshtein + Cosine Similarity (`1.22ms` median Edge CPU), Zod `4.6.7`, and lazy-loaded Vercel AI SDK `7.0.148` with deterministic FAQ fallback
 - **Security, WAF & Observability:** All 7 OWASP HTTP security headers (`HSTS max-age=63072000; includeSubDomains`, strict CSP, COOP, Permissions-Policy) via `public/_headers` & `worker/index.ts`, Cloudflare WAF custom probe-blocking rules + Managed Ruleset (AI crawlers allowed for GEO), HMAC-SHA256 rate limiting (`cf-connecting-ip`), Base64 contact obfuscation, `pnpm verify:live`, and 24/7 UptimeRobot monitoring
 - **Unit & Integration Testing (TDD):** Vitest `5.0.5` & React Testing Library `16.3.3` (`49` test suites, `270` tests in `src/test/` and domain specs)
 - **Browser E2E & Accessibility:** Playwright `1.64.1` & `@axe-core/playwright` (`15` tests across `4` specs under `e2e/`)
-- **GEO & Structured Data:** Dynamic XML Sitemap (`556` URLs), RSS Feed (`app/feed.xml/route.ts`), Schema.org JSON-LD entity graphs, auto-generated blog OG PNGs (`scripts/generate-blog-og-images.mjs`), `llms.txt` / `llms-full.txt`, IndexNow, GA4 Consent Mode v2 Basic
+- **GEO & Structured Data:** Dynamic XML Sitemap (`564` URLs), RSS Feed (`app/feed.xml/route.ts`), Schema.org JSON-LD entity graphs, auto-generated blog OG PNGs (`scripts/generate-blog-og-images.mjs`), `llms.txt` / `llms-full.txt`, IndexNow, GA4 Consent Mode v2 Basic
 - **Package Manager:** `pnpm` `11.24.0`
 
 ---
@@ -53,7 +53,7 @@ flowchart TD
     end
 
     subgraph L4["Layer 4: Dual Edge Build & CI/CD"]
-        CF["Cloudflare Workers + Static Assets\npnpm build:cf (564 Static Pages + Edge RAG API)"]
+        CF["Cloudflare Workers + Static Assets\npnpm build:cf (572 Static Pages + Edge RAG API)"]
         GH["GitHub Actions DevSecOps Gate\nGitleaks + TypeScript + ESLint + Vitest + E2E + LHCI"]
     end
 
@@ -67,7 +67,7 @@ flowchart TD
 
 ### 2. Hybrid RAG & Edge API (`worker/` & `src/lib/ai/`)
 - Precomputed build-time inverted index generated via `scripts/generate-rag-index.mjs` (or automatically during `pnpm build:cf`), eliminating cold-start indexing overhead on Cloudflare Workers.
-- Transparent, context-grounded responses referencing verified projects, services, and engineering articles (`57` blog summaries) with deterministic static fallback if LLM inference is unavailable.
+- Transparent, context-grounded responses referencing verified projects, services, and engineering articles (`58` blog summaries) with deterministic static fallback if LLM inference is unavailable.
 
 ### 3. EU Regulatory Compliance (Spain / EU)
 - **Accessibility:** Audited against **WCAG 2.2 Level AA** and the **European Accessibility Act (Spanish Ley 11/2023 / EN 301 549)** using automated `@axe-core/playwright` scans, focus indicator checks (`SC 2.4.7`), and semantic landmarks.
@@ -93,9 +93,9 @@ Portfolio/
 ├── scripts/                    # Cloudflare Workers builder, RAG indexer, llms generator, leak scanner, LHCI budgets
 ├── specs/                      # SDD feature specifications & blog content automation plans
 ├── src/
-│   ├── components/             # React 19 UI components, blog catalog/detail, interactive AI & 71 project case studies
+│   ├── components/             # React 19 UI components, blog catalog/detail, interactive AI & 72 project case studies
 │   ├── contexts/               # Theme, Language, Consent Mode v2 providers
-│   ├── data/                   # 57 4-locale blog posts, B2B services, legal notices, FAQ fallback
+│   ├── data/                   # 58 4-locale blog posts, B2B services, legal notices, FAQ fallback
 │   ├── lib/ai/                 # Hybrid RAG engine, BM25/cosine retrieval, generated RAG index
 │   ├── locales/                # EN, UA, ES, DE dictionaries + parity tests
 │   └── test/                   # Vitest unit, security, SEO/GEO, and component specs
@@ -127,7 +127,7 @@ pnpm lint
 # Run Vitest unit & component suite (49 suites, 270 tests)
 pnpm test
 
-# Build Cloudflare Workers Static Assets export (564 pages) + RAG index
+# Build Cloudflare Workers Static Assets export (572 pages) + RAG index
 pnpm build:cf
 
 # Verify zero leaked contact credentials across built HTML

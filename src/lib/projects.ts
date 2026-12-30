@@ -1,10 +1,16 @@
 import type { Project, TechnologyItem } from '../components/projects/project-types'
-import { projectRegistry, type ProjectRegistryItem } from './projectRegistry'
+import {
+  projectRegistry,
+  compareProjectPriority,
+  type ProjectRegistryItem,
+} from './projectRegistry'
 
 export type ProjectEntry = ProjectRegistryItem
 
 export function getAllProjectEntries(): ProjectEntry[] {
-  return [...projectRegistry].sort((a, b) => b.project.id - a.project.id)
+  return [...projectRegistry].sort((a, b) =>
+    compareProjectPriority(a.project, b.project),
+  )
 }
 
 export function getProjectBySlug(slug: string): Project | undefined {

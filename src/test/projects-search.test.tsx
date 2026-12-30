@@ -150,8 +150,8 @@ describe('Featured Projects Search & Filtering Specification (TDD)', () => {
     expect(onSelect).toHaveBeenCalledWith(19500)
   })
 
-  it('all 71 projects in projectRegistry must bidirectionally map between id and slug', () => {
-    expect(projectRegistry.length).toBe(71)
+  it('all 72 projects in projectRegistry must bidirectionally map between id and slug', () => {
+    expect(projectRegistry.length).toBe(72)
 
     for (const item of projectRegistry) {
       const slugFromId = getProjectSlugById(item.project.id)

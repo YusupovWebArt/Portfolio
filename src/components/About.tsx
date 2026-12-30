@@ -160,6 +160,13 @@ const About = () => {
           <li className="flex items-start gap-2.5">
             <span className="w-1.5 h-1.5 rounded-full bg-green-500 dark:bg-lime-500 mt-1.5 shrink-0"></span>
             <span>
+              <strong className="text-slate-800 dark:text-white">{ab.work.itemSolo.desc.laboralcv.label}</strong>{" "}
+              {ab.work.itemSolo.desc.laboralcv.text}
+            </span>
+          </li>
+          <li className="flex items-start gap-2.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-green-500 dark:bg-lime-500 mt-1.5 shrink-0"></span>
+            <span>
               <strong className="text-slate-800 dark:text-white">{ab.work.itemSolo.desc.portfolioPlatform.label}</strong>{" "}
               {ab.work.itemSolo.desc.portfolioPlatform.text}
             </span>

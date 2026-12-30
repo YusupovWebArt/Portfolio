@@ -372,6 +372,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
   }
 
   const hasGithub = Boolean(project.githubUrl && project.githubUrl !== '#')
+  const hasSecondary = Boolean(project.secondaryUrl && project.secondaryUrl !== '#')
   const metrics = project.detailMetrics ?? []
 
 
@@ -718,7 +719,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
             )}
 
             <div className="flex flex-col gap-3 pt-1">
-              {project.liveUrl && project.liveUrl !== '#' && hasGithub ? (
+              {project.liveUrl && project.liveUrl !== '#' && (hasGithub || hasSecondary) ? (
                 <div className="grid grid-cols-2 gap-2.5 sm:flex sm:flex-col sm:gap-3">
                   <a
                     href={project.liveUrl}
@@ -729,15 +730,28 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                     <span>{pr.liveSite}</span>
                     <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden />
                   </a>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="nofollow noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition truncate cursor-pointer"
-                  >
-                    <span>GitHub</span>
-                    <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden />
-                  </a>
+                  {hasGithub && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition truncate cursor-pointer"
+                    >
+                      <span>GitHub</span>
+                      <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden />
+                    </a>
+                  )}
+                  {hasSecondary && project.secondaryUrl && (
+                    <a
+                      href={project.secondaryUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-3 sm:px-4 py-3 text-xs sm:text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition truncate cursor-pointer"
+                    >
+                      <span>{project.secondaryLabel || 'Chrome Web Store'}</span>
+                      <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden />
+                    </a>
+                  )}
                 </div>
               ) : (
                 <>
@@ -761,6 +775,17 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
                     >
                       GitHub
                       <ArrowRight className="w-4 h-4" aria-hidden />
+                    </a>
+                  )}
+                  {hasSecondary && project.secondaryUrl && (
+                    <a
+                      href={project.secondaryUrl}
+                      target="_blank"
+                      rel="nofollow noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-900 dark:border-slate-300 bg-white dark:bg-transparent text-slate-900 dark:text-white px-4 py-3 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800/50 transition cursor-pointer"
+                    >
+                      {project.secondaryLabel || 'Chrome Web Store'}
+                      <ArrowUpRight className="w-4 h-4" aria-hidden />
                     </a>
                   )}
                 </>

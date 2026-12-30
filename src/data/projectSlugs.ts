@@ -67,6 +67,7 @@ export const PROJECT_SLUG_MAP: Record<string, number> = {
   'tubebeytu': 10950,
   'umantravel': 8800,
   'unitrition': 29000,
+  'laboralcv-espana': 29200,
   'vikamaster': 10860,
   'vinenergo': 8700,
   'vival': 10830,

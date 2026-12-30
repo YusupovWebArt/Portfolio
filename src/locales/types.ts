@@ -99,6 +99,7 @@ export interface Translation {
           solopreneur: { label: string; text: string }
           fullstackAiLab: { label: string; text: string }
           unitrition: { label: string; text: string }
+          laboralcv: { label: string; text: string }
           portfolioPlatform: { label: string; text: string }
         }
       }

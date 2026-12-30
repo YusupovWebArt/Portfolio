@@ -98,6 +98,10 @@ export interface Project {
   solutionsDe?: string[]
   liveUrl: string
   githubUrl: string
+  /** Optional secondary external action URL (e.g. Chrome Web Store Extension) rendered with nofollow noopener noreferrer. */
+  secondaryUrl?: string
+  /** Optional label for secondaryUrl CTA button. */
+  secondaryLabel?: string
   category: string[]
   /** Flag for Artur's personal flagship products (e.g. Next.js 16 RAG Platform, Unitrition, React Portfolio). */
   isPersonal?: boolean

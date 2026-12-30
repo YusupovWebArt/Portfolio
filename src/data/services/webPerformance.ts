@@ -4,7 +4,7 @@ export const webPerformanceService: ServiceItem = {
   slug: 'web-performance-core-web-vitals',
   audience: 'both',
   iconName: 'LuZap',
-  relevantProjectSlugs: ['yusupovartur-nextjs-portfolio', 'kidzely', 'unitrition', 'artezioeu'],
+  relevantProjectSlugs: ['yusupovartur-nextjs-portfolio', 'unitrition', 'laboralcv-espana', 'kidzely'],
   content: {
     es: {
       badge: 'Rendimiento Extremo / CRO & Google Ads',

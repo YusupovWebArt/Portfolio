@@ -59,6 +59,7 @@ describe('AI Agent Tools Specification (TDD)', () => {
     expect(nextResult.projects.length).toBeGreaterThan(0)
     const slugs = nextResult.projects.map((p) => p.slug)
     expect(slugs).toContain('unitrition')
+    expect(slugs).toContain('laboralcv-espana')
     const unitritionCard = nextResult.projects.find((p) => p.slug === 'unitrition')
     expect(unitritionCard?.isPersonal).toBe(true)
   })

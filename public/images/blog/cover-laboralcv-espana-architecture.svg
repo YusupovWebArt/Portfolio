@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.96" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+
+  <circle cx="230" cy="170" r="240" fill="#10b981" opacity="0.11" filter="url(#glow)" />
+  <circle cx="960" cy="430" r="250" fill="#6366f1" opacity="0.12" filter="url(#glow)" />
+  <circle cx="600" cy="520" r="190" fill="#38bdf8" opacity="0.08" filter="url(#glow)" />
+
+  <!-- Left Main Architecture Card -->
+  <g transform="translate(70, 72)">
+    <rect width="635" height="486" rx="20" fill="url(#panelGrad)" stroke="#334155" stroke-width="1.5" />
+
+    <!-- Top Window Bar -->
+    <rect width="635" height="52" rx="20" fill="#0f172a" fill-opacity="0.92" />
+    <path d="M 0 52 L 635 52" stroke="#1e293b" stroke-width="1" />
+    <circle cx="32" cy="26" r="6" fill="#ef4444" />
+    <circle cx="52" cy="26" r="6" fill="#f59e0b" />
+    <circle cx="72" cy="26" r="6" fill="#10b981" />
+    <text x="98" y="31" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">LABORALCV ESPANA · ZERO-KNOWLEDGE HRTECH ARCHITECTURE</text>
+
+    <!-- Badge -->
+    <g transform="translate(34, 74)">
+      <rect width="330" height="30" rx="8" fill="#052e16" fill-opacity="0.78" stroke="#10b981" stroke-width="1" />
+      <text x="14" y="20" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">NEXT.JS 16.4 · LOCAL-FIRST · 0 SERVER PII</text>
+    </g>
+
+    <!-- Title -->
+    <text x="34" y="142" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="28" font-weight="800">LaboralCV Espana Architecture</text>
+    <text x="34" y="176" fill="#34d399" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Zero-Knowledge ATS, PII Masking &amp; Spain 2026 Suite</text>
+
+    <!-- Pipeline Diagram -->
+    <g transform="translate(34, 206)">
+      <rect width="567" height="132" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1" />
+
+      <!-- Node 1 -->
+      <g transform="translate(16, 22)">
+        <rect width="160" height="88" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <text x="12" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10" font-weight="700">1. CLIENT VAULT</text>
+        <text x="12" y="46" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Local-First + PII Mask</text>
+        <text x="12" y="65" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11">localStorage + .json</text>
+        <text x="12" y="80" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">0 PII stored on server</text>
+      </g>
+
+      <path d="M 182 66 L 200 66" stroke="#10b981" stroke-width="2" />
+
+      <!-- Node 2 -->
+      <g transform="translate(204, 22)">
+        <rect width="164" height="88" rx="10" fill="#052e16" fill-opacity="0.55" stroke="#10b981" stroke-width="1.5" />
+        <text x="12" y="24" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="10" font-weight="700">2. STATELESS ENGINE</text>
+        <text x="12" y="46" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Gemini + React-PDF</text>
+        <text x="12" y="65" fill="#34d399" font-family="system-ui, sans-serif" font-size="11">Linear single-column</text>
+        <text x="12" y="80" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="10">DOCX &amp; Europass JSON</text>
+      </g>
+
+      <path d="M 374 66 L 392 66" stroke="#818cf8" stroke-width="2" />
+
+      <!-- Node 3 -->
+      <g transform="translate(396, 22)">
+        <rect width="155" height="88" rx="10" fill="#1e1b4b" fill-opacity="0.72" stroke="#6366f1" stroke-width="1.5" />
+        <text x="12" y="24" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="10" font-weight="700">3. PAYMENTS &amp; MV3</text>
+        <text x="12" y="46" fill="#eef2ff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Redis Lua + Stripe</text>
+        <text x="12" y="65" fill="#818cf8" font-family="system-ui, sans-serif" font-size="11">One-time MoR passes</text>
+        <text x="12" y="80" fill="#c7d2fe" font-family="system-ui, sans-serif" font-size="10">Chrome Extension MV3</text>
+      </g>
+    </g>
+
+    <!-- Bottom Guardrails Strip -->
+    <g transform="translate(34, 360)">
+      <rect width="567" height="94" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="18" y="28" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">SPAIN 2026/2027 COMPLIANCE, SEO &amp; QUALITY GATES</text>
+      <text x="18" y="54" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">GDPR / LOPDGDD  |  EU AI Act Art. 50  |  TRLGDCU Art. 103.m</text>
+      <text x="18" y="77" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="600">9 Free Spain Calculators  |  28 MDX Guides  |  LLMs.txt (GEO)</text>
+    </g>
+  </g>
+
+  <!-- Right Metrics Column -->
+  <g transform="translate(735, 72)">
+    <!-- Metric Card 1 -->
+    <rect width="395" height="148" rx="18" fill="url(#panelGrad)" stroke="#334155" stroke-width="1.5" />
+    <text x="26" y="38" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">MULTILINGUAL SSG SCALE</text>
+    <text x="26" y="86" fill="#34d399" font-family="system-ui, sans-serif" font-size="42" font-weight="800">320 Pages</text>
+    <text x="26" y="114" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">5 Locales (ES, EN, CA, RU, UK) · next-intl</text>
+    <rect x="26" y="126" width="343" height="6" rx="3" fill="#1e293b" />
+    <rect x="26" y="126" width="318" height="6" rx="3" fill="url(#emeraldGrad)" />
+
+    <!-- Metric Card 2 -->
+    <g transform="translate(0, 169)">
+      <rect width="395" height="148" rx="18" fill="url(#panelGrad)" stroke="#334155" stroke-width="1.5" />
+      <text x="26" y="38" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">AUTOMATED TDD VERIFICATION</text>
+      <text x="26" y="86" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="42" font-weight="800">397 / 397</text>
+      <text x="26" y="114" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Vitest 5 (85 Suites) + PDF Text-Stream Tests</text>
+      <rect x="26" y="126" width="343" height="6" rx="3" fill="#1e293b" />
+      <rect x="26" y="126" width="343" height="6" rx="3" fill="url(#skyGrad)" />
+    </g>
+
+    <!-- Metric Card 3 -->
+    <g transform="translate(0, 338)">
+      <rect width="395" height="148" rx="18" fill="url(#panelGrad)" stroke="#334155" stroke-width="1.5" />
+      <text x="26" y="38" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">ZERO-KNOWLEDGE PRIVACY</text>
+      <text x="26" y="86" fill="#818cf8" font-family="system-ui, sans-serif" font-size="42" font-weight="800">0 PII</text>
+      <text x="26" y="114" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Stored on Server · Client Pseudonymizer</text>
+      <rect x="26" y="126" width="343" height="6" rx="3" fill="#1e293b" />
+      <rect x="26" y="126" width="290" height="6" rx="3" fill="url(#indigoGrad)" />
+    </g>
+  </g>
+</svg>

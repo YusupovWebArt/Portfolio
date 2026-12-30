@@ -1,4 +1,5 @@
 import type { BlogPost, BlogLocale } from './types'
+import { laboralcvEspanaArchitecturePost } from './posts/laboralcv-espana-zero-knowledge-ats-nextjs-16'
 import { unitritionRecharts3CodeSplittingNutritionChartsPost } from './posts/unitrition-recharts-3-code-splitting-nutrition-charts'
 import { unitritionHeadlessWordpressWpRestApiNextjs16Post } from './posts/unitrition-headless-wordpress-wp-rest-api-nextjs-16'
 import { fullstackAiLabNextjsRouteHandlersBlueprintApiPost } from './posts/fullstack-ai-lab-nextjs-route-handlers-blueprint-api'
@@ -60,6 +61,7 @@ import { hstsStrictTransportSecurityPost } from './posts/hsts-strict-transport-s
 export * from './types'
 
 export const allBlogPosts: BlogPost[] = [
+  laboralcvEspanaArchitecturePost,
   unitritionRecharts3CodeSplittingNutritionChartsPost,
   unitritionHeadlessWordpressWpRestApiNextjs16Post,
   fullstackAiLabNextjsRouteHandlersBlueprintApiPost,

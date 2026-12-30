@@ -24,7 +24,7 @@ describe('GEO llms.txt & IndexNow Synchronization Specification (TDD)', () => {
     }
   })
 
-  it('should keep public/llms-full.txt synchronized with all blog articles and 71 projects', () => {
+  it('should keep public/llms-full.txt synchronized with all blog articles and 72 projects', () => {
     const llmsFullPath = path.resolve(rootDir, 'public/llms-full.txt')
     expect(fs.existsSync(llmsFullPath)).toBe(true)
 
@@ -32,7 +32,7 @@ describe('GEO llms.txt & IndexNow Synchronization Specification (TDD)', () => {
     expect(content).not.toContain('\u2014')
     expect(content).not.toContain('\u2013')
     expect(content).toContain(`(${allBlogPosts.length} Articles across EN / UA / ES / DE`)
-    expect(content).toContain('Complete 71-Project Portfolio Index')
+    expect(content).toContain('Complete 72-Project Portfolio Index')
 
     for (const post of allBlogPosts) {
       expect(content).toContain(`/en/blog/${post.slug}`)

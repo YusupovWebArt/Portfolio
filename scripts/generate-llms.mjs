@@ -114,7 +114,7 @@ function extractExistingProjectIndex({ projectCount, blogPosts, totalSitemapRout
   const idx = existing.indexOf('\n1. **Next.js 16 & Hybrid RAG Portfolio Platform**')
   if (idx === -1) return ''
   let section5Body = existing.slice(idx + 1).trim()
-  // Refresh item 1 to accurately reflect 4 locales (EN/UA/ES/DE) and 71 projects
+  // Refresh item 1 to accurately reflect 4 locales (EN/UA/ES/DE) and current project/blog counts
   section5Body = section5Body.replace(
     'Trilingual i18n (/en, /ua, /es)',
     '4-Locale i18n (/en, /ua, /es, /de)',
@@ -123,7 +123,40 @@ function extractExistingProjectIndex({ projectCount, blogPosts, totalSitemapRout
     /indexing \d+ project case studies and \d+ engineering articles across \d+ localized SSG routes \(EN\/UA\/ES\/DE\)/,
     `indexing ${projectCount} project case studies and ${blogPosts.length} engineering articles across ${totalSitemapRoutes} localized SSG routes (EN/UA/ES/DE)`,
   )
-  return sanitizeDashes(section5Body)
+
+  // Parse existing numbered project blocks so we can ensure LaboralCV España is included and numbered 1..N
+  const rawBlocks = section5Body.split(/\n(?=\d+\.\s+\*\*)/).map((block) => block.trim()).filter(Boolean)
+  const strippedBlocks = rawBlocks.map((block) => block.replace(/^\d+\.\s+/, ''))
+
+  const laboralEntry =
+    `**LaboralCV España** (nextjs) - ${BASE_URL}/en/projects/laboralcv-espana | Live: https://www.laboralcv.com/ | Deep-Dive: ${BASE_URL}/en/blog/laboralcv-espana-zero-knowledge-ats-nextjs-16\n` +
+    `   - **Stack**: Next.js 16.4, React 19.3, TypeScript 6, Tailwind CSS v4, next-intl (5 Locales), Upstash Redis, Stripe Managed Payments, Chrome Extension (MV3)\n` +
+    `   - **Overview**: Zero-Knowledge, local-first career & labor-law SaaS ecosystem engineered specifically for the Spanish job market across 5 locales (ES, EN, CA, RU, UK). Combines a single-column ATS resume & cover-letter studio (Factorial HR, Bizneo HR, InfoJobs), client-side PII pseudonymization before Gemini AI adaptation, vector PDF/DOCX/Europass export, 9 free 2026/2027 Spanish labor & tax calculators, and a published Chrome Extension (MV3) backed by 320 SSG pages and 397 automated tests.`
+
+  const hasLaboral = strippedBlocks.some((b) => b.includes('/en/projects/laboralcv-espana'))
+  if (!hasLaboral) {
+    const unitritionIdx = strippedBlocks.findIndex((b) => b.includes('/en/projects/unitrition'))
+    const insertAt = unitritionIdx >= 0 ? unitritionIdx + 1 : 2
+    strippedBlocks.splice(insertAt, 0, laboralEntry)
+  }
+
+  // Ensure canonical top-4 flagship order: Portfolio -> Unitrition -> LaboralCV España -> Fullstack AI Lab
+  const findAndRemove = (slug) => {
+    const i = strippedBlocks.findIndex((b) => b.includes(`/en/projects/${slug}`))
+    if (i === -1) return null
+    return strippedBlocks.splice(i, 1)[0]
+  }
+  const topSlugs = [
+    'yusupovartur-nextjs-portfolio',
+    'unitrition',
+    'laboralcv-espana',
+    'fullstack-ai-lab',
+  ]
+  const topBlocks = topSlugs.map(findAndRemove).filter(Boolean)
+  const orderedBlocks = [...topBlocks, ...strippedBlocks]
+
+  const numbered = orderedBlocks.map((block, i) => `${i + 1}. ${block}`).join('\n')
+  return sanitizeDashes(numbered)
 }
 
 function buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoutes }) {
@@ -168,8 +201,9 @@ function buildLlmsTxt({ blogPosts, projectCount, serviceCount, totalSitemapRoute
 ## Personal Flagship Products
 
 - [Next.js 16 & Hybrid RAG Portfolio Platform](${BASE_URL}/en/projects/yusupovartur-nextjs-portfolio): Enterprise fullstack platform with React 19 Server Components, autonomous Hybrid RAG engine indexing ${projectCount} case studies and ${blogPosts.length} engineering articles across ${totalSitemapRoutes} localized SSG routes (EN/UA/ES/DE), and WCAG 2.2 AA compliance.
-- [Fullstack AI Lab](${BASE_URL}/en/projects/fullstack-ai-lab): Interactive EdTech platform for Fullstack mastery (React 19, Next.js 16, WordPress core internals, TypeScript) powered by native Rust MDX-RS compilation across 1,135+ lessons, in-browser WASM WordPress 7.0 / PHP 8.4 Playground, AI Technical Interview Engine, Google NotebookLM Audio Overview prompt generator, and Supabase personal cloud progress synchronization. Live: https://www.fullstackailab.com
 - [Unitrition](${BASE_URL}/en/projects/unitrition): Full-stack food composition calculator, meal builder, and EU 1169/2011 / US FDA nutrition label studio built with Next.js 16 App Router, Headless WordPress, Supabase, local-first IndexedDB, and Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts) across 11 balanced dietary frameworks. Live: https://www.unitrition.info
+- [LaboralCV España](${BASE_URL}/en/projects/laboralcv-espana): Zero-Knowledge, local-first career & Spanish labor-law SaaS ecosystem across 5 locales (ES/EN/CA/RU/UK) with single-column ATS CV studio, client-side PII pseudonymization for Gemini AI, 9 free 2026/2027 Spanish HR/tax calculators, Stripe Managed Payments, 320 SSG pages, 397 tests, and published Chrome Extension (MV3). Live: https://www.laboralcv.com/
+- [Fullstack AI Lab](${BASE_URL}/en/projects/fullstack-ai-lab): Interactive EdTech platform for Fullstack mastery (React 19, Next.js 16, WordPress core internals, TypeScript) powered by native Rust MDX-RS compilation across 1,135+ lessons, in-browser WASM WordPress 7.0 / PHP 8.4 Playground, AI Technical Interview Engine, Google NotebookLM Audio Overview prompt generator, and Supabase personal cloud progress synchronization. Live: https://www.fullstackailab.com
 - [My React Portfolio Website](${BASE_URL}/en/projects/webart-react-portfolio): High-performance SPA/PWA built with React 19, TypeScript, Tailwind CSS v4, View Transitions API, and Vitest test suite.
 
 ## Selected Commercial Case Studies (${projectCount} Total Indexed)
@@ -238,11 +272,38 @@ function buildLlmsFullTxt({
 - **Frontend & Modern Web**: Next.js 16 (App Router, React Server Components, SSG/ISR), React 19, TypeScript 6 (Strict Zero-\`any\`), Tailwind CSS v4, HTML5, CSS3/SASS, View Transitions API, Zustand v5.
 - **Backend & CMS Platforms**: WordPress Core Internals, Custom PHP 8+ Themes & Plugins, Advanced Custom Fields (ACF Pro), Headless WordPress (WP REST API & WPGraphQL), WooCommerce HPOS + Redis, Node.js, Supabase (PostgreSQL + RLS), Shopify Liquid, Wix Velo.
 - **AI & RAG Engineering**: Custom Hybrid Retrieval-Augmented Generation (Okapi BM25 + cosine similarity + Damerau-Levenshtein typo tolerance + deterministic multilingual synthesis across EN/UA/ES/DE), Vercel AI SDK, Google Gemini / NotebookLM prompt pipelines, Spec-Driven AI SDLC.
-- **Cloud, DevSecOps & Quality**: AWS (EC2, S3, CloudFront, RDS, Route 53), Vercel Edge Network, Cloudflare WAF/CDN, Docker, GitHub Actions CI/CD, Vitest + React Testing Library (239+ automated tests), Playwright E2E + Axe-Core WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) compliance, EU AI Act (Reg. 2026/1744 Art. 50) transparency, and strict HTTP security headers (CSP, HSTS, X-Frame-Options).
+- **Cloud, DevSecOps & Quality**: AWS (EC2, S3, CloudFront, RDS, Route 53), Vercel Edge Network, Cloudflare WAF/CDN, Docker, GitHub Actions CI/CD, Vitest + React Testing Library (270+ automated tests), Playwright E2E + Axe-Core WCAG 2.2 AA / EAA (Ley 11/2023, EN 301 549) compliance, EU AI Act (Reg. 2026/1744 Art. 50) transparency, and strict HTTP security headers (CSP, HSTS, X-Frame-Options).
 
 ## 3. Flagship Case Studies (Detailed Breakdown)
 
-### 3.1. Fullstack AI Lab - Interactive Fullstack Engineering Platform
+### 3.1. Next.js 16 & Hybrid RAG Portfolio Platform
+- **Case Study URL**: ${BASE_URL}/en/projects/yusupovartur-nextjs-portfolio
+- **Deep-Dive Article**: ${BASE_URL}/en/blog/autonomous-hybrid-rag-architecture-browser
+- **Live URL**: ${BASE_URL}
+- **Stack**: Next.js 16 App Router, React 19 Server Components, TypeScript 6, Tailwind CSS v4, Vercel AI SDK, Custom Hybrid RAG Engine, Vitest.
+- **Highlights**:
+  - Dual-runtime architecture supporting static export on Cloudflare Workers (${projectRouteCount} localized project pages, ${blogRouteCount} blog article routes, and ${totalSitemapRoutes} total localized sitemap URLs across EN/UA/ES/DE) and static SPA mirror on GitHub Pages.
+  - Built-in Hybrid RAG AI Assistant indexing all ${projectCount} projects and ${blogPosts.length} engineering articles with interactive generative UI cards, timeline estimator, stack comparison matrix, and zero-leak Base64 contact protection.
+
+### 3.2. Unitrition - Food Composition Calculator & Nutrition Label Studio
+- **Case Study URL**: ${BASE_URL}/en/projects/unitrition
+- **Deep-Dive Article**: ${BASE_URL}/en/blog/unitrition-headless-food-composition-architecture
+- **Live URL**: https://www.unitrition.info
+- **Stack**: Next.js 16 App Router, React 19, TypeScript, Headless WordPress, Supabase, local-first IndexedDB, Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), Tailwind CSS.
+- **Highlights**:
+  - Supports 11 balanced dietary frameworks, jurisdiction-aware carbohydrate accounting (EU 1169/2011 vs US FDA), Bread Units conversion, SVG/PNG nutrition label drafts, and bilingual EN/ES content.
+
+### 3.3. LaboralCV España - Zero-Knowledge HRTech & Spain ATS Career Suite
+- **Case Study URL**: ${BASE_URL}/en/projects/laboralcv-espana
+- **Deep-Dive Article**: ${BASE_URL}/en/blog/laboralcv-espana-zero-knowledge-ats-nextjs-16
+- **Live URL**: https://www.laboralcv.com/
+- **Chrome Web Store**: https://chromewebstore.google.com/detail/lfdokdddnmbadhifcakabkelenfgeobc
+- **Stack**: Next.js 16.4 (Turbopack, 320 SSG pages), React 19.3, TypeScript 6, Tailwind CSS v4, next-intl (5 locales: ES/EN/CA/RU/UK), Zod v4, React-PDF, DOCX/Europass, Google Gemini AI with Client PII Pseudonymizer, Upstash Redis + Lua atomic credits, Stripe Managed Payments (Link MoR), Chrome Extension (MV3).
+- **Highlights**:
+  - Zero-Knowledge, local-first ATS resume & cover-letter studio compatible with Spanish ATS parsers (Factorial HR, Bizneo HR, InfoJobs) with zero server-side CV storage and client-side PII masking before LLM transit.
+  - 9 free 2026/2027 Spanish labor & tax calculators (Salary, Autónomos RETA / Orden PJC/297/2026 / RDL 43/2026, Paro SEPE, Finiquito, Ley Beckham, MECES RD 1074/2026 Homologación), 28 MDX guides, and 397 automated Vitest tests (85 suites) including real PDF text-layer linearity checks.
+
+### 3.4. Fullstack AI Lab - Interactive Fullstack Engineering Platform
 - **Case Study URL**: ${BASE_URL}/en/projects/fullstack-ai-lab
 - **Deep-Dive Article**: ${BASE_URL}/en/blog/fullstack-ai-lab-interactive-edtech-architecture
 - **Live URL**: https://www.fullstackailab.com
@@ -252,24 +313,7 @@ function buildLlmsFullTxt({
   - Features interactive Explorable Explanations (\`<ArchitectureFlow>\`, \`<StepFlow>\`, WordPress hook lifecycle and production outage simulators), in-browser WASM WordPress 7.0 / PHP 8.4 Playground, formative checkpoints (+15 XP), Spaced Repetition flashcards, and Supabase-backed personal cloud progress synchronization.
   - Automated zero-metaphor first-principles prompt generator for Google NotebookLM Deep Dive Audio Overviews across 4 locales (EN/RU/UK/ES).
 
-### 3.2. Next.js 16 & Hybrid RAG Portfolio Platform
-- **Case Study URL**: ${BASE_URL}/en/projects/yusupovartur-nextjs-portfolio
-- **Deep-Dive Article**: ${BASE_URL}/en/blog/autonomous-hybrid-rag-architecture-browser
-- **Live URL**: ${BASE_URL}
-- **Stack**: Next.js 16 App Router, React 19 Server Components, TypeScript 6, Tailwind CSS v4, Vercel AI SDK, Custom Hybrid RAG Engine, Vitest.
-- **Highlights**:
-  - Dual-runtime architecture supporting SSR/SSG on Vercel (${projectRouteCount} localized project pages, ${blogRouteCount} blog article routes, and ${totalSitemapRoutes} total localized sitemap URLs across EN/UA/ES/DE) and static SPA export on GitHub Pages.
-  - Built-in Hybrid RAG AI Assistant indexing all ${projectCount} projects and ${blogPosts.length} engineering articles with interactive generative UI cards, timeline estimator, stack comparison matrix, and zero-leak Base64 contact protection.
-
-### 3.3. Unitrition - Food Composition Calculator & Nutrition Label Studio
-- **Case Study URL**: ${BASE_URL}/en/projects/unitrition
-- **Deep-Dive Article**: ${BASE_URL}/en/blog/unitrition-headless-food-composition-architecture
-- **Live URL**: https://www.unitrition.info
-- **Stack**: Next.js 16 App Router, React 19, TypeScript, Headless WordPress, Supabase, local-first IndexedDB, Express API (USDA FoodData Central, ANSES CIQUAL, Open Food Facts), Tailwind CSS.
-- **Highlights**:
-  - Supports 11 balanced dietary frameworks, jurisdiction-aware carbohydrate accounting (EU 1169/2011 vs US FDA), Bread Units conversion, SVG/PNG nutrition label drafts, and bilingual EN/ES content.
-
-### 3.4. My React Portfolio Website (WebArt SPA/PWA)
+### 3.5. My React Portfolio Website (WebArt SPA/PWA)
 - **Case Study URL**: ${BASE_URL}/en/projects/webart-react-portfolio
 - **Deep-Dive Article**: ${BASE_URL}/en/blog/sub-second-cwv-bundle-optimization
 - **Live URL**: https://yusupovwebart.github.io/Portfolio/
@@ -277,7 +321,7 @@ function buildLlmsFullTxt({
 - **Highlights**:
   - Sub-second Core Web Vitals (98KB initial JS bundle, 0.7s LCP, 0.00 CLS) and custom windowing pagination across ${projectCount} projects.
 
-### 3.5. IT-Magic - Enterprise AWS Consulting Portal
+### 3.6. IT-Magic - Enterprise AWS Consulting Portal
 - **Case Study URL**: ${BASE_URL}/en/projects/it-magic
 - **Live URL**: https://itmagic.pro/
 - **Stack**: Custom WordPress Theme (PHP 8+), ACF Pro, AWS CloudFront, S3, EC2, Schema.org JSON-LD, Core Web Vitals Optimization.

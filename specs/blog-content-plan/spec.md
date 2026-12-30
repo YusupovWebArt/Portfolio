@@ -10,7 +10,7 @@
 
 ## 1. Objective
 
-Systematically document every major technology cluster used across the 4 flagship Personal Projects (`Fullstack AI Lab`, `Unitrition`, `Next.js 16 & Hybrid RAG Portfolio Platform`, `My React Portfolio Website`) in 4-locale (`en`, `ua`, `es`, `de`) architectural deep-dive articles explaining **why** each technology stack was chosen over alternatives and **how** it was implemented in production.
+Systematically document every major technology cluster used across the 5 flagship Personal Projects (`Next.js 16 & Hybrid RAG Portfolio Platform`, `Unitrition`, `LaboralCV España`, `Fullstack AI Lab`, `My React Portfolio Website`) in 4-locale (`en`, `ua`, `es`, `de`) architectural deep-dive articles explaining **why** each technology stack was chosen over alternatives and **how** it was implemented in production.
 
 ---
 

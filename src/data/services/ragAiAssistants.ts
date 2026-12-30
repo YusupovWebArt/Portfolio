@@ -4,7 +4,7 @@ export const ragAiAssistantsService: ServiceItem = {
   slug: 'rag-ai-assistants-business',
   audience: 'both',
   iconName: 'LuBot',
-  relevantProjectSlugs: ['yusupovartur-nextjs-portfolio', 'fullstack-ai-lab', 'unitrition'],
+  relevantProjectSlugs: ['yusupovartur-nextjs-portfolio', 'laboralcv-espana', 'fullstack-ai-lab', 'unitrition'],
   content: {
     es: {
       badge: 'Inteligencia Artificial / RAG & Automatización B2B',

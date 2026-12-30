@@ -234,7 +234,59 @@
       "category": "security",
       "technologies": ["Hardened CSP & Meta Security", "GitHub Actions 10-Step CI/CD", "WebP Image Pipeline", "Unified Verification Gate"],
       "workingTitle": "Hardened CSP, WebP Pipeline & 10-Step GitHub Actions CI/CD in React 19",
-      "angle": "Why we automated SHA-256 inline-script CSP injection, WebP conversion, Gitleaks secret scanning, and a 10-step GitHub Actions gate."
+      "angle": "Why I automated SHA-256 inline-script CSP injection, WebP conversion, Gitleaks secret scanning, and a 10-step GitHub Actions gate."
+    },
+    {
+      "id": 19,
+      "slug": "laboralcv-client-pii-pseudonymizer-gemini-eu-ai-act",
+      "status": "pending",
+      "projectId": 29200,
+      "projectSlug": "laboralcv-espana",
+      "projectTitle": "LaboralCV España",
+      "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
+      "category": "ai-rag",
+      "technologies": ["Client PII Pseudonymizer", "Google Gemini AI", "AEPD / RGPD Privacy Leak Detector", "EU AI Act Art. 50 Compliance"],
+      "workingTitle": "Client-Side PII Pseudonymization, Gemini AI & EU AI Act Art. 50 in LaboralCV España",
+      "angle": "Why I built a client-side PII pseudonymizer (aligned with CJEU C-413/23 P), AEPD/RGPD leak auditor, and PDF Producer metadata compliance before calling Google Gemini in LaboralCV España."
+    },
+    {
+      "id": 20,
+      "slug": "laboralcv-linear-react-pdf-docx-vitest-text-stream",
+      "status": "pending",
+      "projectId": 29200,
+      "projectSlug": "laboralcv-espana",
+      "projectTitle": "LaboralCV España",
+      "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
+      "category": "architecture",
+      "technologies": ["React PDF Renderer", "DOCX & Europass JSON Export", "Automated PDF Linearity Verification", "HTML5 Canvas & Zero-Knowledge Storage"],
+      "workingTitle": "Linear Single-Column React-PDF, ETT DOCX & Automated pdf-parse Linearity Tests",
+      "angle": "Why I engineered 6 linear @react-pdf/renderer templates, ETT-ready DOCX export, a client-side 35x45 mm HTML5 Canvas cropper, and automated pdf-parse reading-order tests in Vitest 5."
+    },
+    {
+      "id": 21,
+      "slug": "laboralcv-upstash-redis-lua-stripe-mor-zero-knowledge",
+      "status": "pending",
+      "projectId": 29200,
+      "projectSlug": "laboralcv-espana",
+      "projectTitle": "LaboralCV España",
+      "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
+      "category": "security",
+      "technologies": ["Upstash Redis & Lua Scripts", "Stripe Managed Payments & Checkout API", "GDPR / LOPDGDD Privacy by Design", "Stripe MoR One-Time Passes & TRLGDCU"],
+      "workingTitle": "Stateless Zero-Knowledge Passes: Upstash Redis Lua Scripts, Stripe MoR & TRLGDCU",
+      "angle": "Why I replaced user databases and recurring subscriptions with Stripe Managed Payments one-time passes, atomic Upstash Redis Lua credit scripts, strict TTLs, and Safari ITP backups."
+    },
+    {
+      "id": 22,
+      "slug": "laboralcv-chrome-extension-mv3-shadow-dom-next-intl-ssg",
+      "status": "pending",
+      "projectId": 29200,
+      "projectSlug": "laboralcv-espana",
+      "projectTitle": "LaboralCV España",
+      "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
+      "category": "frontend",
+      "technologies": ["Chrome Extension (MV3)", "Resilient Extension DOM Fallback", "next-intl (5 Locales)", "Vercel SSG (320 Pages / 5 Locales)"],
+      "workingTitle": "Chrome Extension MV3 Shadow DOM Job Importer & 320-Page 5-Locale next-intl SSG",
+      "angle": "Why I paired a Shadow DOM Chrome Web Store MV3 extension (InfoJobs, LinkedIn, Indeed Spain) with namespace-scoped next-intl across 320 SSG pages and 28 MDX guides."
     }
   ]
 }

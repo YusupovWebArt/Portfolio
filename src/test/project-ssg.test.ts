@@ -19,17 +19,22 @@ describe('Standalone SSG Project Pages Specification (TDD)', () => {
   })
 
   it(
-    'should generate static params for all 71 projects across en, ua, es, and de locales',
+    'should generate static params for all 72 projects across en, ua, es, and de locales',
     async () => {
     const kb = loadKnowledgeBase()
-    expect(kb.projects.length).toBe(71)
+    expect(kb.projects.length).toBe(72)
 
     // Dynamic import to verify generateStaticParams output
     const mod = await import('../../app/[locale]/projects/[slug]/page')
     const paramsList = await mod.generateStaticParams()
 
-    // 71 projects * 4 locales = 284 pre-rendered paths
-    expect(paramsList).toHaveLength(284)
+    // 72 projects * 4 locales = 288 pre-rendered paths
+    expect(paramsList).toHaveLength(288)
+
+    const laboralcvParams = paramsList.find(
+      (p: { locale: string; slug: string }) => p.slug === 'laboralcv-espana' && p.locale === 'en',
+    )
+    expect(laboralcvParams).toBeDefined()
 
     const itMagicParams = paramsList.find(
       (p: { locale: string; slug: string }) => p.slug === 'it-magic' && p.locale === 'en',

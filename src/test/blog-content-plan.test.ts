@@ -25,16 +25,16 @@ interface ContentPlan {
 describe('Blog Content Plan Integrity Specification (TDD)', () => {
   const planPath = 'specs/blog-content-plan/plan.json'
 
-  it('exists, contains 18 cluster topics for the 4 Personal Projects, and has zero em dashes or emojis', () => {
+  it('exists, contains 22 cluster topics for the 5 Personal Projects, and has zero em dashes or emojis', () => {
     expect(existsSync(planPath)).toBe(true)
     const raw = readFileSync(planPath, 'utf8')
     expect(raw).not.toMatch(/[—–]/)
 
     const plan = JSON.parse(raw) as ContentPlan
-    expect(plan.topics.length).toBe(18)
+    expect(plan.topics.length).toBe(22)
 
     const projectIds = new Set(plan.topics.map((t) => t.projectId))
-    expect(projectIds).toEqual(new Set([29100, 29000, 29500, 3950]))
+    expect(projectIds).toEqual(new Set([29100, 29000, 29200, 29500, 3950]))
   })
 
   it('has unique slugs, valid project source files, and no pending slug collisions with published posts', () => {

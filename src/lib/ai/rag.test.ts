@@ -191,10 +191,12 @@ describe('Hybrid RAG Retriever Specification (TDD)', () => {
 
   it('should return personal flagship projects with isPersonal: true flag', () => {
     const cards = getRelevantProjectCards('What are your personal projects?', { locale: 'en' })
-    expect(cards).toHaveLength(4)
+    expect(cards).toHaveLength(5)
     expect(cards.every((c) => c.isPersonal === true)).toBe(true)
     expect(cards.some((c) => c.slug === 'yusupovartur-nextjs-portfolio')).toBe(true)
     expect(cards.some((c) => c.slug === 'unitrition')).toBe(true)
+    expect(cards.some((c) => c.slug === 'laboralcv-espana')).toBe(true)
+    expect(cards.some((c) => c.slug === 'fullstack-ai-lab')).toBe(true)
     expect(cards.some((c) => c.slug === 'webart-react-portfolio')).toBe(true)
 
     const label = getRagSourceLabel('personal projects')
@@ -259,15 +261,20 @@ describe('Hybrid RAG Retriever Specification (TDD)', () => {
     expect(answerUa).toContain('Rust MDX-RS')
 
     const cards = getRelevantProjectCards('What technologies do you specialize in?', { locale: 'en' })
-    expect(cards).toHaveLength(4)
+    expect(cards).toHaveLength(5)
     expect(cards.every((c) => c.isPersonal === true)).toBe(true)
     expect(cards.map((c) => c.slug)).toEqual([
-      'fullstack-ai-lab',
-      'unitrition',
       'yusupovartur-nextjs-portfolio',
+      'unitrition',
+      'laboralcv-espana',
+      'fullstack-ai-lab',
       'webart-react-portfolio',
     ])
     expect(cards.some((c) => c.slug.includes('todolist') || c.slug.includes('todo-list'))).toBe(false)
+
+    const laboralAnswer = synthesizeLocalRagAnswer('Tell me about LaboralCV España architecture', { locale: 'en' })
+    expect(laboralAnswer).toContain('LaboralCV')
+    expect(laboralAnswer).not.toContain('\u2014')
 
     const sourceLabel = getRagSourceLabel('What technologies do you specialize in?')
     expect(sourceLabel).toBe('Hybrid RAG · Core Tech Stack & Flagship Products')

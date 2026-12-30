@@ -47,9 +47,23 @@ export interface ProjectRegistryItem {
 export const projectRegistry: ProjectRegistryItem[] = [
 ${arrayEntries}]
 
+export const FEATURED_PRIORITY_ORDER: Record<number, number> = {
+  29500: 1, // Next.js 16 & Hybrid RAG Portfolio Platform
+  29000: 2, // Unitrition
+  29200: 3, // LaboralCV España
+  29100: 4, // Fullstack AI Lab
+}
+
+export function compareProjectPriority(a: Project, b: Project): number {
+  const pA = FEATURED_PRIORITY_ORDER[a.id] ?? Number.MAX_SAFE_INTEGER
+  const pB = FEATURED_PRIORITY_ORDER[b.id] ?? Number.MAX_SAFE_INTEGER
+  if (pA !== pB) return pA - pB
+  return b.id - a.id
+}
+
 export const allProjects: Project[] = projectRegistry
   .map((item) => item.project)
-  .sort((a, b) => b.id - a.id)
+  .sort(compareProjectPriority)
 `
 
 const outPath = path.resolve(process.cwd(), 'src/lib/projectRegistry.ts')

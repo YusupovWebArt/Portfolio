@@ -8,13 +8,14 @@ import {
 } from './knowledge'
 
 describe('RAG Knowledge Base Specification (TDD)', () => {
-  it('should load structured knowledge base containing all 71 project case studies', () => {
+  it('should load structured knowledge base containing all 72 project case studies', () => {
     const kb = loadKnowledgeBase()
 
     expect(kb).toBeDefined()
     expect(kb.version).toBeDefined()
     expect(kb.author.name).toBe('Artur Yusupov')
-    expect(kb.projects).toHaveLength(71)
+    expect(kb.projects).toHaveLength(72)
+    expect(findChunkBySlug('laboralcv-espana')).toBeDefined()
   })
 
   it('should contain valid schema for all project knowledge chunks', () => {

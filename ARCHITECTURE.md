@@ -121,7 +121,7 @@ The repository operates a **dual-target CI/CD architecture** on **Node.js 24 LTS
 - **Automated Builds (Cloudflare Workers Builds):** Connected directly to `YusupovWebArt/Portfolio` (`master`).
   1. Executes `pnpm run build:cf` (`scripts/build-cf-workers.mjs`):
      - Regenerates the build-time precomputed inverted BM25 RAG index (`scripts/generate-rag-index.mjs` -> `src/lib/ai/generated/rag-index.generated.ts` and `src/lib/ai/generated/site-stats.generated.ts`).
-     - Temporarily isolates `app/api` and `proxy.ts` (restored via `finally` and signal traps) and runs `CF_STATIC_EXPORT=1 next build` to export 564 static pages (556 localized URLs across `en`, `ua`, `es`, `de`) into `./out`.
+     - Temporarily isolates `app/api` and `proxy.ts` (restored via `finally` and signal traps) and runs `CF_STATIC_EXPORT=1 next build` to export 572 static pages (564 localized URLs across `en`, `ua`, `es`, `de`) into `./out`.
      - Verifies all 15 critical export artifacts (`en/ua/es/de.html`, `404.html`, `sitemap.xml`, `robots.txt`, `feed.xml`, `llms.txt`, `llms-full.txt`, IndexNow key, `_headers`, `_redirects`, and legal/blog routes).
   2. Executes `npx wrangler deploy` (`wrangler.jsonc`), uploading 3,867+ static files to **Cloudflare Static Assets** (unlimited bandwidth, 0 Worker invocations) and deploying `worker/index.ts` (~1.57 MiB gzipped) exclusively for `/api/*` (`run_worker_first: ["/api/*"]`).
 - **Edge Routing & TLS:**
@@ -153,7 +153,7 @@ graph TD
 
     subgraph PrebuiltEdgeRAG ["Build-Time Precomputed RAG Pipeline (1.22ms Median CPU)"]
         EdgeRAG --> RateLimit[HMAC-SHA256 IP Rate Limiter via cf-connecting-ip]
-        RateLimit --> PrebuiltIndex[Prebuilt Inverted BM25 Index: 350 Chunks, 17,900+ Tokens]
+        RateLimit --> PrebuiltIndex[Prebuilt Inverted BM25 Index: 355 Chunks, 18,000+ Tokens]
         PrebuiltIndex --> Synthesis{OPENAI_API_KEY Set?}
         Synthesis -- No / Default $0/mo --> LocalSynth[Deterministic Multilingual Synthesis EN/UA/ES/DE + Generative UI Metadata]
         Synthesis -- Yes / Optional --> LLM[Lazy-Loaded OpenAI gpt-4o-mini Streaming + Tool Calling]
@@ -166,7 +166,7 @@ graph TD
 ```
 
 ### Implemented Architecture Highlights:
-1. **Build-Time Precomputation (`scripts/generate-rag-index.mjs`):** Pre-indexes 71 projects, faceted subchunks, 5 services, profile, methodology, and 57 engineering blog summaries (omitting ~3.4 MB of raw Markdown bodies) into `src/lib/ai/generated/rag-index.generated.ts` alongside lightweight `site-stats.generated.ts`.
+1. **Build-Time Precomputation (`scripts/generate-rag-index.mjs`):** Pre-indexes 72 projects, faceted subchunks, 5 services, profile, methodology, and 58 engineering blog summaries (omitting ~3.4 MB of raw Markdown bodies) into `src/lib/ai/generated/rag-index.generated.ts` alongside lightweight `site-stats.generated.ts`.
 2. **Sub-2ms Edge Retrieval (`src/lib/ai/rag.ts`):** Uses a flat inverted BM25 index with `Float64Array` accumulators, TF-IDF cosine similarity, zero-allocation Damerau-Levenshtein typo tolerance, O(1) slug maps, and bounded query memoization (verified `1.22 ms` median CPU on Cloudflare Workers Free).
 3. **Generative UI Metadata (`X-Chat-Metadata`):** Server computes structured project cards, stack comparison triggers, timeline calculator triggers, service cards, and contextual follow-ups so the browser avoids downloading the RAG dataset.
 4. **Security Enforcement:** Implements all 6 defense tiers defined in [**`SECURITY.md` (Section 7)**](file:///d:/PORTFOLIO/Portfolio/SECURITY.md#7-hybrid-rag-architecture-security-implementation-ai-chatbot).
@@ -193,7 +193,7 @@ graph TD
 ### Google Search Console (GSC) Domain Property Integration
 - **DNS-Verified Domain Property:** Configured under `sc-domain:yusupovartur.com`, aggregating search performance across all subdomains and protocol variants.
 - **Direct GA4 Link:** GSC is linked directly to GA4 stream `Artur Yusupov Production`, feeding Organic Google Search impressions, clicks, search queries, and landing page metrics directly into GA4 reports.
-- **Automated Multilingual XML Sitemap:** Built on Next.js 16 App Router `app/sitemap.ts`, serving `https://www.yusupovartur.com/sitemap.xml` with 556 localized URLs across 4 localized variants (`en`, `ua`, `es`, `de` + `x-default`) with bidirectional hreflang annotations.
+- **Automated Multilingual XML Sitemap:** Built on Next.js 16 App Router `app/sitemap.ts`, serving `https://www.yusupovartur.com/sitemap.xml` with 564 localized URLs across 4 localized variants (`en`, `ua`, `es`, `de` + `x-default`) with bidirectional hreflang annotations.
 - **Proactive 4xx Resolution:** Automated verification and remediation of crawl anomalies and historical draft slugs.
 
 ### Zero-Commit Secrets Compliance
