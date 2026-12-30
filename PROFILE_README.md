@@ -7,7 +7,7 @@ Spain (CET) · **EU Work Permit / NIE (No Visa Sponsorship Required)** · Open t
 [![Portfolio](https://img.shields.io/badge/Portfolio-yusupovartur.com-0f172a?style=flat-square)](https://www.yusupovartur.com/en)
 [![Resume PDF](https://img.shields.io/badge/Resume-ATS%20PDF-1d4ed8?style=flat-square)](https://www.yusupovartur.com/resume/Artur_Yusupov_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-artur--iusupov-0a66c2?style=flat-square)](https://www.linkedin.com/in/artur-iusupov/)
-[![Engineering Blog](https://img.shields.io/badge/Blog-52%20Deep--Dives-15803d?style=flat-square)](https://www.yusupovartur.com/en/blog)
+[![Engineering Blog](https://img.shields.io/badge/Blog-57%20Deep--Dives-15803d?style=flat-square)](https://www.yusupovartur.com/en/blog)
 
 ---
 
@@ -29,7 +29,7 @@ I work as a solo product engineer backed by a disciplined **Spec-Driven Developm
 | :--- | :--- | :--- |
 | **Fullstack AI Lab** | Interactive EdTech platform on **Next.js 16, React 19 & Supabase** (PostgreSQL RLS + dual-tier PRO entitlements) with an in-browser **WASM WordPress / PHP 8.4 Playground (SQLite VFS)**, rubric-driven AI Technical Interview Simulator, NotebookLM audio prompt engine, and native **Rust MDX-RS** builds across **1,135+ lessons**. | [fullstackailab.com](https://www.fullstackailab.com) |
 | **Unitrition** | Full-stack food composition calculator, meal builder, and **EU 1169/2011 & US FDA 21 CFR 101.9** nutrition label studio built with **Headless WordPress, Next.js 16 App Router, React 19 RSC, Supabase, local-first IndexedDB**, and an Express API normalizing USDA FoodData Central, ANSES CIQUAL, and Open Food Facts across 11 dietary frameworks. | [unitrition.info](https://unitrition.info) |
-| **Portfolio & Hybrid RAG Platform** | **Next.js 16.4 LTS + Cloudflare Workers** platform pre-rendering **536 localized static routes** (EN/UA/ES/DE) across **71 projects** and **52 technical deep-dives**, featuring a build-time precomputed **Hybrid RAG assistant** (`Okapi BM25 + Damerau-Levenshtein + Cosine`, `1.22ms` median Edge CPU), HMAC-SHA256 rate limiting, and a 9-gate GitHub Actions DevSecOps pipeline. | [yusupovartur.com](https://www.yusupovartur.com/en) |
+| **Portfolio & Hybrid RAG Platform** | **Next.js 16.4 LTS + Cloudflare Workers** platform pre-rendering **564 static pages** (**556 localized URLs** across EN/UA/ES/DE) for **71 projects** and **57 technical deep-dives**, featuring a build-time precomputed **Hybrid RAG assistant** (`Okapi BM25 + Damerau-Levenshtein + Cosine`, `1.22ms` median Edge CPU), 7 OWASP/HSTS headers, HMAC-SHA256 rate limiting, and a 9-gate GitHub Actions DevSecOps pipeline (**285 automated tests**). | [yusupovartur.com](https://www.yusupovartur.com/en) |
 
 ---
 
@@ -42,7 +42,7 @@ I work as a solo product engineer backed by a disciplined **Spec-Driven Developm
 
 ---
 
-## Recent Engineering Writing (52 Articles)
+## Recent Engineering Writing (57 Articles)
 
 - [Upgrading Next.js 15 to 16 LTS & Preparing for TypeScript 6 / 7 (tsgo): Production Migration Checklist](https://www.yusupovartur.com/en/blog/migrating-nextjs-15-to-16-lts-typescript-6-7-guide)
 - [Migrating Next.js 16 from Vercel to Cloudflare Workers: $0/Month Unlimited Static Assets & 1.22ms Hybrid RAG](https://www.yusupovartur.com/en/blog/migrating-nextjs-16-vercel-to-cloudflare-workers-zero-cost-rag)
@@ -50,7 +50,7 @@ I work as a solo product engineer backed by a disciplined **Spec-Driven Developm
 - [Unitrition Architecture: Food Composition Calculator & Label Studio with Next.js 16 & Headless WordPress](https://www.yusupovartur.com/en/blog/unitrition-headless-food-composition-architecture)
 - [Autonomous Hybrid RAG Architecture: In-Browser Retrieval, Generative UI & Next.js 16 SSG](https://www.yusupovartur.com/en/blog/autonomous-hybrid-rag-architecture-browser)
 
-Browse all 52 articles or inspect [llms.txt](https://www.yusupovartur.com/llms.txt) and [RSS Feed](https://www.yusupovartur.com/feed.xml).
+Browse all 57 articles or inspect [llms.txt](https://www.yusupovartur.com/llms.txt) and [RSS Feed](https://www.yusupovartur.com/feed.xml).
 
 ---
 

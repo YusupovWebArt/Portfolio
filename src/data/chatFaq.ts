@@ -298,7 +298,7 @@ export const FAQ: FaqItem[] = [
       '   - **Compiler, Linter & Security Gates**: Enforcing `pnpm exec tsc --noEmit` (strict zero-`any`), `pnpm lint` (ESLint / WPCS), `pnpm audit` (zero high/critical vulnerabilities & Base64 contact obfuscation), and **Playwright + axe-core** E2E accessibility checks.\n' +
       '4. **Phase 4 - CWV Optimization, GEO & CI/CD Deploy**:\n' +
       '   - **Performance & GEO**: Enforcing bundle budgets, WebP/AVIF asset pipelines (`LCP < 1.2s`, `INP < 50ms`), `Schema.org` JSON-LD graphs, and `llms.txt` for AI search engines.\n' +
-      '   - **Automated CI/CD**: Pre-commit hooks and GitHub Actions pipelines that deploy verified builds to Vercel Edge.\n\n' +
+      '   - **Automated CI/CD**: Pre-commit hooks and GitHub Actions pipelines that deploy verified builds to Cloudflare Workers + Static Assets / Vercel Edge.\n\n' +
       'Read the full architectural deep-dive: [Autonomous AI Quality Harness & SDD in Next.js 16](/en/blog/autonomous-ai-quality-harness-spec-driven-development-sdd-nextjs-16)',
     answerUa:
       'Мій інженерний процес **Spec-Driven Development (SDD) + Test-Driven Development (TDD)** складається з **4 детермінованих фаз**:\n\n' +
@@ -313,7 +313,7 @@ export const FAQ: FaqItem[] = [
       '   - **Шлюзи компілятора, лінтера та безпеки**: Обов\'язкове проходження `pnpm exec tsc --noEmit` (strict zero-`any`), `pnpm lint`, `pnpm audit` (Zero Secrets та Base64-обфускація контактів) і **Playwright + axe-core** E2E перевірок доступності WCAG 2.2 AA.\n' +
       '4. **Фаза 4 - Оптимізація CWV, GEO та CI/CD деплой**:\n' +
       '   - **Продуктивність і GEO**: Контроль бандл-бюджетів, WebP/AVIF (`LCP < 1.2s`, `INP < 50ms`), графів `Schema.org` JSON-LD та `llms.txt` для AI-пошуковиків.\n' +
-      '   - **Автоматизований CI/CD**: Pre-commit хуки та пайплайни GitHub Actions із деплоєм на Vercel Edge.\n\n' +
+      '   - **Автоматизований CI/CD**: Pre-commit хуки та пайплайни GitHub Actions із деплоєм на Cloudflare Workers + Static Assets / Vercel Edge.\n\n' +
       'Повний архітектурний розбір у блозі: [Autonomous AI Quality Harness & SDD у Next.js 16](/ua/blog/autonomous-ai-quality-harness-spec-driven-development-sdd-nextjs-16)',
     answerEs:
       'Mi flujo de trabajo **Spec-Driven Development (SDD) + Test-Driven Development (TDD)** se ejecuta en **4 fases deterministas de ingeniería**:\n\n' +
@@ -328,7 +328,7 @@ export const FAQ: FaqItem[] = [
       '   - **Auditorías de Compilador y Seguridad**: Validación estricta con `pnpm exec tsc --noEmit` (zero-`any`), `pnpm lint`, `pnpm audit` (cero fugas de secretos y ofuscación Base64) y tests E2E de accesibilidad WCAG 2.2 AA con **Playwright + axe-core**.\n' +
       '4. **Fase 4 - Optimización CWV, GEO y Despliegue CI/CD**:\n' +
       '   - **Rendimiento y GEO**: Presupuestos de bundle, imágenes WebP/AVIF (`LCP < 1.2s`, `INP < 50ms`), grafos `Schema.org` JSON-LD y `llms.txt` para motores de búsqueda IA.\n' +
-      '   - **CI/CD Automatizado**: Hooks pre-commit y flujos GitHub Actions hacia Vercel Edge.\n\n' +
+      '   - **CI/CD Automatizado**: Hooks pre-commit y flujos GitHub Actions hacia Cloudflare Workers + Static Assets / Vercel Edge.\n\n' +
       'Lee el análisis técnico completo: [Autonomous AI Quality Harness & SDD en Next.js 16](/es/blog/autonomous-ai-quality-harness-spec-driven-development-sdd-nextjs-16)',
     answerDe:
       'Mein **Spec-Driven Development (SDD) + Test-Driven Development (TDD)**-Workflow durchläuft **4 deterministische Engineering-Phasen**:\n\n' +
@@ -343,7 +343,7 @@ export const FAQ: FaqItem[] = [
       '   - **Compiler-, Linter- & Security-Gates**: Strikte Prüfung via `pnpm exec tsc --noEmit` (zero-`any`), `pnpm lint`, `pnpm audit` (Zero Secrets & Base64-Kontaktobfuskation) sowie **Playwright + axe-core** E2E-Tests für WCAG 2.2 AA.\n' +
       '4. **Phase 4 - CWV-Optimierung, GEO & CI/CD-Deploy**:\n' +
       '   - **Performance & GEO**: Bundle-Budgets, WebP/AVIF-Pipelines (`LCP < 1.2s`, `INP < 50ms`), `Schema.org` JSON-LD-Graphen und `llms.txt` für KI-Suchmaschinen.\n' +
-      '   - **Automatisiertes CI/CD**: Pre-Commit-Hooks und GitHub-Actions-Pipelines für Vercel Edge.\n\n' +
+      '   - **Automatisiertes CI/CD**: Pre-Commit-Hooks und GitHub-Actions-Pipelines für Cloudflare Workers + Static Assets / Vercel Edge.\n\n' +
       'Vollständigen Fachartikel lesen: [Autonomous AI Quality Harness & SDD in Next.js 16](/de/blog/autonomous-ai-quality-harness-spec-driven-development-sdd-nextjs-16)',
   },
   {

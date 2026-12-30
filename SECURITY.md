@@ -64,7 +64,7 @@ graph LR
 Production (`https://www.yusupovartur.com`) enforces all 7 mandatory HTTP security headers at the Cloudflare Edge via [`public/_headers`](file:///d:/PORTFOLIO/Portfolio/public/_headers) (for Static Assets) and [`worker/index.ts`](file:///d:/PORTFOLIO/Portfolio/worker/index.ts) (for `/api/chat`, plus `Cache-Control: no-store, max-age=0`), while the GitHub Pages SPA mirror reinforces CSP/Referrer/Permissions policies via `<meta>` tags in [`index.html`](file:///d:/PORTFOLIO/Portfolio/index.html):
 
 1. **Strict-Transport-Security (HSTS) & Always Use HTTPS:**
-   - Emits `Strict-Transport-Security: max-age=63072000; includeSubDomains; preload` on production responses, paired with Cloudflare **Always Use HTTPS** and **SSL/TLS Full** (TLS 1.3).
+   - Emits `Strict-Transport-Security: max-age=63072000; includeSubDomains` on production responses (`public/_headers`, `next.config.ts`, `worker/index.ts`), paired with Cloudflare **Always Use HTTPS** and **SSL/TLS Full** (TLS 1.3).
 2. **Content Security Policy (CSP):**
    - Restricts script and stylesheet execution to `'self'` and explicitly allowlisted vendors (Google Tag Manager, Google Analytics).
    - Blocks unauthorized `iframe` and `object` embeds (`frame-src 'none'; object-src 'none'`).
@@ -74,8 +74,8 @@ Production (`https://www.yusupovartur.com`) enforces all 7 mandatory HTTP securi
    - Set to `strict-origin-when-cross-origin` to strip full URL paths and query parameters during external transitions.
 5. **Permissions Policy:**
    - Explicitly revokes browser access to sensitive hardware APIs: `camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()`.
-6. **Edge WAF & Bot Protection:**
-   - Cloudflare **Bot Fight Mode** and **Cloudflare Managed Ruleset** are enabled on the `yusupovartur.com` zone.
+6. **Edge WAF & Crawler-Safe GEO Policy:**
+   - **Cloudflare Managed Ruleset** and custom WAF rules blocking vulnerability probes (`.git`, `.env`, `wp-login`) are active on the `yusupovartur.com` zone, while **Bot Fight Mode** and **AI Labyrinth** remain intentionally disabled so legitimate search engines and GEO AI crawlers (Googlebot, ChatGPT-User, ClaudeBot, Perplexity, Applebot) index freely.
 
 ---
 

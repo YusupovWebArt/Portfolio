@@ -45,10 +45,10 @@ export const hstsStrictTransportSecurityPost: BlogPost = {
       slug: 'yusupovartur-nextjs-portfolio',
       name: 'Artur Yusupov Portfolio Platform',
       note: {
-        en: 'Ships Strict-Transport-Security: max-age=63072000; includeSubDomains in next.config.ts alongside Active Cloudflare Edge SSL across 552 localized URLs / 560 static pages.',
-        ua: 'Реалізує Strict-Transport-Security: max-age=63072000; includeSubDomains у next.config.ts разом із активним Cloudflare Edge SSL на всіх 552 локалізованих URL / 560 статичних сторінках.',
-        es: 'Aplica Strict-Transport-Security: max-age=63072000; includeSubDomains en next.config.ts junto con SSL activo en Cloudflare Edge en las 552 URLs localizadas / 560 páginas estáticas.',
-        de: 'Setzt Strict-Transport-Security: max-age=63072000; includeSubDomains in next.config.ts zusammen mit aktivem Cloudflare Edge SSL ueber 552 lokalisierte URLs / 560 statische Seiten ein.',
+        en: 'Ships Strict-Transport-Security: max-age=63072000; includeSubDomains in next.config.ts alongside Active Cloudflare Edge SSL across 556 localized URLs / 564 static pages.',
+        ua: 'Реалізує Strict-Transport-Security: max-age=63072000; includeSubDomains у next.config.ts разом із активним Cloudflare Edge SSL на всіх 556 локалізованих URL / 564 статичних сторінках.',
+        es: 'Aplica Strict-Transport-Security: max-age=63072000; includeSubDomains en next.config.ts junto con SSL activo en Cloudflare Edge en las 556 URLs localizadas / 564 páginas estáticas.',
+        de: 'Setzt Strict-Transport-Security: max-age=63072000; includeSubDomains in next.config.ts zusammen mit aktivem Cloudflare Edge SSL ueber 556 lokalisierte URLs / 564 statische Seiten ein.',
       },
     },
     {

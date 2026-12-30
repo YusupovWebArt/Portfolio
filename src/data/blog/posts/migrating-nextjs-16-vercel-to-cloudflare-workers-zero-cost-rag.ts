@@ -9,10 +9,10 @@ export const migratingNextjs16VercelToCloudflareWorkersPost: BlogPost = {
     de: 'Migration von Next.js 16 von Vercel zu Cloudflare Workers: $0/Monat, unlimitierte Static Assets, 1,22ms Hybrid RAG & DevSecOps',
   },
   description: {
-    en: 'Why I moved a 4-locale Next.js 16 platform (560 static pages / 552 URLs) and autonomous Hybrid RAG API off a shared 10 GB serverless origin cap onto Cloudflare Workers + Static Assets, cutting Edge CPU from 206ms to 1.22ms with dual CI/CD, 7 OWASP security headers, and zero SEO/GEO regressions.',
-    ua: 'Чому я переніс 4-мовну платформу Next.js 16 (560 статичних сторінок / 552 URL) і автономний Hybrid RAG API із лімітованого 10 GB serverless-хостингу на Cloudflare Workers + Static Assets, знизивши CPU на Edge із 206ms до 1.22ms із подвійним CI/CD, 7 OWASP-заголовками безпеки і нульовими втратами SEO/GEO.',
-    es: 'Por qué migré en solitario una plataforma Next.js 16 en 4 idiomas (560 páginas estáticas / 552 URLs) y su API Hybrid RAG desde un límite compartido de 10 GB a Cloudflare Workers + Static Assets, reduciendo la CPU en Edge de 206ms a 1.22ms con CI/CD dual, 7 cabeceras OWASP y cero regresiones SEO/GEO.',
-    de: 'Warum ich eine 4-sprachige Next.js 16 Plattform (560 statische Seiten / 552 URLs) samt autonomer Hybrid-RAG-API von einem 10-GB-Origin-Limit auf Cloudflare Workers + Static Assets migrierte, die Edge-CPU von 206ms auf 1,22ms senkte und Dual-CI/CD, 7 OWASP-Header sowie SEO/GEO-Paritaet sicherstellte.',
+    en: 'Why I moved a 4-locale Next.js 16 platform (564 static pages / 556 URLs) and autonomous Hybrid RAG API off a shared 10 GB serverless origin cap onto Cloudflare Workers + Static Assets, cutting Edge CPU from 206ms to 1.22ms with dual CI/CD, 7 OWASP security headers, and zero SEO/GEO regressions.',
+    ua: 'Чому я переніс 4-мовну платформу Next.js 16 (564 статичних сторінок / 556 URL) і автономний Hybrid RAG API із лімітованого 10 GB serverless-хостингу на Cloudflare Workers + Static Assets, знизивши CPU на Edge із 206ms до 1.22ms із подвійним CI/CD, 7 OWASP-заголовками безпеки і нульовими втратами SEO/GEO.',
+    es: 'Por qué migré en solitario una plataforma Next.js 16 en 4 idiomas (564 páginas estáticas / 556 URLs) y su API Hybrid RAG desde un límite compartido de 10 GB a Cloudflare Workers + Static Assets, reduciendo la CPU en Edge de 206ms a 1.22ms con CI/CD dual, 7 cabeceras OWASP y cero regresiones SEO/GEO.',
+    de: 'Warum ich eine 4-sprachige Next.js 16 Plattform (564 statische Seiten / 556 URLs) samt autonomer Hybrid-RAG-API von einem 10-GB-Origin-Limit auf Cloudflare Workers + Static Assets migrierte, die Edge-CPU von 206ms auf 1,22ms senkte und Dual-CI/CD, 7 OWASP-Header sowie SEO/GEO-Paritaet sicherstellte.',
   },
   date: '2026-11-28',
   readTime: {
@@ -56,44 +56,44 @@ export const migratingNextjs16VercelToCloudflareWorkersPost: BlogPost = {
       slug: 'yusupovartur-nextjs-portfolio',
       name: 'Next.js 16 & Hybrid RAG Portfolio Platform',
       note: {
-        en: 'Runs live in production (560 static pages, 552 sitemap URLs, 3,867+ assets, /api/chat) on Cloudflare Workers + Static Assets at $0/month with 1.22ms median Worker CPU and 0 errors.',
-        ua: 'Працює у продакшені (560 статичних сторінок, 552 URL у sitemap, 3 867+ файлів, /api/chat) на Cloudflare Workers + Static Assets за $0/міс із медіанним CPU 1.22ms і 0 помилок.',
-        es: 'Opera en producción (560 páginas estáticas, 552 URLs en sitemap, 3.867+ archivos, /api/chat) sobre Cloudflare Workers + Static Assets a $0/mes con 1.22ms de CPU mediana y 0 errores.',
-        de: 'Laeuft produktiv (560 statische Seiten, 552 Sitemap-URLs, 3.867+ Assets, /api/chat) auf Cloudflare Workers + Static Assets fuer $0/Monat mit 1,22ms Median-CPU und 0 Fehlern.',
+        en: 'Runs live in production (564 static pages, 556 sitemap URLs, 3,867+ assets, /api/chat) on Cloudflare Workers + Static Assets at $0/month with 1.22ms median Worker CPU and 0 errors.',
+        ua: 'Працює у продакшені (564 статичних сторінок, 556 URL у sitemap, 3 867+ файлів, /api/chat) на Cloudflare Workers + Static Assets за $0/міс із медіанним CPU 1.22ms і 0 помилок.',
+        es: 'Opera en producción (564 páginas estáticas, 556 URLs en sitemap, 3.867+ archivos, /api/chat) sobre Cloudflare Workers + Static Assets a $0/mes con 1.22ms de CPU mediana y 0 errores.',
+        de: 'Laeuft produktiv (564 statische Seiten, 556 Sitemap-URLs, 3.867+ Assets, /api/chat) auf Cloudflare Workers + Static Assets fuer $0/Monat mit 1,22ms Median-CPU und 0 Fehlern.',
       },
     },
   ],
   tldr: {
     en: [
       'A sibling project on a shared hobby account exceeded the 10 GB Fast Origin Transfer quota (20.84 GB) and paused the entire account for 30 days, taking down my healthy portfolio that used only 8.38 MB.',
-      'I migrated solo with a Spec-Driven AI workflow to Cloudflare Workers + Static Assets ($0/month): 99.5%+ of traffic (560 static Next.js 16 pages / 552 localized URLs, 3,867+ files) hits unlimited Static Assets directly with 0 Worker invocations.',
-      'Only POST /api/chat runs on the Worker (run_worker_first: ["/api/*"]). Prebuilding the 349-chunk / 17,900+-token inverted BM25 index at build time cut Worker CPU from 206ms down to 1.22ms median (~168x faster).',
-      'Dual CI/CD (Cloudflare Workers Builds + 9-gate GitHub Actions pipeline with 285 automated tests), all 7 OWASP HTTP security headers (including HSTS + CSP), Cloudflare WAF custom probe-blocking rules (with Bot Fight Mode & AI Labyrinth off for GEO), 552 GSC URLs, IndexNow, and llms.txt operate with zero regressions.',
+      'I migrated solo with a Spec-Driven AI workflow to Cloudflare Workers + Static Assets ($0/month): 99.5%+ of traffic (564 static Next.js 16 pages / 556 localized URLs, 3,867+ files) hits unlimited Static Assets directly with 0 Worker invocations.',
+      'Only POST /api/chat runs on the Worker (run_worker_first: ["/api/*"]). Prebuilding the 350-chunk / 17,900+-token inverted BM25 index at build time cut Worker CPU from 206ms down to 1.22ms median (~168x faster).',
+      'Dual CI/CD (Cloudflare Workers Builds + 9-gate GitHub Actions pipeline with 285 automated tests), all 7 OWASP HTTP security headers (including HSTS + CSP), Cloudflare WAF custom probe-blocking rules (with Bot Fight Mode & AI Labyrinth off for GEO), 556 GSC URLs, IndexNow, and llms.txt operate with zero regressions.',
     ],
     ua: [
       'Сусідній проєкт у спільному хобі-акаунті перевищив квоту 10 GB Fast Origin Transfer (20.84 GB) і поставив на паузу весь акаунт на 30 днів, вимкнувши моє здорове портфоліо, яке витратило лише 8.38 MB.',
-      'Працюючи solo з Spec-Driven AI workflow, я переніс платформу на Cloudflare Workers + Static Assets ($0/міс): 99.5%+ трафіку (560 статичних сторінок Next.js 16 / 552 локалізовані URL, 3 867+ файлів) обслуговується безлімітною статикою з 0 викликів Worker.',
-      'Лише POST /api/chat виконується у Worker (run_worker_first: ["/api/*"]). Передзбірка інвертованого BM25-індексу (349 чанків, 17 900+ токенів) на етапі білду знизила CPU з 206ms до 1.22ms (~168x швидше).',
-      'Подвійний CI/CD (Cloudflare Workers Builds + 9 гейтів GitHub Actions і 285 автотестів), усі 7 OWASP-заголовків безпеки (HSTS + CSP), кастомні правила Cloudflare WAF проти сканерів (із вимкненими Bot Fight Mode та AI Labyrinth для GEO), 552 URL у GSC, IndexNow та llms.txt працюють без жодної регресії.',
+      'Працюючи solo з Spec-Driven AI workflow, я переніс платформу на Cloudflare Workers + Static Assets ($0/міс): 99.5%+ трафіку (564 статичних сторінок Next.js 16 / 556 локалізовані URL, 3 867+ файлів) обслуговується безлімітною статикою з 0 викликів Worker.',
+      'Лише POST /api/chat виконується у Worker (run_worker_first: ["/api/*"]). Передзбірка інвертованого BM25-індексу (350 чанків, 17 900+ токенів) на етапі білду знизила CPU з 206ms до 1.22ms (~168x швидше).',
+      'Подвійний CI/CD (Cloudflare Workers Builds + 9 гейтів GitHub Actions і 285 автотестів), усі 7 OWASP-заголовків безпеки (HSTS + CSP), кастомні правила Cloudflare WAF проти сканерів (із вимкненими Bot Fight Mode та AI Labyrinth для GEO), 556 URL у GSC, IndexNow та llms.txt працюють без жодної регресії.',
     ],
     es: [
       'Un proyecto vecino en una cuenta hobby compartida superó la cuota de 10 GB de Fast Origin Transfer (20.84 GB) y pausó toda la cuenta durante 30 días, tirando mi portafolio sano que solo consumía 8.38 MB.',
-      'Migré en solitario con un flujo Spec-Driven AI a Cloudflare Workers + Static Assets ($0/mes): más del 99.5% del tráfico (560 páginas Next.js 16 / 552 URLs localizadas, 3.867+ archivos) se sirve desde Static Assets ilimitados con 0 invocaciones de Worker.',
-      'Solo POST /api/chat ejecuta el Worker (run_worker_first: ["/api/*"]). Precompilar el índice invertido BM25 (349 chunks, 17.900+ tokens) en build redujo la CPU de 206ms a 1.22ms mediana (~168x más rápido).',
-      'CI/CD dual (Cloudflare Workers Builds + pipeline de 9 controles en GitHub Actions con 285 tests), las 7 cabeceras OWASP (HSTS + CSP), reglas personalizadas Cloudflare WAF contra escáneres (con Bot Fight Mode y AI Labyrinth desactivados para GEO), 552 URLs en GSC, IndexNow y llms.txt operan sin regresiones.',
+      'Migré en solitario con un flujo Spec-Driven AI a Cloudflare Workers + Static Assets ($0/mes): más del 99.5% del tráfico (564 páginas Next.js 16 / 556 URLs localizadas, 3.867+ archivos) se sirve desde Static Assets ilimitados con 0 invocaciones de Worker.',
+      'Solo POST /api/chat ejecuta el Worker (run_worker_first: ["/api/*"]). Precompilar el índice invertido BM25 (350 chunks, 17.900+ tokens) en build redujo la CPU de 206ms a 1.22ms mediana (~168x más rápido).',
+      'CI/CD dual (Cloudflare Workers Builds + pipeline de 9 controles en GitHub Actions con 285 tests), las 7 cabeceras OWASP (HSTS + CSP), reglas personalizadas Cloudflare WAF contra escáneres (con Bot Fight Mode y AI Labyrinth desactivados para GEO), 556 URLs en GSC, IndexNow y llms.txt operan sin regresiones.',
     ],
     de: [
       'Ein Nachbarprojekt in einem gemeinsamen Hobby-Account ueberschritt das 10-GB-Fast-Origin-Transfer-Limit (20,84 GB) und pausierte den gesamten Account fuer 30 Tage - inklusive meines Portfolios mit nur 8,38 MB Verbrauch.',
-      'Ich migrierte solo im Spec-Driven-AI-Workflow auf Cloudflare Workers + Static Assets ($0/Monat): 99,5 %+ des Traffics (560 Next.js 16 Seiten / 552 lokalisierte URLs, 3.867+ Dateien) laufen direkt ueber unlimitierte Static Assets mit 0 Worker-Aufrufen.',
-      'Nur POST /api/chat nutzt den Worker (run_worker_first: ["/api/*"]). Durch Build-Time-Vorberechnung des invertierten BM25-Index (349 Chunks, 17.900+ Tokens) sank die Worker-CPU von 206ms auf 1,22ms Median (~168x schneller).',
-      'Dual-CI/CD (Cloudflare Workers Builds + 9-stufige GitHub-Actions-Pipeline mit 285 automatisierten Tests), alle 7 OWASP-Header (inkl. HSTS + CSP), Cloudflare-WAF-Custom-Rules gegen Scanner (Bot Fight Mode & AI Labyrinth fuer GEO bewusst aus), 552 GSC-URLs, IndexNow und llms.txt laufen ohne Regression.',
+      'Ich migrierte solo im Spec-Driven-AI-Workflow auf Cloudflare Workers + Static Assets ($0/Monat): 99,5 %+ des Traffics (564 Next.js 16 Seiten / 556 lokalisierte URLs, 3.867+ Dateien) laufen direkt ueber unlimitierte Static Assets mit 0 Worker-Aufrufen.',
+      'Nur POST /api/chat nutzt den Worker (run_worker_first: ["/api/*"]). Durch Build-Time-Vorberechnung des invertierten BM25-Index (350 Chunks, 17.900+ Tokens) sank die Worker-CPU von 206ms auf 1,22ms Median (~168x schneller).',
+      'Dual-CI/CD (Cloudflare Workers Builds + 9-stufige GitHub-Actions-Pipeline mit 285 automatisierten Tests), alle 7 OWASP-Header (inkl. HSTS + CSP), Cloudflare-WAF-Custom-Rules gegen Scanner (Bot Fight Mode & AI Labyrinth fuer GEO bewusst aus), 556 GSC-URLs, IndexNow und llms.txt laufen ohne Regression.',
     ],
   },
   content: {
     en: `
 ### 1. Why I Dropped My Previous Hosting Model
 
-For over a year, my Next.js 16 portfolio platform (now grown to 560 static pages / 552 localized routes across English, Ukrainian, Spanish, and German, 71 case studies, 56 engineering articles, and an autonomous Hybrid RAG AI assistant) ran on a shared Vercel Hobby team account.
+For over a year, my Next.js 16 portfolio platform (now grown to 564 static pages / 556 localized routes across English, Ukrainian, Spanish, and German, 71 case studies, 56 engineering articles, and an autonomous Hybrid RAG AI assistant) ran on a shared Vercel Hobby team account.
 
 On paper, that setup looked effortless: push to \`master\`, get automatic builds, edge caching, and serverless API routes. In practice, it hid a structural **blast-radius flaw**:
 
@@ -152,7 +152,7 @@ Every \`git push origin master\` triggers two independent pipelines:
    - Runs \`pnpm run build:cf\` (\`scripts/build-cf-workers.mjs\`):
      1. Generates the prebuilt inverted BM25 RAG index + synchronized \`SITE_STATS\` (\`node scripts/generate-rag-index.mjs\`).
      2. Temporarily parks \`app/api\` and \`proxy.ts\` (restored in \`finally\` + \`SIGINT\`/\`SIGTERM\` traps) because Next.js \`output: 'export'\` rejects \`force-dynamic\` routes.
-     3. Executes \`CF_STATIC_EXPORT=1 next build\` to emit all 560 static pages (552 localized sitemap URLs, 3,867+ assets) into \`./out\`.
+     3. Executes \`CF_STATIC_EXPORT=1 next build\` to emit all 564 static pages (556 localized sitemap URLs, 3,867+ assets) into \`./out\`.
      4. Verifies all 15 critical output artifacts (\`en/ua/es/de.html\`, \`en/legal-notice.html\`, \`404.html\`, \`sitemap.xml\`, \`robots.txt\`, \`feed.xml\`, \`llms.txt\`, \`llms-full.txt\`, IndexNow key, \`.well-known/security.txt\`, \`_headers\`, \`_redirects\`).
    - Runs \`npx wrangler deploy\` (~1m 30s total build + deploy time).
 
@@ -182,7 +182,7 @@ Profiling the exact bundled Worker locally revealed **three hidden CPU killers**
 
 #### The Engineering Fix
 
-- **Build-Time Inverted BM25 Index:** \`scripts/generate-rag-index.mjs\` precomputes all chunks (currently **349 chunks** across 71 projects and 56 articles, **17,900+ indexed tokens**) as flat interleaved \`[docIdx, tf, ...]\` posting arrays, pre-folded titles/technologies, and lightweight \`blogSummaries\` (stripping ~3.4 MB of raw Markdown from the Worker).
+- **Build-Time Inverted BM25 Index:** \`scripts/generate-rag-index.mjs\` precomputes all chunks (currently **350 chunks** across 71 projects and 57 articles, **17,900+ indexed tokens**) as flat interleaved \`[docIdx, tf, ...]\` posting arrays, pre-folded titles/technologies, and lightweight \`blogSummaries\` (stripping ~3.4 MB of raw Markdown from the Worker).
 - **Zero-Allocation Scoring & Fuzzy Search:** \`retrieveKnowledge()\` scores only matched postings into \`Float64Array\` accumulators; \`damerauLevenshteinDistance()\` reuses 3 module-level \`Int32Array\` scratch buffers; \`PROJECT_BY_SLUG\` uses O(1) \`Map\` lookups with bounded query memoization.
 - **Fast-Path FAQ Matching:** \`matchesFaqKeyword()\` short-circuits 99.5% of non-matches with \`lower.indexOf(lowerKw) === -1\` before touching a cached \`RegExp\`.
 - **Lazy OpenAI SDK Loading:** \`@ai-sdk/openai\`, \`ai\`, and \`zod\` tools load dynamically only when \`OPENAI_API_KEY\` is configured, and unused LLM prompt assembly is skipped in \`$0/mo\` local RAG mode.
@@ -209,7 +209,7 @@ Moving off Vercel meant I could no longer rely on \`vercel.json\` or Next.js run
   - Zone-level **301 Redirect Rule** (\`https://yusupovartur.com/*\` -> \`https://www.yusupovartur.com/\${1}\`) with **Preserve query string** enabled so UTM tags and \`?chat=estimator\` deep links survive intact.
   - Permanent **301/308 redirects** in \`public/_redirects\` for \`/\` -> \`/en\` and legacy slugs across all 4 locales.
 - **Verified Indexing & GEO:**
-  - Google Search Console tracks the full domain sitemap (**552 localized URLs** across \`en/ua/es/de\`).
+  - Google Search Console tracks the full domain sitemap (**556 localized URLs** across \`en/ua/es/de\`).
   - IndexNow submits updated URLs automatically via the verified key file (\`HTTP 200\`).
   - \`/feed.xml\`, \`/llms.txt\`, \`/llms-full.txt\`, and 1200x630 PNG blog OG covers remain 100% static and instant, alongside **EU AI Act (Reg. 2026/1744 Art. 50)** disclosure on the chat assistant.
 
@@ -226,7 +226,7 @@ However, for **B2B platforms, engineering blogs, portfolios, documentation porta
     ua: `
 ### 1. Чому я відмовився від попередньої моделі хостингу
 
-Понад рік моя платформа портфоліо на Next.js 16 (зараз це вже 560 статичних сторінок / 552 локалізовані URL у EN/UA/ES/DE, 71 кейс, 56 інженерних статей і автономний Hybrid RAG AI-асистент) працювала у спільному акаунті Vercel Hobby.
+Понад рік моя платформа портфоліо на Next.js 16 (зараз це вже 564 статичних сторінок / 556 локалізовані URL у EN/UA/ES/DE, 71 кейс, 56 інженерних статей і автономний Hybrid RAG AI-асистент) працювала у спільному акаунті Vercel Hobby.
 
 На папері все виглядало ідеально: пуш у \`master\`, автозбірка та serverless-функції. На практиці ця модель приховувала критичний **ризик спільного радіуса ураження (blast radius)**:
 
@@ -261,7 +261,7 @@ However, for **B2B platforms, engineering blogs, portfolios, documentation porta
 Кожен \`git push origin master\` запускає два незалежні конвеєри:
 
 1. **Основний продакшн (Cloudflare Workers Builds -> \`www.yusupovartur.com\`):**
-   - Виконує \`pnpm run build:cf\` (\`scripts/build-cf-workers.mjs\`): генерує предзібраний BM25-індекс і синхронізований \`SITE_STATS\`, тимчасово ізолює \`app/api\` і \`proxy.ts\` (з гарантованим відновленням у \`finally\` та обробниках сигналів), запускає \`CF_STATIC_EXPORT=1 next build\` на 560 статичних сторінок у \`./out\` і перевіряє наявність 15 критичних файлів.
+   - Виконує \`pnpm run build:cf\` (\`scripts/build-cf-workers.mjs\`): генерує предзібраний BM25-індекс і синхронізований \`SITE_STATS\`, тимчасово ізолює \`app/api\` і \`proxy.ts\` (з гарантованим відновленням у \`finally\` та обробниках сигналів), запускає \`CF_STATIC_EXPORT=1 next build\` на 564 статичних сторінок у \`./out\` і перевіряє наявність 15 критичних файлів.
    - Виконує \`npx wrangler deploy\` (~1 хв 30 с на повний цикл).
 
 2. **Резервне SPA-дзеркало та DevSecOps-гейт (GitHub Actions -> \`gh-pages\`):**
@@ -279,7 +279,7 @@ However, for **B2B platforms, engineering blogs, portfolios, documentation porta
 3. **Шторм компіляції регулярок (~52 ms на запит):** \`matchesFaqKeyword()\` на льоту компілював 150+ Unicode-регулярок \`\\p{L}\\p{N}\` на кожен неспівпавший запит.
 
 #### Що я змінив
-- **Передзбірка інвертованого BM25-індексу (\`scripts/generate-rag-index.mjs\`):** усі чанки (наразі **349 чанків** по 71 проєкту та 56 статтях, **17 900+ токенів**) у плоских масивах \`[docIdx, tf, ...]\` та легкі \`blogSummaries\` компілюються на етапі білду.
+- **Передзбірка інвертованого BM25-індексу (\`scripts/generate-rag-index.mjs\`):** усі чанки (наразі **350 чанків** по 71 проєкту та 57 статтях, **17 900+ токенів**) у плоских масивах \`[docIdx, tf, ...]\` та легкі \`blogSummaries\` компілюються на етапі білду.
 - **Zero-allocation пошук:** \`Float64Array\`-акумулятори в \`retrieveKnowledge()\`, багаторазові \`Int32Array\`-буфери для Damerau-Levenshtein, O(1) \`Map\`-пошук і кешування повторних викликів у межах запиту.
 - **Швидке відсікання FAQ:** перевірка \`lower.indexOf(lowerKw) === -1\` миттєво відсіює 99.5% незбігів без виклику \`RegExp\`.
 - **Ліниве завантаження OpenAI SDK:** \`@ai-sdk/openai\` та \`ai\` підвантажуються лише за наявності \`OPENAI_API_KEY\`.
@@ -293,7 +293,7 @@ However, for **B2B platforms, engineering blogs, portfolios, documentation porta
 - **Усі 7 OWASP HTTP-заголовків безпеки** (\`HSTS max-age=63072000; includeSubDomains\`, \`CSP\`, \`X-Content-Type-Options\`, \`X-Frame-Options\`, \`Referrer-Policy\`, \`Permissions-Policy\`, \`COOP\`) віддаються через \`public/_headers\` і \`worker/index.ts\`.
 - **Захист трафіку та доступність для AI-краулерів (GEO):** \`SSL/TLS Full\` (TLS 1.3), **Always Use HTTPS**, кастомні правила **Cloudflare WAF** (блокування \`.git\`, \`.env\`, \`wp-login\` сканерів) + **Cloudflare Managed Ruleset**; водночас **Bot Fight Mode** та **AI Labyrinth** навмисно вимкнені, щоб пошукові й AI-краулери вільно індексували сайт. Додатково: \`SPF\`/\`DKIM\`/\`DMARC\`, локальні GDPR-шрифти (\`@fontsource-variable\`), маркування чату за **EU AI Act ст. 50** та HMAC-SHA256 rate limiting по \`cf-connecting-ip\` із секретом \`RATE_LIMIT_SALT\`.
 - **SRE-моніторинг 24/7 (UptimeRobot + Cloudflare Observability):** незалежний зовнішній HTTP/HTTPS-моніторинг **UptimeRobot** миттєво сповіщає про будь-який простій, а **Cloudflare Workers Observability**, **GitHub Dependabot** та скрипт \`pnpm verify:live\` контролюють CPU/RAM, залежності й усі 7 заголовків безпеки на живому проді.
-- **SEO та GEO:** правило \`301\` \`yusupovartur.com/* -> www.yusupovartur.com/\${1}\` зі збереженням UTM і \`?chat=estimator\`, \`301/308\`-редиректи легасі-слагів у \`public/_redirects\`, **552 локалізовані URL** у \`sitemap.xml\` (Google Search Console) та автоматичний IndexNow (\`HTTP 200\`), \`/feed.xml\` і \`llms.txt\`.
+- **SEO та GEO:** правило \`301\` \`yusupovartur.com/* -> www.yusupovartur.com/\${1}\` зі збереженням UTM і \`?chat=estimator\`, \`301/308\`-редиректи легасі-слагів у \`public/_redirects\`, **556 локалізовані URL** у \`sitemap.xml\` (Google Search Console) та автоматичний IndexNow (\`HTTP 200\`), \`/feed.xml\` і \`llms.txt\`.
 
 ---
 
@@ -304,7 +304,7 @@ However, for **B2B platforms, engineering blogs, portfolios, documentation porta
     es: `
 ### 1. Por qué abandoné el modelo de hosting anterior
 
-Durante más de un año, mi plataforma en Next.js 16 (que hoy alcanza 560 páginas estáticas / 552 URLs localizadas en EN/UA/ES/DE, 71 casos de estudio, 56 artículos técnicos y un asistente Hybrid RAG autónomo) operó en una cuenta compartida de Vercel Hobby.
+Durante más de un año, mi plataforma en Next.js 16 (que hoy alcanza 564 páginas estáticas / 556 URLs localizadas en EN/UA/ES/DE, 71 casos de estudio, 57 artículos técnicos y un asistente Hybrid RAG autónomo) operó en una cuenta compartida de Vercel Hobby.
 
 El problema oculto era el **radio de impacto compartido (blast radius)**:
 1. **Cuota global de 10 GB Fast Origin Transfer:** compartida entre todos los proyectos de la cuenta.
@@ -327,7 +327,7 @@ Trabajando en solitario con un flujo Spec-Driven AI, rediseñé el despliegue ba
 | **CPU del Worker (medida)** | Arranque en frío Node | **1.22 ms mediana** (límite Free: 10 ms) |
 | **Minutos de build CI/CD** | Cola compartida | **3.000 min/mes** (~1.5 min/despliegue) |
 
-Con \`"run_worker_first": ["/api/*"]\` en \`wrangler.jsonc\`, **más del 99.5% del tráfico** (las 560 páginas estáticas, imágenes, \`sitemap.xml\`, \`feed.xml\`, \`llms.txt\`) se entrega desde Static Assets con **0 invocaciones de Worker**, reservando el Worker exclusivamente para \`POST /api/chat\`.
+Con \`"run_worker_first": ["/api/*"]\` en \`wrangler.jsonc\`, **más del 99.5% del tráfico** (las 564 páginas estáticas, imágenes, \`sitemap.xml\`, \`feed.xml\`, \`llms.txt\`) se entrega desde Static Assets con **0 invocaciones de Worker**, reservando el Worker exclusivamente para \`POST /api/chat\`.
 
 ---
 
@@ -343,7 +343,7 @@ Cada \`git push origin master\` dispara dos flujos independientes:
 
 En el primer despliegue detecté **\`CPU time P90: 206 ms\`** frente al límite gratuito de **\`10 ms\`**. Al perfilar el bundle real encontré tres culpables: construcción de cientos de chunks RAG en arranque en frío, inclusión de **3.4 MB** de cuerpos Markdown en el Worker, y recompilación de 150+ expresiones regulares Unicode \`\\p{L}\\p{N}\` en \`matchesFaqKeyword()\`.
 
-Al precompilar el índice invertido BM25 (**349 chunks / 17.900+ tokens**) en tiempo de build (\`scripts/generate-rag-index.mjs\`), usar acumuladores \`Float64Array\`, buffers reutilizables \`Int32Array\` para Damerau-Levenshtein, atajo \`indexOf\` en FAQ y carga diferida del SDK de OpenAI, logré en producción real:
+Al precompilar el índice invertido BM25 (**350 chunks / 17.900+ tokens**) en tiempo de build (\`scripts/generate-rag-index.mjs\`), usar acumuladores \`Float64Array\`, buffers reutilizables \`Int32Array\` para Damerau-Levenshtein, atajo \`indexOf\` en FAQ y carga diferida del SDK de OpenAI, logré en producción real:
 - **Median CPU:** \`206 ms\` -> **\`1.22 ms\`** (~168x más rápido)
 - **Wall Time:** \`11 ms\` | **Memoria P50:** \`17.93 MB\` (límite 128 MB) | **Errores:** \`0\`
 
@@ -352,7 +352,7 @@ Al precompilar el índice invertido BM25 (**349 chunks / 17.900+ tokens**) en ti
 ### 5. Paridad total en DevSecOps, SEO y GEO
 
 - **Seguridad, WAF y GEO-Crawler Friendly:** las 7 cabeceras HTTP OWASP obligatorias (incluyendo \`HSTS max-age=63072000; includeSubDomains\` y \`CSP\`) en \`public/_headers\` y \`worker/index.ts\`, \`SSL/TLS Full\` (TLS 1.3), **Always Use HTTPS**, reglas personalizadas **Cloudflare WAF** bloqueando escáneres (\`.git\`, \`.env\`, \`wp-login\`) + **Cloudflare Managed Ruleset**, manteniendo **Bot Fight Mode** y **AI Labyrinth** desactivados deliberadamente para no bloquear rastreadores de IA ni buscadores. Junto con \`SPF\`/\`DKIM\`/\`DMARC\`, fuentes locales GDPR (\`@fontsource-variable\`), aviso **EU AI Act art. 50** en el chat, rate limiting HMAC-SHA256 sobre \`cf-connecting-ip\` (\`RATE_LIMIT_SALT\`), **GitHub Dependabot** y monitoreo 24/7 con **UptimeRobot** + **Cloudflare Workers Observability** + \`pnpm verify:live\`.
-- **SEO y GEO:** regla \`301\` \`yusupovartur.com/* -> www.yusupovartur.com/\${1}\` preservando query strings (UTM y \`?chat=estimator\`), redirecciones \`301/308\` en \`public/_redirects\`, **552 URLs localizadas** en \`sitemap.xml\` (Google Search Console), IndexNow automático (\`HTTP 200\`), \`/feed.xml\` y \`llms.txt\`.
+- **SEO y GEO:** regla \`301\` \`yusupovartur.com/* -> www.yusupovartur.com/\${1}\` preservando query strings (UTM y \`?chat=estimator\`), redirecciones \`301/308\` en \`public/_redirects\`, **556 URLs localizadas** en \`sitemap.xml\` (Google Search Console), IndexNow automático (\`HTTP 200\`), \`/feed.xml\` y \`llms.txt\`.
 
 ---
 
@@ -363,7 +363,7 @@ No recomiendo esta arquitectura para aplicaciones con SSR personalizado por cook
     de: `
 ### 1. Warum ich mein bisheriges Hosting-Modell abgeloest habe
 
-Ueber ein Jahr lief meine 4-sprachige Next.js 16 Plattform (inzwischen 560 statische Seiten / 552 lokalisierte URLs in EN/UA/ES/DE, 71 Fallstudien, 56 Fachartikel und ein autonomer Hybrid-RAG-Assistent) in einem gemeinsamen Vercel-Hobby-Konto.
+Ueber ein Jahr lief meine 4-sprachige Next.js 16 Plattform (inzwischen 564 statische Seiten / 556 lokalisierte URLs in EN/UA/ES/DE, 71 Fallstudien, 57 Fachartikel und ein autonomer Hybrid-RAG-Assistent) in einem gemeinsamen Vercel-Hobby-Konto.
 
 Das strukturelle Problem war der **gemeinsame Blast Radius**:
 1. **Accountweites 10-GB-Limit (Fast Origin Transfer):** gilt fuer alle Projekte im Account zusammen.
@@ -386,7 +386,7 @@ Solo im Spec-Driven-AI-Workflow stellte ich den Betrieb auf ein **Static-First-H
 | **Worker-CPU (gemessen)** | Node-Kaltstart | **1,22 ms Median** (Free-Limit: 10 ms) |
 | **CI/CD Build-Minuten** | Geteilte Queue | **3.000 Min./Monat** (~1,5 Min./Deploy) |
 
-Durch \`"run_worker_first": ["/api/*"]\` in \`wrangler.jsonc\` treffen **99,5 %+ aller Anfragen** (alle 560 statischen Seiten, Assets, \`sitemap.xml\`, \`feed.xml\`, \`llms.txt\`) direkt die unlimitierten Cloudflare Static Assets. Ausschliesslich \`POST /api/chat\` startet das V8-Isolate \`worker/index.ts\`.
+Durch \`"run_worker_first": ["/api/*"]\` in \`wrangler.jsonc\` treffen **99,5 %+ aller Anfragen** (alle 564 statischen Seiten, Assets, \`sitemap.xml\`, \`feed.xml\`, \`llms.txt\`) direkt die unlimitierten Cloudflare Static Assets. Ausschliesslich \`POST /api/chat\` startet das V8-Isolate \`worker/index.ts\`.
 
 ---
 
@@ -402,7 +402,7 @@ Jeder \`git push origin master\` startet zwei unabhaengige Pipelines:
 
 Direkt nach dem ersten Deploy zeigte Cloudflare Analytics **\`CPU time P90: 206 ms\`** bei einem Free-Limit von **\`10 ms\`**. Das Profiling identifizierte drei Engpaesse: Laufzeit-Indexierung beim Kaltstart, **3,4 MB** ungenutzte Markdown-Artikeltexte im Worker-Bundle sowie ueber 150 dynamische Unicode-RegEx-Kompilierungen pro nicht gematchter FAQ-Anfrage.
 
-Mit Build-Time-Vorberechnung des invertierten BM25-Index (**349 Chunks / 17.900+ Tokens** in \`scripts/generate-rag-index.mjs\`), \`Float64Array\`-Akkumulatoren, Zero-Allocation-\`Int32Array\`-Puffern fuer Damerau-Levenshtein, \`indexOf\`-Vorpruefung in \`matchesFaqKeyword()\` und Lazy-Loading des OpenAI SDK erreichte ich im Live-Betrieb:
+Mit Build-Time-Vorberechnung des invertierten BM25-Index (**350 Chunks / 17.900+ Tokens** in \`scripts/generate-rag-index.mjs\`), \`Float64Array\`-Akkumulatoren, Zero-Allocation-\`Int32Array\`-Puffern fuer Damerau-Levenshtein, \`indexOf\`-Vorpruefung in \`matchesFaqKeyword()\` und Lazy-Loading des OpenAI SDK erreichte ich im Live-Betrieb:
 - **Median-CPU:** \`206 ms\` -> **\`1,22 ms\`** (~168x schneller)
 - **Wall Time:** \`11 ms\` | **RAM P50:** \`17,93 MB\` (128-MB-Limit) | **Fehler:** \`0\`
 
@@ -411,7 +411,7 @@ Mit Build-Time-Vorberechnung des invertierten BM25-Index (**349 Chunks / 17.900+
 ### 5. DevSecOps-, SEO- & GEO-Paritaet am Edge
 
 - **Sicherheit, WAF & GEO-Crawler-Zugang:** Alle 7 Pflicht-OWASP-Header (inkl. \`HSTS max-age=63072000; includeSubDomains\` und \`CSP\`) in \`public/_headers\` und \`worker/index.ts\`, \`SSL/TLS Full\` (TLS 1.3), **Always Use HTTPS**, **Cloudflare Managed Ruleset** plus Custom-WAF-Regeln gegen Scanner (\`.git\`, \`.env\`, \`wp-login\`), waehrend **Bot Fight Mode** und **AI Labyrinth** bewusst deaktiviert bleiben, damit Such- und KI-Crawler frei indexieren koennen. Dazu \`SPF\`/\`DKIM\`/\`DMARC\`, DSGVO-Self-Hosted-Fonts (\`@fontsource-variable\`), EU-AI-Act-Art.-50-Hinweis, HMAC-SHA256-Rate-Limiting ueber \`cf-connecting-ip\` (\`RATE_LIMIT_SALT\`), **GitHub Dependabot** sowie externes 24/7-Monitoring per **UptimeRobot** + **Cloudflare Workers Observability** + \`pnpm verify:live\`.
-- **SEO & GEO:** \`301\`-Redirect-Rule \`yusupovartur.com/* -> www.yusupovartur.com/\${1}\` inklusive Query-Strings (UTM & \`?chat=estimator\`), \`301/308\`-Legacy-Redirects in \`public/_redirects\`, **552 lokalisierte URLs** in der Google Search Console (\`sitemap.xml\`), automatisches IndexNow (\`HTTP 200\`) sowie \`/feed.xml\` und \`llms.txt\`.
+- **SEO & GEO:** \`301\`-Redirect-Rule \`yusupovartur.com/* -> www.yusupovartur.com/\${1}\` inklusive Query-Strings (UTM & \`?chat=estimator\`), \`301/308\`-Legacy-Redirects in \`public/_redirects\`, **556 lokalisierte URLs** in der Google Search Console (\`sitemap.xml\`), automatisches IndexNow (\`HTTP 200\`) sowie \`/feed.xml\` und \`llms.txt\`.
 
 ---
 

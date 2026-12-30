@@ -4,7 +4,7 @@ export const SITE_STATS = {
   blogPostsCount: 57,
   servicesCount: 5,
   totalChunks: 350,
-  uniqueTokens: 17968,
+  uniqueTokens: 17965,
   localizedUrlsCount: 556,
   staticPagesCount: 564,
 } as const

@@ -53,10 +53,10 @@ export const migratingNextjs15To16LtsTypescript67Post: BlogPost = {
       slug: 'yusupovartur-nextjs-portfolio',
       name: 'Next.js 16 & Hybrid RAG Portfolio Platform',
       note: {
-        en: 'Runs Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 in strict zero-any mode across 552 localized URLs / 560 static pages.',
-        ua: 'Працює на Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 у суворому режимі zero-any на 552 локалізованих URL / 560 статичних сторінках.',
-        es: 'Opera en Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 en modo estricto sin any en 552 URLs localizadas / 560 páginas estáticas.',
-        de: 'Läuft auf Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 im strikten Zero-Any-Modus über 552 lokalisierte URLs / 560 statische Seiten.',
+        en: 'Runs Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 in strict zero-any mode across 556 localized URLs / 564 static pages.',
+        ua: 'Працює на Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 у суворому режимі zero-any на 556 локалізованих URL / 564 статичних сторінках.',
+        es: 'Opera en Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 en modo estricto sin any en 556 URLs localizadas / 564 páginas estáticas.',
+        de: 'Läuft auf Next.js 16.4.6 + React 19.3.1 + TypeScript 6.0.3 im strikten Zero-Any-Modus über 556 lokalisierte URLs / 564 statische Seiten.',
       },
     },
     {
@@ -114,7 +114,7 @@ At the same time, Microsoft shipped **TypeScript 6.0** in March 2026 as the brid
 
 In Next.js 15, reading \`params\` or \`searchParams\` synchronously emitted deprecation warnings. In **Next.js 16**, synchronous access breaks type checking and server rendering. Every dynamic segment page and \`generateMetadata\` function must type \`params\` as a \`Promise\` and \`await\` it explicitly.
 
-Here is the exact pattern I run across all 552 localized URLs / 560 static pages in [yusupovartur.com](https://www.yusupovartur.com/en/projects/yusupovartur-nextjs-portfolio):
+Here is the exact pattern I run across all 556 localized URLs / 564 static pages in [yusupovartur.com](https://www.yusupovartur.com/en/projects/yusupovartur-nextjs-portfolio):
 
 \`\`\`tsx
 import type { Metadata } from 'next'
@@ -213,7 +213,7 @@ When I upgrade a client Next.js or Headless WordPress frontend, I never merge ba
 
 У Next.js 15 синхронне читання \`params\` чи \`searchParams\` лише виводило попередження. У **Next.js 16** це призводить до помилок типів і серверного рендерингу. Кожна динамічна сторінка та \`generateMetadata\` повинні типізувати \`params\` як \`Promise\` і явно викликати \`await\`.
 
-Ось патерн, який я використовую на всіх 552 локалізованих URL / 560 статичних сторінках платформи [yusupovartur.com](https://www.yusupovartur.com/ua/projects/yusupovartur-nextjs-portfolio):
+Ось патерн, який я використовую на всіх 556 локалізованих URL / 564 статичних сторінках платформи [yusupovartur.com](https://www.yusupovartur.com/ua/projects/yusupovartur-nextjs-portfolio):
 
 \`\`\`tsx
 import type { Metadata } from 'next'
@@ -312,7 +312,7 @@ Paralelamente, Microsoft publicó **TypeScript 6.0** en marzo de 2026 como versi
 
 En Next.js 15, leer \`params\` o \`searchParams\` de forma síncrona generaba solo advertencias. En **Next.js 16**, romperá el tipado y el renderizado en servidor. Cada página dinámica y función \`generateMetadata\` debe declarar \`params\` como \`Promise\` y resolverlo con \`await\`.
 
-Este es el patrón que ejecuto en las 552 URLs localizadas / 560 páginas estáticas de [yusupovartur.com](https://www.yusupovartur.com/es/projects/yusupovartur-nextjs-portfolio):
+Este es el patrón que ejecuto en las 556 URLs localizadas / 564 páginas estáticas de [yusupovartur.com](https://www.yusupovartur.com/es/projects/yusupovartur-nextjs-portfolio):
 
 \`\`\`tsx
 import type { Metadata } from 'next'
@@ -411,7 +411,7 @@ Gleichzeitig veröffentlichte Microsoft im März 2026 **TypeScript 6.0** als Br�
 
 Unter Next.js 15 löste der synchrone Zugriff auf \`params\` oder \`searchParams\` lediglich Warnungen aus. In **Next.js 16** führt er zu Typ- und Rendering-Fehlern. Jede dynamische Route und jede \`generateMetadata\`-Funktion muss \`params\` als \`Promise\` typisieren und per \`await\` auflösen.
 
-Genau dieses Muster nutze ich über alle 552 lokalisierten URLs / 560 statischen Seiten auf [yusupovartur.com](https://www.yusupovartur.com/de/projects/yusupovartur-nextjs-portfolio):
+Genau dieses Muster nutze ich über alle 556 lokalisierten URLs / 564 statischen Seiten auf [yusupovartur.com](https://www.yusupovartur.com/de/projects/yusupovartur-nextjs-portfolio):
 
 \`\`\`tsx
 import type { Metadata } from 'next'
