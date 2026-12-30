@@ -153,7 +153,7 @@ export const ua: Translation = {
           },
           laboralcv: {
             label: 'LaboralCV España (laboralcv.com):',
-            text: 'Zero-Knowledge, local-first HRTech та ATS-студія CV для Іспанії (Next.js 16.4, React 19.3, TypeScript 6, псевдонімізація PII + Gemini AI, лінійний React-PDF/DOCX, Upstash Redis Lua, Stripe MoR, 9 калькуляторів Іспанії 2026/2027, Chrome MV3, 320 SSG-сторінок).',
+            text: 'Zero-Knowledge, local-first HRTech/LegalTech та ATS-студія CV для Іспанії (Next.js 16.5, React 19, TypeScript 6, псевдонімізація PII + Google Gemini 2.5 Flash, 6 серверних лінійних React-PDF + DOCX, fail-closed Upstash Redis Lua, Stripe MoR, 9 калькуляторів Іспанії 2026/2027, 15 KB Chrome MV3 v1.0.3, 320 SSG-сторінок, 397 тестів, 0 вразливостей).',
           },
           portfolioPlatform: {
             label: 'Платформа-портфоліо (yusupovartur.com):',

@@ -245,9 +245,9 @@
       "projectTitle": "LaboralCV España",
       "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
       "category": "ai-rag",
-      "technologies": ["Client PII Pseudonymizer", "Google Gemini AI", "AEPD / RGPD Privacy Leak Detector", "EU AI Act Art. 50 Compliance"],
-      "workingTitle": "Client-Side PII Pseudonymization, Gemini AI & EU AI Act Art. 50 in LaboralCV España",
-      "angle": "Why I built a client-side PII pseudonymizer (aligned with CJEU C-413/23 P), AEPD/RGPD leak auditor, and PDF Producer metadata compliance before calling Google Gemini in LaboralCV España."
+      "technologies": ["Client PII Pseudonymizer", "Google Gemini 2.5 Flash", "AEPD / RGPD Privacy Leak Detector", "EU AI Act Art. 50 Compliance"],
+      "workingTitle": "Client-Side PII Pseudonymization, Google Gemini 2.5 Flash & EU AI Act Art. 50 in LaboralCV España",
+      "angle": "Why I built a client-side PII pseudonymizer (RGPD / LOPDGDD 3/2018), AEPD privacy leak auditor, and PDF Producer metadata compliance before calling Google Gemini 2.5 Flash in LaboralCV España."
     },
     {
       "id": 20,
@@ -258,9 +258,9 @@
       "projectTitle": "LaboralCV España",
       "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
       "category": "architecture",
-      "technologies": ["React PDF Renderer", "DOCX & Europass JSON Export", "Automated PDF Linearity Verification", "HTML5 Canvas & Zero-Knowledge Storage"],
-      "workingTitle": "Linear Single-Column React-PDF, ETT DOCX & Automated pdf-parse Linearity Tests",
-      "angle": "Why I engineered 6 linear @react-pdf/renderer templates, ETT-ready DOCX export, a client-side 35x45 mm HTML5 Canvas cropper, and automated pdf-parse reading-order tests in Vitest 5."
+      "technologies": ["React PDF Renderer (6 Templates)", "ATS DOCX & Europass JSON", "Automated PDF Linearity Verification", "PWA & CVStorageService"],
+      "workingTitle": "6 Server-Side Linear React-PDF Templates, ETT DOCX & Automated pdf-parse Linearity Tests",
+      "angle": "Why I engineered 6 server-side linear @react-pdf/renderer templates (CV, Cover Letter, SEPE, Autónomo RETA, Finiquito, Ley Beckham), ETT-ready DOCX, CVStorageService.safeSetItem, and automated pdf-parse binary reading-order tests."
     },
     {
       "id": 21,
@@ -271,9 +271,9 @@
       "projectTitle": "LaboralCV España",
       "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
       "category": "security",
-      "technologies": ["Upstash Redis & Lua Scripts", "Stripe Managed Payments & Checkout API", "GDPR / LOPDGDD Privacy by Design", "Stripe MoR One-Time Passes & TRLGDCU"],
-      "workingTitle": "Stateless Zero-Knowledge Passes: Upstash Redis Lua Scripts, Stripe MoR & TRLGDCU",
-      "angle": "Why I replaced user databases and recurring subscriptions with Stripe Managed Payments one-time passes, atomic Upstash Redis Lua credit scripts, strict TTLs, and Safari ITP backups."
+      "technologies": ["Upstash Redis Lua & Fail-Closed", "Stripe Managed Payments & Checkout API", "RGPD / LOPDGDD 3/2018 Privacy by Design", "Stripe MoR One-Time Passes & TRLGDCU"],
+      "workingTitle": "Stateless Zero-Knowledge Passes: Fail-Closed Upstash Redis Lua, 24h NX Deduplication & Stripe MoR",
+      "angle": "Why I replaced user databases and recurring subscriptions with Stripe Managed Payments one-time passes, atomic Upstash Redis Lua credits, 24h NX webhook deduplication, fail-closed revocation checks, and dynamic RGPD TTLs."
     },
     {
       "id": 22,
@@ -284,9 +284,9 @@
       "projectTitle": "LaboralCV España",
       "projectSourceFile": "src/components/projects/nextjs/laboralcv-espana.tsx",
       "category": "frontend",
-      "technologies": ["Chrome Extension (MV3)", "Resilient Extension DOM Fallback", "next-intl (5 Locales)", "Vercel SSG (320 Pages / 5 Locales)"],
-      "workingTitle": "Chrome Extension MV3 Shadow DOM Job Importer & 320-Page 5-Locale next-intl SSG",
-      "angle": "Why I paired a Shadow DOM Chrome Web Store MV3 extension (InfoJobs, LinkedIn, Indeed Spain) with namespace-scoped next-intl across 320 SSG pages and 28 MDX guides."
+      "technologies": ["Chrome Extension (MV3 v1.0.3)", "15 KB Extension with DOM Fallback", "next-intl (5 Locales)", "Vercel SSG (320 Pages / 5 Locales)"],
+      "workingTitle": "15 KB Zero-Tracking Chrome Extension MV3 (v1.0.3) & 320-Page 5-Locale next-intl SSG",
+      "angle": "Why I paired a 15 KB 5-language Shadow DOM Chrome Web Store MV3 extension (InfoJobs, LinkedIn, Indeed Spain) with namespace-scoped next-intl across 320 SSG pages and 16 MDX guides (28 localized files)."
     }
   ]
 }

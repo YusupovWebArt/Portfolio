@@ -9,10 +9,10 @@ export const laboralcvEspanaArchitecturePost: BlogPost = {
     de: 'LaboralCV España Architektur: Zero-Knowledge-ATS-Studio, PII-Pseudonymisierung & 320 SSG-Seiten in Next.js 16',
   },
   description: {
-    en: 'How I engineered LaboralCV España solo with Next.js 16.4, React 19.3, TypeScript 6, client-side PII pseudonymization before Gemini AI, linear React-PDF/DOCX generation, Upstash Redis Lua passes, 9 Spain 2026/2027 labor calculators, a Chrome MV3 extension, and 397 Vitest tests.',
-    ua: 'Як я solo спроєктував LaboralCV España на Next.js 16.4, React 19.3 і TypeScript 6 із клієнтською псевдонімізацією PII перед Gemini AI, лінійним експортом React-PDF/DOCX, атомарними Upstash Redis Lua-доступами, 9 калькуляторами Іспанії 2026/2027, Chrome MV3 розширенням і 397 тестами Vitest.',
-    es: 'Cómo diseñé LaboralCV España en solitario con Next.js 16.4, React 19.3 y TypeScript 6: seudonimización PII en cliente antes de Gemini AI, PDF/DOCX monocolumna verificados, pases en Upstash Redis con Lua, 9 calculadoras laborales 2026/2027, extensión Chrome MV3 y 397 tests.',
-    de: 'Wie ich LaboralCV España solo mit Next.js 16.4, React 19.3 und TypeScript 6 entwickelte: clientseitige PII-Pseudonymisierung vor Gemini AI, lineare React-PDF-/DOCX-Ausgabe, Upstash Redis Lua-Pässe, 9 spanische 2026/2027-Rechner, Chrome-MV3-Erweiterung und 397 Vitest-Tests.',
+    en: 'How I engineered LaboralCV España solo with Next.js 16.5, React 19, TypeScript 6, client-side PII pseudonymization before Google Gemini 2.5 Flash, 6 server-side linear React-PDF templates, fail-closed Upstash Redis Lua passes, 9 Spain 2026/2027 calculators, a 15 KB Chrome MV3 v1.0.3 extension, and 397 Vitest tests (0 prod vulnerabilities).',
+    ua: 'Як я solo спроєктував LaboralCV España на Next.js 16.5, React 19 і TypeScript 6 із клієнтською псевдонімізацією PII перед Google Gemini 2.5 Flash, 6 серверними лінійними шаблонами React-PDF, fail-closed Upstash Redis Lua-доступами, 9 калькуляторами Іспанії 2026/2027, 15 KB Chrome MV3 v1.0.3 розширенням і 397 тестами Vitest (0 продакшн-вразливостей).',
+    es: 'Cómo diseñé LaboralCV España en solitario con Next.js 16.5, React 19 y TypeScript 6: seudonimización PII en cliente antes de Google Gemini 2.5 Flash, 6 plantillas PDF monocolumna en servidor, pases fail-closed en Upstash Redis Lua, 9 calculadoras España 2026/2027, extensión Chrome MV3 v1.0.3 de 15 KB y 397 tests (0 vulnerabilidades).',
+    de: 'Wie ich LaboralCV España solo mit Next.js 16.5, React 19 und TypeScript 6 entwickelte: clientseitige PII-Pseudonymisierung vor Google Gemini 2.5 Flash, 6 serverseitige lineare React-PDF-Vorlagen, Fail-Closed-Upstash-Redis-Lua-Pässe, 9 Spanien-Rechner 2026/2027, 15-KB-Chrome-MV3-Erweiterung v1.0.3 und 397 Vitest-Tests (0 Schwachstellen).',
   },
   date: '2026-12-30',
   readTime: {
@@ -56,43 +56,43 @@ export const laboralcvEspanaArchitecturePost: BlogPost = {
       slug: 'laboralcv-espana',
       name: 'LaboralCV España',
       note: {
-        en: 'Runs live at laboralcv.com (Web v1.0.4 + Chrome Web Store MV3 v1.0.2): 320 SSG pages across 5 locales, 0 PII stored on server, 9 Spain 2026/2027 calculators, and 397/397 passing tests.',
-        ua: 'Працює на laboralcv.com (Web v1.0.4 + Chrome Web Store MV3 v1.0.2): 320 SSG-сторінок на 5 мовах, 0 PII на сервері, 9 калькуляторів Іспанії 2026/2027 та 397/397 успішних тестів.',
-        es: 'Opera en laboralcv.com (Web v1.0.4 + Chrome Web Store MV3 v1.0.2): 320 páginas SSG en 5 idiomas, 0 PII en servidor, 9 calculadoras España 2026/2027 y 397/397 tests superados.',
-        de: 'Läuft live auf laboralcv.com (Web v1.0.4 + Chrome Web Store MV3 v1.0.2): 320 SSG-Seiten in 5 Sprachen, 0 serverseitig gespeicherte PII, 9 Spanien-Rechner 2026/2027 und 397/397 bestandene Tests.',
+        en: 'Runs live at laboralcv.com (Web v1.0.4 + 15 KB Chrome Web Store MV3 v1.0.3): 320 SSG pages across 5 locales, 0 PII stored on server, 9 Spain 2026/2027 calculators, 0 prod vulnerabilities, and 397/397 passing tests (85 suites).',
+        ua: 'Працює на laboralcv.com (Web v1.0.4 + 15 KB Chrome Web Store MV3 v1.0.3): 320 SSG-сторінок на 5 мовах, 0 PII на сервері, 9 калькуляторів Іспанії 2026/2027, 0 продакшн-вразливостей та 397/397 успішних тестів (85 сьютів).',
+        es: 'Opera en laboralcv.com (Web v1.0.4 + extensión Chrome Web Store MV3 v1.0.3 de 15 KB): 320 páginas SSG en 5 idiomas, 0 PII en servidor, 9 calculadoras España 2026/2027, 0 vulnerabilidades y 397/397 tests superados (85 suites).',
+        de: 'Läuft live auf laboralcv.com (Web v1.0.4 + 15-KB-Chrome-Web-Store-MV3 v1.0.3): 320 SSG-Seiten in 5 Sprachen, 0 serverseitig gespeicherte PII, 9 Spanien-Rechner 2026/2027, 0 Schwachstellen und 397/397 bestandene Tests (85 Suites).',
       },
     },
   ],
   tldr: {
     en: [
-      'I built LaboralCV España solo with a Spec-Driven AI workflow on Next.js 16.4, React 19.3, and TypeScript 6 to eliminate two-column ATS rejections (Factorial HR, Bizneo HR, InfoJobs) and recurring resume-builder subscription traps.',
-      'Zero-Knowledge privacy by design: candidate CVs stay 100% client-side in localStorage with .json backups and Safari ITP persistence guards, while a client PII pseudonymizer masks names, DNI/NIE, emails, and phones before stateless Gemini AI adaptation.',
-      '6 strictly linear single-column @react-pdf/renderer templates plus ETT-ready DOCX and Europass JSON exports are validated by 397 Vitest tests (85 suites) including automated pdf-parse text-stream linearity checks.',
-      'Paid one-time passes flow via Stripe Managed Payments (MoR) and Upstash Redis atomic Lua scripts (CONSUME_CREDIT_LUA), paired with 9 free 2026/2027 Spanish labor/tax calculators, 320 SSG pages across 5 locales, and a live Chrome Web Store MV3 extension.',
+      'I built LaboralCV España solo with a Spec-Driven AI workflow on Next.js 16.5, React 19, and TypeScript 6 to eliminate two-column ATS rejections (Factorial HR, Bizneo HR, InfoJobs) and recurring resume-builder subscription traps.',
+      '100% Zero-Knowledge local-first vault: candidate data stays in browser localStorage via CVStorageService.safeSetItem (auto-pruning on QuotaExceededError + Safari ITP alerts), while a client PII pseudonymizer masks names, emails, phones, education institutions, and URLs before Google Gemini 2.5 Flash.',
+      '6 server-side linear @react-pdf/renderer templates (CV, Cover Letter, SEPE Activity Log, Autónomo RETA, Finiquito, Ley Beckham) plus ETT-ready DOCX and Europass JSON exports are validated by 397 Vitest tests (85 suites, 0 prod vulnerabilities) including automated pdf-parse binary reading-order checks.',
+      'One-time TRLGDCU passes flow via Stripe Managed Payments (MoR) and Upstash Redis (24h NX webhook deduplication, atomic Lua credits, fail-closed revocation checks), paired with 9 free 2026/2027 Spanish calculators, 320 SSG pages across 5 locales, and a live 15 KB Chrome MV3 v1.0.3 extension.',
     ],
     ua: [
-      'Я створив LaboralCV España solo з Spec-Driven AI workflow на Next.js 16.4, React 19.3 і TypeScript 6, щоб усунути відхилення двоколонкових резюме іспанськими ATS (Factorial HR, Bizneo HR, InfoJobs) і приховані підписки конструкторів CV.',
-      'Zero-Knowledge приватність за замовчуванням: резюме зберігаються виключно в браузерному localStorage із .json-бекапами та захистом від Safari ITP, а клієнтський псевдонімізатор маскує імена, DNI/NIE, email і телефони перед викликом Gemini AI.',
-      '6 суворо лінійних одноколонкових шаблонів @react-pdf/renderer, DOCX для ETT і Europass JSON перевіряються 397 тестами Vitest (85 сьютів), включно з автоперевіркою порядку текстового потоку через pdf-parse.',
-      'Разові доступи працюють через Stripe Managed Payments (MoR) та атомарні Lua-скрипти Upstash Redis, доповнені 9 безкоштовними калькуляторами Іспанії 2026/2027, 320 SSG-сторінками на 5 мовах і Chrome MV3 розширенням.',
+      'Я створив LaboralCV España solo з Spec-Driven AI workflow на Next.js 16.5, React 19 і TypeScript 6, щоб усунути відхилення двоколонкових резюме іспанськими ATS (Factorial HR, Bizneo HR, InfoJobs) і приховані підписки.',
+      '100% Zero-Knowledge local-first сховище: дані кандидата залишаються в localStorage через CVStorageService.safeSetItem (автоочищення при QuotaExceededError + попередження Safari ITP), а клієнтський псевдонімізатор маскує імена, email, телефони, навчальні заклади та URL перед Google Gemini 2.5 Flash.',
+      '6 серверних лінійних шаблонів @react-pdf/renderer (CV, лист, звіт SEPE, Autónomo RETA, Finiquito, Ley Beckham), DOCX для ETT і Europass JSON перевіряються 397 тестами Vitest (85 сьютів, 0 продакшн-вразливостей) включно з бінарною перевіркою потоку pdf-parse.',
+      'Разові доступи TRLGDCU працюють через Stripe Managed Payments (MoR) та Upstash Redis (24h NX-дедуплікація вебхуків, атомарні Lua-кредити, fail-closed перевірки) разом із 9 безкоштовними калькуляторами Іспанії 2026/2027, 320 SSG-сторінками на 5 мовах і 15 KB Chrome MV3 v1.0.3 розширенням.',
     ],
     es: [
-      'Construí LaboralCV España en solitario con un flujo Spec-Driven AI sobre Next.js 16.4, React 19.3 y TypeScript 6 para eliminar rechazos ATS de currículums en dos columnas (Factorial HR, Bizneo HR, InfoJobs) y suscripciones ocultas.',
-      'Privacidad Zero-Knowledge por diseño: los CV permanecen 100% en el navegador (localStorage con copias .json y protección Safari ITP), y un seudonimizador cliente oculta nombres, DNI/NIE, correos y teléfonos antes de llamar a Gemini AI.',
-      '6 plantillas monocolumna en @react-pdf/renderer, DOCX para ETT y Europass JSON se verifican con 397 tests en Vitest (85 suites) incluyendo comprobación automática de linealidad del flujo de texto con pdf-parse.',
-      'Los pases únicos operan con Stripe Managed Payments (MoR) y scripts Lua atómicos en Upstash Redis, junto a 9 calculadoras laborales/fiscales 2026/2027, 320 páginas SSG en 5 idiomas y una extensión Chrome MV3 publicada.',
+      'Construí LaboralCV España en solitario con un flujo Spec-Driven AI sobre Next.js 16.5, React 19 y TypeScript 6 para eliminar rechazos ATS de currículums en dos columnas (Factorial HR, Bizneo HR, InfoJobs) y suscripciones ocultas.',
+      'Bóveda 100% Zero-Knowledge local-first: los datos del candidato permanecen en localStorage vía CVStorageService.safeSetItem (autopoda ante QuotaExceededError y alertas Safari ITP), y un seudonimizador cliente oculta nombres, correos, teléfonos, centros educativos y URLs antes de Google Gemini 2.5 Flash.',
+      '6 plantillas lineales en servidor con @react-pdf/renderer (CV, carta, registro SEPE, Autónomo RETA, Finiquito, Ley Beckham), Word ATS para ETT y Europass JSON se validan con 397 tests Vitest (85 suites, 0 vulnerabilidades) incluyendo verificación binaria de linealidad con pdf-parse.',
+      'Los pases únicos TRLGDCU operan con Stripe Managed Payments (MoR) y Upstash Redis (deduplicación NX 24h de webhooks, créditos atómicos Lua y comprobaciones fail-closed), junto a 9 calculadoras 2026/2027, 320 páginas SSG en 5 idiomas y una extensión Chrome MV3 v1.0.3 de 15 KB.',
     ],
     de: [
-      'Ich habe LaboralCV España solo im Spec-Driven-AI-Workflow auf Next.js 16.4, React 19.3 und TypeScript 6 entwickelt, um ATS-Ablehnungen mehrspaltiger Lebensläufe (Factorial HR, Bizneo HR, InfoJobs) und Abo-Fallen zu beseitigen.',
-      'Zero-Knowledge-Datenschutz ab Werk: Bewerbungsdaten bleiben zu 100% lokal im Browser (localStorage mit .json-Backup und Safari-ITP-Schutz), während ein Client-Pseudonymisierer Namen, DNI/NIE, E-Mails und Telefonnummern vor Gemini AI maskiert.',
-      '6 streng lineare einspaltige @react-pdf/renderer-Vorlagen sowie ETT-DOCX- und Europass-JSON-Exporte werden durch 397 Vitest-Tests (85 Suites) samt automatischer pdf-parse-Textstromprüfung abgesichert.',
-      'Einmalpässe laufen über Stripe Managed Payments (MoR) und atomare Upstash-Redis-Lua-Skripte, ergänzt durch 9 spanische 2026/2027-Rechner, 320 SSG-Seiten in 5 Sprachen und eine veröffentlichte Chrome-MV3-Erweiterung.',
+      'Ich habe LaboralCV España solo im Spec-Driven-AI-Workflow auf Next.js 16.5, React 19 und TypeScript 6 entwickelt, um ATS-Ablehnungen mehrspaltiger Lebensläufe (Factorial HR, Bizneo HR, InfoJobs) und Abo-Fallen zu beseitigen.',
+      '100% Zero-Knowledge-Local-First-Tresor: Bewerbungsdaten bleiben lokal via CVStorageService.safeSetItem (Auto-Pruning bei QuotaExceededError + Safari-ITP-Warnungen), während ein Client-Pseudonymisierer Namen, E-Mails, Telefonnummern, Bildungseinrichtungen und URLs vor Google Gemini 2.5 Flash maskiert.',
+      '6 serverseitige lineare @react-pdf/renderer-Vorlagen (CV, Anschreiben, SEPE-Protokoll, Autónomo RETA, Finiquito, Ley Beckham) plus ETT-DOCX und Europass JSON werden durch 397 Vitest-Tests (85 Suites, 0 Schwachstellen) samt binärer pdf-parse-Lesereihenfolgeprüfung abgesichert.',
+      'TRLGDCU-Einmalpässe laufen über Stripe Managed Payments (MoR) und Upstash Redis (24h-NX-Webhook-Deduplizierung, atomare Lua-Credits, Fail-Closed-Prüfungen), ergänzt durch 9 Spanien-Rechner 2026/2027, 320 SSG-Seiten in 5 Sprachen und eine 15-KB-Chrome-MV3-Erweiterung v1.0.3.',
     ],
   },
   content: {
     en: `## 1. Architectural Decision Matrix: Zero-Knowledge HRTech vs Legacy SaaS Builders
 
-Legacy resume builders in Europe follow the same playbook: force account creation, store sensitive candidate CVs and passport photos in a central database, render two-column Canva-style layouts that scramble inside Spanish ATS parsers (**Factorial HR**, **Bizneo HR**, **InfoJobs**), and lock downloads behind recurring subscriptions. When I built **[LaboralCV España](https://www.laboralcv.com/)** solo on **Next.js 16.4**, **React 19.3**, and **TypeScript 6**, I inverted every one of those defaults.
+Legacy resume builders in Europe follow the same playbook: force account creation, store sensitive candidate CVs and passport photos in a central database, render two-column Canva-style layouts that scramble inside Spanish ATS parsers (**Factorial HR**, **Bizneo HR**, **InfoJobs**), and lock downloads behind recurring subscriptions. When I built **[LaboralCV España](https://www.laboralcv.com/)** solo on **Next.js 16.5**, **React 19**, and **TypeScript 6**, I inverted every one of those defaults.
 
 | Architectural Dimension | LaboralCV España (Zero-Knowledge) | Legacy Cloud CV SaaS | Engineering Trade-off |
 | :--- | :--- | :--- | :--- |
@@ -108,9 +108,9 @@ Legacy resume builders in Europe follow the same playbook: force account creatio
 
 Eliminating user accounts removes the single largest GDPR/AEPD attack surface in HRTech: a breached resume table containing DNI/NIE numbers, home addresses, and biometric photos.
 
-1. **Client Vault & Safari ITP Guard:** All CV drafts, version snapshots, and SEPE *Acuerdo de Actividad* application logs persist inside browser \`localStorage\`, validated by **Zod v4** schemas. Because Safari/iOS WebKit ITP can evict script-writable storage after 7 days of inactivity, I paired automatic \`.json\` backup/restore with \`navigator.storage.persist()\` prompts and PWA manifest installation.
-2. **100% Client-Side 35x45 mm Photo Cropper:** Spanish candidates often need a classic *foto carnet*. Rather than uploading face biometrics to a server, an **HTML5 Canvas** cropper processes the 35x45 mm portrait locally in browser memory.
-3. **PII Pseudonymization Before Gemini AI:** Before \`POST /api/cv/adapt\` ever leaves the browser, \`pseudonymizer.ts\` replaces full names, email addresses, phone numbers, and personal URLs with deterministic placeholders, sends only anonymized career text to **Google Gemini**, and restores identifiers locally on return. Simultaneously, the public scanner (\`/analizador-ats\`) flags AEPD privacy leaks (DNI/NIE, exact street address, age, marital status).
+1. **Client Vault (\`CVStorageService.safeSetItem\`) & Safari ITP Guard:** All CV drafts, version snapshots, and SEPE *Acuerdo de Actividad* application logs persist inside browser \`localStorage\`, validated by **Zod 4** schemas with automatic pruning on \`QuotaExceededError\`. Because Safari/iOS WebKit ITP can evict script-writable storage after 7 days of inactivity, I paired automatic \`.json\` backup/restore with \`navigator.storage.persist()\` alerts and PWA Service Worker installation.
+2. **100% Client-Side 35x45 mm Photo Cropper & Web Speech API Trainer:** Spanish candidates often need a classic *foto carnet* cropped locally in **HTML5 Canvas** without uploading face biometrics, alongside a **Web Speech API** oral STAR interview simulator.
+3. **PII Pseudonymization Before Google Gemini 2.5 Flash:** Before \`POST /api/cv/adapt\` ever leaves the browser, the client \`Pseudonymizer\` replaces full names, email addresses, phone numbers, education institutions, and personal URLs with deterministic placeholders, sends only anonymized career text to **Google Gemini 2.5 Flash**, and restores identifiers locally on return (RGPD / LOPDGDD 3/2018). Simultaneously, the public scanner (\`/analizador-ats\`) flags AEPD privacy leaks (DNI/NIE, exact street address, age, marital status).
 4. **EU AI Act Art. 50 Without Recruiter-Facing Watermarks:** To satisfy Article 50 transparency without penalizing candidates in ATS screening, AI provenance is embedded inside machine-readable PDF \`Producer\` metadata, in-editor disclosures, and \`/transparencia-ia\`, keeping the visible A4 layout spotless.
 
 ---
@@ -129,8 +129,8 @@ Spanish recruiters rely heavily on **Factorial HR**, **Bizneo HR**, **InfoJobs**
 Running paid AI passes without a central user database required atomic, abuse-proof quota state:
 
 - **Stripe Managed Payments (Link, LLC MoR) + TRLGDCU Art. 103.m:** Checkout (\`/api/checkout/*\`) uses transparent one-time passes (4.99 EUR / 6.99 EUR / 9.99 EUR) with dual Spanish consumer-law digital-withdrawal consent checkboxes, signed webhook verification, and **Resend** magic-link pass recovery across devices.
-- **Atomic Redis Lua Credit Consumption:** Anonymous pass tokens live in **Upstash Redis** with strict TTLs (14/37/97 days for passes; 1-24h for salted SHA-256 IP rate limits via \`@upstash/ratelimit\`). Credits are decremented atomically through \`CONSUME_CREDIT_LUA\`, preventing race conditions under concurrent requests.
-- **Chrome Web Store Extension (MV3 v1.0.2):** The published extension (\`lfdokdddnmbadhifcakabkelenfgeobc\`) injects a **Shadow DOM** floating button onto InfoJobs, LinkedIn Jobs, and Indeed España, transferring job descriptions into LaboralCV through ephemeral \`sessionStorage\` with user-selection and \`<main>\` DOM fallbacks.
+- **Atomic Redis Lua, 24h NX Deduplication & Fail-Closed Production Checks:** Anonymous pass tokens live in **Upstash Redis** with dynamic RGPD TTLs matching the privacy policy, 24-hour Redis NX webhook event deduplication, fail-closed production revocation checks, and salted SHA-256 IP sliding-window rate limits via \`@upstash/ratelimit\`. Credits are decremented atomically through \`CONSUME_CREDIT_LUA\`.
+- **Chrome Web Store Extension (MV3 v1.0.3, 15 KB):** The published 5-language zero-tracking extension (\`lfdokdddnmbadhifcakabkelenfgeobc\`) injects a **Shadow DOM** floating button onto InfoJobs, LinkedIn Jobs, and Indeed España, transferring job descriptions into LaboralCV through ephemeral \`sessionStorage\` with user-selection and \`<main>\` DOM fallbacks.
 
 ---
 
@@ -146,7 +146,7 @@ Combined with \`next-intl\` 4.14.9 across **5 locales** (\`es\`, \`en\`, \`ca\`,
 
     ua: `## 1. Архітектурна матриця рішень: Zero-Knowledge HRTech проти традиційних SaaS-конструкторів
 
-Більшість європейських конструкторів резюме працюють за однаковим сценарієм: примусова реєстрація, збереження чутливих CV і фото в центральній БД, двоколонкові графічні макети, які ламаються в іспанських ATS-парсерах (**Factorial HR**, **Bizneo HR**, **InfoJobs**), і приховані щомісячні списання. Проєктуючи **[LaboralCV España](https://www.laboralcv.com/)** solo на **Next.js 16.4**, **React 19.3** та **TypeScript 6**, я змінив кожен із цих принципів.
+Більшість європейських конструкторів резюме працюють за однаковим сценарієм: примусова реєстрація, збереження чутливих CV і фото в центральній БД, двоколонкові графічні макети, які ламаються в іспанських ATS-парсерах (**Factorial HR**, **Bizneo HR**, **InfoJobs**), і приховані щомісячні списання. Проєктуючи **[LaboralCV España](https://www.laboralcv.com/)** solo на **Next.js 16.5**, **React 19** та **TypeScript 6**, я змінив кожен із цих принципів.
 
 | Архітектурний вимір | LaboralCV España (Zero-Knowledge) | Класичні хмарні CV SaaS | Інженерний компроміс |
 | :--- | :--- | :--- | :--- |
@@ -183,8 +183,8 @@ Combined with \`next-intl\` 4.14.9 across **5 locales** (\`es\`, \`en\`, \`ca\`,
 Щоб реалізувати разові AI-пакети без центральної бази користувачів, я вибудував атомарний контур квот:
 
 - **Stripe Managed Payments (Link, LLC MoR) та TRLGDCU Art. 103.m:** Оплата разових доступів (4.99 EUR / 6.99 EUR / 9.99 EUR) у \`/api/checkout/*\` включає подвійні чекбокси відмови від повернення цифрового контенту за правом Іспанії, підписані вебхуки та відновлення доступу між пристроями через **Resend**.
-- **Атомарні Lua-скрипти Upstash Redis:** Анонімні токени зберігаються в **Upstash Redis** із жорсткими TTL (14/37/97 днів для доступів; 1-24 год для rate limiting на солених SHA-256 IP-хешах через \`@upstash/ratelimit\`). Списання кредитів виконується атомарно через \`CONSUME_CREDIT_LUA\`.
-- **Chrome-розширення (MV3 v1.0.2):** Опубліковане в Chrome Web Store (\`lfdokdddnmbadhifcakabkelenfgeobc\`) розширення додає кнопку в **Shadow DOM** на InfoJobs, LinkedIn Jobs та Indeed España і передає опис вакансії в LaboralCV через тимчасовий \`sessionStorage\` із фолбеком за виділеним текстом.
+- **Атомарні Lua-скрипти Upstash Redis, 24h NX-дедуплікація та fail-closed:** Анонімні токени зберігаються в **Upstash Redis** із динамічними RGPD TTL, 24-годинною NX-дедуплікацією вебхуків, fail-closed перевірками відкликання в продакшені та rate limiting на солених SHA-256 IP-хешах через \`@upstash/ratelimit\`. Списання кредитів виконується атомарно через \`CONSUME_CREDIT_LUA\`.
+- **Chrome-розширення (MV3 v1.0.3, 15 KB):** Опубліковане в Chrome Web Store 5-мовне розширення без трекінгу (\`lfdokdddnmbadhifcakabkelenfgeobc\`) додає кнопку в **Shadow DOM** на InfoJobs, LinkedIn Jobs та Indeed España і передає опис вакансії в LaboralCV через тимчасовий \`sessionStorage\` із фолбеком за виділеним текстом.
 
 ---
 
@@ -200,7 +200,7 @@ Combined with \`next-intl\` 4.14.9 across **5 locales** (\`es\`, \`en\`, \`ca\`,
 
     es: `## 1. Matriz de Decisiones de Arquitectura: HRTech Zero-Knowledge frente a SaaS Tradicionales
 
-La mayoría de los creadores de CV en Europa siguen el mismo patrón: registro obligatorio, almacenamiento centralizado de currículums y fotos personales, plantillas gráficas en dos columnas que fallan en los sistemas ATS de España (**Factorial HR**, **Bizneo HR**, **InfoJobs**) y suscripciones recurrentes ocultas. Al diseñar **[LaboralCV España](https://www.laboralcv.com/)** en solitario sobre **Next.js 16.4**, **React 19.3** y **TypeScript 6**, invertí cada una de esas decisiones.
+La mayoría de los creadores de CV en Europa siguen el mismo patrón: registro obligatorio, almacenamiento centralizado de currículums y fotos personales, plantillas gráficas en dos columnas que fallan en los sistemas ATS de España (**Factorial HR**, **Bizneo HR**, **InfoJobs**) y suscripciones recurrentes ocultas. Al diseñar **[LaboralCV España](https://www.laboralcv.com/)** en solitario sobre **Next.js 16.5**, **React 19** y **TypeScript 6**, invertí cada una de esas decisiones.
 
 | Dimensión Arquitectónica | LaboralCV España (Zero-Knowledge) | SaaS de CV Tradicional | Compromiso de Ingeniería |
 | :--- | :--- | :--- | :--- |
@@ -237,8 +237,8 @@ Las empresas españolas que operan **Factorial HR**, **Bizneo HR**, **InfoJobs**
 Operar pases de pago sin base de datos de usuarios exige atomicidad criptográfica:
 
 - **Stripe Managed Payments (Link, LLC MoR) y TRLGDCU Art. 103.m:** Los pases únicos (4,99 EUR / 6,99 EUR / 9,99 EUR) en \`/api/checkout/*\` aplican doble casilla de consentimiento de desistimiento digital, webhooks firmados y recuperación de pase entre dispositivos mediante **Resend**.
-- **Consumo Atómico con Lua en Upstash Redis:** Los tokens anónimos viven en **Upstash Redis** con TTL estrictos (14/37/97 días; 1-24 h para límites de tasa con hashes IP SHA-256 en \`@upstash/ratelimit\`) y descuento atómico mediante \`CONSUME_CREDIT_LUA\`.
-- **Extensión Chrome Web Store (MV3 v1.0.2):** Publicada con ID \`lfdokdddnmbadhifcakabkelenfgeobc\`, inyecta un botón en **Shadow DOM** en InfoJobs, LinkedIn Jobs e Indeed España para enviar ofertas a LaboralCV mediante \`sessionStorage\` efímero con respaldo por texto seleccionado.
+- **Consumo Atómico Lua, Deduplicación NX 24h y Comprobaciones Fail-Closed:** Los tokens anónimos viven en **Upstash Redis** con TTL dinámicos RGPD, deduplicación NX de webhooks durante 24 h, comprobaciones fail-closed en producción y límites de tasa con hashes IP SHA-256 en \`@upstash/ratelimit\`, más descuento atómico mediante \`CONSUME_CREDIT_LUA\`.
+- **Extensión Chrome Web Store (MV3 v1.0.3, 15 KB):** Publicada en 5 idiomas sin rastreo con ID \`lfdokdddnmbadhifcakabkelenfgeobc\`, inyecta un botón en **Shadow DOM** en InfoJobs, LinkedIn Jobs e Indeed España para enviar ofertas a LaboralCV mediante \`sessionStorage\` efímero con respaldo por texto seleccionado.
 
 ---
 
@@ -254,7 +254,7 @@ Con \`next-intl\` 4.14.9 en **5 idiomas** (\`es\`, \`en\`, \`ca\`, \`ru\`, \`uk\
 
     de: `## 1. Architektur-Entscheidungsmatrix: Zero-Knowledge HRTech vs. klassische Lebenslauf-SaaS
 
-Herkömmliche Lebenslauf-Tools in Europa folgen meist demselben Muster: Registrierungszwang, zentrale Speicherung sensibler Bewerbungsdaten und Passfotos, zweispaltige Canva-Layouts, die in spanischen ATS-Parsern (**Factorial HR**, **Bizneo HR**, **InfoJobs**) durcheinandergeraten, sowie Abo-Fallen. Als ich **[LaboralCV España](https://www.laboralcv.com/)** solo auf **Next.js 16.4**, **React 19.3** und **TypeScript 6** entwickelte, kehrte ich jedes dieser Muster um.
+Herkömmliche Lebenslauf-Tools in Europa folgen meist demselben Muster: Registrierungszwang, zentrale Speicherung sensibler Bewerbungsdaten und Passfotos, zweispaltige Canva-Layouts, die in spanischen ATS-Parsern (**Factorial HR**, **Bizneo HR**, **InfoJobs**) durcheinandergeraten, sowie Abo-Fallen. Als ich **[LaboralCV España](https://www.laboralcv.com/)** solo auf **Next.js 16.5**, **React 19** und **TypeScript 6** entwickelte, kehrte ich jedes dieser Muster um.
 
 | Architektur-Dimension | LaboralCV España (Zero-Knowledge) | Klassisches Cloud-CV-SaaS | Engineering-Abwägung |
 | :--- | :--- | :--- | :--- |
@@ -291,8 +291,8 @@ Spanische Unternehmen mit **Factorial HR**, **Bizneo HR**, **InfoJobs** sowie Ze
 Bezahlte KI-Kontingente ohne zentrale Kontendatenbank erfordern atomare Zustandsverwaltung:
 
 - **Stripe Managed Payments (Link, LLC MoR) & TRLGDCU Art. 103.m:** Einmalpässe (4,99 EUR / 6,99 EUR / 9,99 EUR) in \`/api/checkout/*\` erzwingen doppelte Widerrufs-Checkboxen nach spanischem Verbraucherrecht, signierte Webhooks und Geräte-Wiederherstellung per **Resend**.
-- **Atomare Redis-Lua-Skripte:** Anonyme Pass-Tokens liegen mit strikten TTLs in **Upstash Redis** (14/37/97 Tage; 1-24 Std. für gesalzene SHA-256-IP-Ratelimits via \`@upstash/ratelimit\`) und buchen Guthaben atomar über \`CONSUME_CREDIT_LUA\`.
-- **Chrome-Web-Store-Erweiterung (MV3 v1.0.2):** Die veröffentlichte Erweiterung (\`lfdokdddnmbadhifcakabkelenfgeobc\`) injiziert einen **Shadow-DOM**-Button auf InfoJobs, LinkedIn Jobs und Indeed España und übergibt Stellenanzeigen per flüchtigem \`sessionStorage\` samt Textauswahl-Fallback.
+- **Atomare Redis-Lua-Skripte, 24h-NX-Deduplizierung & Fail-Closed:** Anonyme Pass-Tokens liegen mit dynamischen DSGVO-TTLs in **Upstash Redis** samt 24h-NX-Webhook-Deduplizierung, Fail-Closed-Produktionsprüfungen, gesalzenen SHA-256-IP-Ratelimits via \`@upstash/ratelimit\` und atomarer Guthabenbuchung über \`CONSUME_CREDIT_LUA\`.
+- **Chrome-Web-Store-Erweiterung (MV3 v1.0.3, 15 KB):** Die 5-sprachige Zero-Tracking-Erweiterung (\`lfdokdddnmbadhifcakabkelenfgeobc\`) injiziert einen **Shadow-DOM**-Button auf InfoJobs, LinkedIn Jobs und Indeed España und übergibt Stellenanzeigen per flüchtigem \`sessionStorage\` samt Textauswahl-Fallback.
 
 ---
 

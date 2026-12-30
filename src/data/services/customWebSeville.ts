@@ -4,7 +4,7 @@ export const customWebSevilleService: ServiceItem = {
   slug: 'custom-web-development-seville',
   audience: 'pymes',
   iconName: 'LuPanelsTopLeft',
-  relevantProjectSlugs: ['911mg', 'alldaymedicalcare', 'mohavecosmeticsurgery', 'exim-property'],
+  relevantProjectSlugs: ['laboralcv-espana', '911mg', 'alldaymedicalcare', 'exim-property'],
   content: {
     es: {
       badge: 'Desarrollo Web en Sevilla y España / Pymes y Clínicas',

@@ -153,7 +153,7 @@ export const de: Translation = {
           },
           laboralcv: {
             label: 'LaboralCV España (laboralcv.com):',
-            text: 'Zero-Knowledge-, Local-First-HRTech- & ATS-CV-Studio für Spanien (Next.js 16.4, React 19.3, TypeScript 6, Client-PII-Pseudonymisierung + Gemini AI, lineares React-PDF/DOCX, Upstash Redis Lua, Stripe MoR, 9 Spanien-Rechner 2026/2027, Chrome-MV3-Erweiterung, 320 SSG-Seiten).',
+            text: 'Zero-Knowledge-, Local-First-HRTech/LegalTech- & ATS-CV-Studio für Spanien (Next.js 16.5, React 19, TypeScript 6, Client-PII-Pseudonymisierung + Google Gemini 2.5 Flash, 6 serverseitige lineare React-PDF-Vorlagen + DOCX, Fail-Closed-Upstash-Redis-Lua, Stripe MoR, 9 Spanien-Rechner 2026/2027, 15-KB-Chrome-MV3 v1.0.3, 320 SSG-Seiten, 397 Tests, 0 Schwachstellen).',
           },
           portfolioPlatform: {
             label: 'Portfolio-Plattform (yusupovartur.com):',

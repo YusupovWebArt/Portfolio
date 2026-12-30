@@ -153,7 +153,7 @@ export const es: Translation = {
           },
           laboralcv: {
             label: 'LaboralCV España (laboralcv.com):',
-            text: 'Ecosistema HRTech Zero-Knowledge y estudio de CV ATS para España (Next.js 16.4, React 19.3, TypeScript 6, seudonimización PII + Gemini AI, React-PDF/DOCX lineal, Upstash Redis Lua, Stripe MoR, 9 calculadoras 2026/2027, extensión Chrome MV3, 320 páginas SSG).',
+            text: 'Ecosistema HRTech/LegalTech Zero-Knowledge y estudio de CV ATS para España (Next.js 16.5, React 19, TypeScript 6, seudonimización PII + Google Gemini 2.5 Flash, 6 plantillas PDF monocolumna en servidor + DOCX, Upstash Redis Lua fail-closed, Stripe MoR, 9 calculadoras 2026/2027, extensión Chrome MV3 v1.0.3 de 15 KB, 320 páginas SSG, 397 tests, 0 vulnerabilidades).',
           },
           portfolioPlatform: {
             label: 'Plataforma de portafolio (yusupovartur.com):',

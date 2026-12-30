@@ -50,15 +50,15 @@
 - **Highlights**:
   - Supports 11 balanced dietary frameworks, jurisdiction-aware carbohydrate accounting (EU 1169/2011 vs US FDA), Bread Units conversion, SVG/PNG nutrition label drafts, and bilingual EN/ES content.
 
-### 3.3. LaboralCV España - Zero-Knowledge HRTech & Spain ATS Career Suite
+### 3.3. LaboralCV España - Zero-Knowledge HRTech/LegalTech & Spain ATS Career Suite
 - **Case Study URL**: https://www.yusupovartur.com/en/projects/laboralcv-espana
 - **Deep-Dive Article**: https://www.yusupovartur.com/en/blog/laboralcv-espana-zero-knowledge-ats-nextjs-16
 - **Live URL**: https://www.laboralcv.com/
 - **Chrome Web Store**: https://chromewebstore.google.com/detail/lfdokdddnmbadhifcakabkelenfgeobc
-- **Stack**: Next.js 16.4 (Turbopack, 320 SSG pages), React 19.3, TypeScript 6, Tailwind CSS v4, next-intl (5 locales: ES/EN/CA/RU/UK), Zod v4, React-PDF, DOCX/Europass, Google Gemini AI with Client PII Pseudonymizer, Upstash Redis + Lua atomic credits, Stripe Managed Payments (Link MoR), Chrome Extension (MV3).
+- **Stack**: Next.js 16.5 (App Router, Turbopack, 320 SSG pages), React 19, TypeScript 6, Tailwind CSS v4, next-intl (5 locales: ES/EN/CA/RU/UK), Zod 4, @react-pdf/renderer (6 linear PDF templates), DOCX/Europass, Google Gemini 2.5 Flash + Client PII Pseudonymizer (RGPD / LOPDGDD 3/2018), EU AI Act Art. 50 PDF Producer metadata, Web Speech API, Upstash Redis (atomic Lua credits, 24h NX webhook deduplication, fail-closed checks), Stripe Managed Payments (MoR), Resend, 15 KB Chrome Extension (MV3 v1.0.3).
 - **Highlights**:
-  - Zero-Knowledge, local-first ATS resume & cover-letter studio compatible with Spanish ATS parsers (Factorial HR, Bizneo HR, InfoJobs) with zero server-side CV storage and client-side PII masking before LLM transit.
-  - 9 free 2026/2027 Spanish labor & tax calculators (Salary, Autónomos RETA / Orden PJC/297/2026 / RDL 43/2026, Paro SEPE, Finiquito, Ley Beckham, MECES RD 1074/2026 Homologación), 28 MDX guides, and 397 automated Vitest tests (85 suites) including real PDF text-layer linearity checks.
+  - 100% Zero-Knowledge, local-first ATS resume & cover-letter studio (CVStorageService.safeSetItem with QuotaExceededError auto-pruning & Safari ITP alerts) compatible with Factorial HR, Bizneo HR, and InfoJobs with zero server PII storage and client-side PII pseudonymization before Google Gemini 2.5 Flash.
+  - 9 free 2026/2027 Spanish labor & tax calculators (17-region IRPF & SS 6.50%/6.55% + Cuota de Solidaridad, 15 RETA brackets 31.50% + EUR 88.56 Tarifa Plana + Cuota Cero + Autónomo Societario, Finiquito 33/45d & EUR 180k Art. 7.e, Paro SEPE 4.85% + Acuerdo de Actividad PDF, Ley Beckham 24% Modelo 149, RD 1074/2026 MECES 1-4 Homologación), 16 MDX guides (28 files), 10 sector templates, 12 city salary benchmarks, 15 hardened API routes, 85 test suites (397 tests) including pdf-parse binary reading-order verification, and 0 production vulnerabilities.
 
 ### 3.4. Fullstack AI Lab - Interactive Fullstack Engineering Platform
 - **Case Study URL**: https://www.yusupovartur.com/en/projects/fullstack-ai-lab
@@ -89,7 +89,7 @@
 
 1. **LaboralCV España Architecture: Zero-Knowledge ATS Studio, PII Pseudonymization & 320 SSG Pages in Next.js 16**: https://www.yusupovartur.com/en/blog/laboralcv-espana-zero-knowledge-ats-nextjs-16
    - **Published**: 2026-12-30 | **Tags**: Next.js 16, React 19, TypeScript 6, Zero-Knowledge, GDPR, Upstash Redis, Chrome Extension MV3, Stripe, Gemini AI
-   - **Summary**: How I engineered LaboralCV España solo with Next.js 16.4, React 19.3, TypeScript 6, client-side PII pseudonymization before Gemini AI, linear React-PDF/DOCX generation, Upstash Redis Lua passes, 9 Spain 2026/2027 labor calculators, a Chrome MV3 extension, and 397 Vitest tests.
+   - **Summary**: How I engineered LaboralCV España solo with Next.js 16.5, React 19, TypeScript 6, client-side PII pseudonymization before Google Gemini 2.5 Flash, 6 server-side linear React-PDF templates, fail-closed Upstash Redis Lua passes, 9 Spain 2026/2027 calculators, a 15 KB Chrome MV3 v1.0.3 extension, and 397 Vitest tests (0 prod vulnerabilities).
 2. **Recharts 3 & Dynamic Code Splitting: Visualizing 11 Dietary Frameworks & Relative Glycemic Load at Lighthouse 95+**: https://www.yusupovartur.com/en/blog/unitrition-recharts-3-code-splitting-nutrition-charts
    - **Published**: 2026-12-29 | **Tags**: Recharts 3, Code Splitting & RSC, Image Optimization, Lighthouse 95+, Next.js 16, React 19, Unitrition
    - **Summary**: Why I paired Recharts 3 with Next.js 16 React Server Components, dynamic code splitting, and WebP image optimization in Unitrition to render 11-framework nutrient profiles and relative glycemic load curves at 95+ PageSpeed and <1s loads.
@@ -271,8 +271,8 @@
    - **Stack**: Next.js 16, React 19, TypeScript 5.9, Tailwind CSS, Recharts 3, Node.js 24 LTS
    - **Overview**: A full-stack food composition calculator, meal builder, and nutrition label studio built with Next.js 16 (React 19), Headless WordPress, Supabase, and a custom Express API integrating USDA FoodData Central, ANSES CIQUAL, and Open Food Facts. Supports 11 balanced dietary frameworks, EU 1169/2011 & US FDA label drafts, Bread Units conversion, local-first IndexedDB privacy, and bilingual EN/ES content.
 3. **LaboralCV España** (nextjs) - https://www.yusupovartur.com/en/projects/laboralcv-espana | Live: https://www.laboralcv.com/ | Deep-Dive: https://www.yusupovartur.com/en/blog/laboralcv-espana-zero-knowledge-ats-nextjs-16
-   - **Stack**: Next.js 16.4, React 19.3, TypeScript 6, Tailwind CSS v4, next-intl (5 Locales), Upstash Redis, Stripe Managed Payments, Chrome Extension (MV3)
-   - **Overview**: Zero-Knowledge, local-first career & labor-law SaaS ecosystem engineered specifically for the Spanish job market across 5 locales (ES, EN, CA, RU, UK). Combines a single-column ATS resume & cover-letter studio (Factorial HR, Bizneo HR, InfoJobs), client-side PII pseudonymization before Gemini AI adaptation, vector PDF/DOCX/Europass export, 9 free 2026/2027 Spanish labor & tax calculators, and a published Chrome Extension (MV3) backed by 320 SSG pages and 397 automated tests.
+   - **Stack**: Next.js 16.5, React 19, TypeScript 6, Tailwind CSS v4, next-intl (5 Locales), Google Gemini 2.5 Flash, Upstash Redis Lua (fail-closed + 24h NX), Stripe Managed Payments, Chrome Extension (MV3 v1.0.3, 15 KB)
+   - **Overview**: Zero-Knowledge, local-first AI ATS resume studio & Spanish career SaaS ecosystem across 5 locales (ES, EN, CA, RU, UK, 320 SSG pages). Combines client-side PII pseudonymization before Google Gemini 2.5 Flash, 6 server-side linear PDF templates (CV, Cover Letter, SEPE Activity Log, Autónomo RETA, Finiquito, Ley Beckham), ETT-ready DOCX/Europass export, 9 free 2026/2027 Spanish labor & tax calculators, TRLGDCU subscription-free passes, and a published 15 KB Chrome Extension (MV3 v1.0.3) - backed by 85 test suites (397 tests) and 0 production vulnerabilities.
 4. **Fullstack AI Lab** (nextjs, react, wordpress, fullstack) - https://www.yusupovartur.com/en/projects/fullstack-ai-lab | Live: https://www.fullstackailab.com | Deep-Dive: https://www.yusupovartur.com/en/blog/fullstack-ai-lab-interactive-edtech-architecture
    - **Stack**: Next.js 16.3, React 19.2, TypeScript 5.8, Tailwind CSS v4, Zustand v5, Lucide React & Base UI
    - **Overview**: An interactive engineering educational platform designed for mastering modern Fullstack development, React 19, Next.js 16 App Router, WordPress core internals, TypeScript, and AI-augmented software engineering. Powered by Rust-based MDX-RS compilation across 1,135+ lessons, in-browser WASM WordPress 7.0 / PHP 8.4 Playground, AI Technical Interview Simulator, interactive Explorable Explanations (<ArchitectureFlow>, <StepFlow>, checkpoints), zero-metaphor Gemini NotebookLM Audio Overview generators, gamified XP/Streak engine, and 4-locale internationalization (EN/RU/UK/ES).
